@@ -1,0 +1,29 @@
+.github/workflows/deploy-pages.yml
+  ff6ef516aee2a805 18,25-26,30-38
+package.json
+  ff6ef516aee2a805 10
+.gitignore
+  ff6ef516aee2a805 3
+scripts/build-site.mjs
+  ff6ef516aee2a805 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.23",
+  "base_commit_sha": "74e2684d32e67cc8dadd8f6197e40dd544a16a4f",
+  "prompts": {
+    "ff6ef516aee2a805": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "9067c400-5ca4-4313-b2f3-f4f323c95fb8",
+        "model": "unknown"
+      },
+      "human_author": "Ramadhani Musthofa <13850126+ramustha@users.noreply.github.com>",
+      "messages": [],
+      "total_additions": 36,
+      "total_deletions": 6,
+      "accepted_lines": 36,
+      "overriden_lines": 0
+    }
+  }
+}
