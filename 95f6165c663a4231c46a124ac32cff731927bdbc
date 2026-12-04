@@ -1,0 +1,33 @@
+package.json
+  b64f35f5040b490b 9-10,13
+.github/workflows/pr-validate.yml
+  b64f35f5040b490b 14-15,21,24-38,45
+scripts/sync-schema-docs.mjs
+  b64f35f5040b490b 1-162
+.agents/skills/chronos-content/SKILL.md
+  b64f35f5040b490b 3,8,10-12,16-31,71,107,180-223,229-233,235-238,242,254,259,261-262
+scripts/validate-content.mjs
+  b64f35f5040b490b 4,293-301
+AGENTS.md
+  b64f35f5040b490b 3,5,14-16,38-69,73,85,94,97,99,104,108,114,117-118,123,126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.23",
+  "base_commit_sha": "95f6165c663a4231c46a124ac32cff731927bdbc",
+  "prompts": {
+    "b64f35f5040b490b": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "d0764f27-0128-4969-abf4-9ccf6e4c8652",
+        "model": "unknown"
+      },
+      "human_author": "Ramadhani Musthofa <13850126+ramustha@users.noreply.github.com>",
+      "messages": [],
+      "total_additions": 331,
+      "total_deletions": 26,
+      "accepted_lines": 331,
+      "overriden_lines": 0
+    }
+  }
+}
