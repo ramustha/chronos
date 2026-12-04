@@ -78,8 +78,13 @@
             <h1 id="topic-title" class="hero-title"></h1>
             <p id="topic-subtitle" class="hero-subtitle"></p>
 
-            <!-- Chapter Quick-Jump Strip -->
+            <!-- Chapter Quick-Jump Strip + Optional Family Tree Shortcut -->
             <div id="chapter-nav" class="chapter-nav" aria-label="Jump to chapter"></div>
+            <div class="hero-shortcuts">
+              <button id="open-family-tree-btn" class="chapter-chip hero-tree-chip hidden" type="button" data-i18n="openFamilyTreeBtn">
+                Family Tree
+              </button>
+            </div>
 
             <!-- Visible Editorial Disclaimer -->
             <div class="disclaimer-box" role="note">
@@ -185,8 +190,12 @@
           <div>
             <h2 class="board-title" data-i18n="peopleBoardTitle">Historical Figures — Story by Person</h2>
             <p class="board-subtitle" data-i18n="peopleBoardSubtitle"></p>
+            <div id="people-subtabs" class="segmented-toggle hidden" role="tablist" aria-label="People views">
+              <button id="subtab-people-list" class="seg-btn is-active" type="button" role="tab" aria-selected="true" data-i18n="subtabPeopleList">People List</button>
+              <button id="subtab-family-tree" class="seg-btn" type="button" role="tab" aria-selected="false" data-i18n="subtabFamilyTree">Family Tree</button>
+            </div>
           </div>
-          <div class="search-box people-dir-search">
+          <div id="people-search-wrap" class="search-box people-dir-search">
             <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <circle cx="11" cy="11" r="7"></circle>
               <path d="M20 20l-3.5-3.5"></path>
@@ -195,6 +204,7 @@
           </div>
         </div>
         <div id="people-grid" class="people-grid"></div>
+        <section id="family-tree-panel" class="family-tree-panel hidden" aria-label="Interactive family tree"></section>
       </div>
     </main>
 

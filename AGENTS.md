@@ -27,6 +27,7 @@ content/
     └── <topic-id>/
         ├── topic.json                  # Title, chapters, confidenceLevels, disclaimer, order
         ├── links.json                  # Cause-and-effect / related links + sources
+        ├── family-tree.json            # Optional interactive family / relationship tree
         └── events/
             ├── <NN>-<event-id>.json    # Structured event metadata + short summary
             ├── <NN>-<event-id>.en.md   # Optional long multi-paragraph narrative (EN)

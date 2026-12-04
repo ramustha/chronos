@@ -227,6 +227,79 @@ for (const { id: topicId, dir: tDir, meta } of topicRecords) {
     };
   }
 
+  // Optional family tree
+  const ftPath = path.join(tDir, "family-tree.json");
+  let enFamilyTree = null;
+  let idFamilyTree = null;
+  if (fs.existsSync(ftPath)) {
+    const rawFt = readJson(ftPath);
+    const ftEditUrl = githubEditUrl(`content/topics/${topicId}/family-tree.json`);
+    enFamilyTree = {
+      editUrl: ftEditUrl,
+      rootNodeId: rawFt.rootNodeId || null,
+      title: rawFt.title.en,
+      subtitle: rawFt.subtitle.en,
+      note: rawFt.note?.en || null,
+      generations: rawFt.generations.map((g) => ({
+        id: g.id,
+        layout: g.layout || "row",
+        confidence: g.confidence ?? null,
+        sourceNote: g.sourceNote?.en || null,
+        label: g.label.en
+      })),
+      nodes: rawFt.nodes.map((n) => {
+        const p = n.personId ? peopleMap.get(n.personId) : null;
+        return {
+          id: n.id,
+          generationId: n.generationId,
+          personId: n.personId || null,
+          personName: p?.name || null,
+          name: n.name || p?.name || n.id,
+          highlight: Boolean(n.highlight),
+          role: n.role?.en || p?.role?.en || "",
+          lifespan: n.lifespan?.en || p?.lifespan?.en || "",
+          badge: n.badge?.en || null,
+          note: n.note?.en || null
+        };
+      }),
+      edges: (rawFt.edges || []).map((e) => ({
+        from: e.from,
+        to: e.to,
+        type: e.type,
+        label: e.label?.en || null
+      })),
+      sources: (rawFt.sources || []).map((s) => hydrateSource(s, sourcesMap))
+    };
+
+    idFamilyTree = {
+      title: rawFt.title.id || rawFt.title.en,
+      subtitle: rawFt.subtitle.id || rawFt.subtitle.en,
+      note: rawFt.note?.id || rawFt.note?.en || null,
+      generations: rawFt.generations.map((g) => ({
+        id: g.id,
+        layout: g.layout || "row",
+        confidence: g.confidence ?? null,
+        sourceNote: g.sourceNote?.id || g.sourceNote?.en || null,
+        label: g.label.id || g.label.en
+      })),
+      nodes: Object.fromEntries(
+        rawFt.nodes.map((n) => {
+          const p = n.personId ? peopleMap.get(n.personId) : null;
+          return [
+            n.id,
+            {
+              role: n.role?.id || n.role?.en || p?.role?.id || p?.role?.en || "",
+              lifespan: n.lifespan?.id || n.lifespan?.en || p?.lifespan?.id || p?.lifespan?.en || "",
+              badge: n.badge?.id || n.badge?.en || null,
+              note: n.note?.id || n.note?.en || null
+            }
+          ];
+        })
+      ),
+      edges: (rawFt.edges || []).map((e) => e.label?.id || e.label?.en || null)
+    };
+  }
+
   const compiledTopic = {
     id: meta.id,
     editUrl: githubEditUrl(`content/topics/${topicId}/topic.json`),
@@ -253,7 +326,8 @@ for (const { id: topicId, dir: tDir, meta } of topicRecords) {
     })),
     events: enEvents,
     links: enLinks,
-    people: enPeople
+    people: enPeople,
+    familyTree: enFamilyTree
   };
 
   writeJson(`${topicId}.json`, compiledTopic);
@@ -279,7 +353,8 @@ for (const { id: topicId, dir: tDir, meta } of topicRecords) {
     })),
     links: idLinks,
     events: idEvents,
-    people: idPeople
+    people: idPeople,
+    familyTree: idFamilyTree
   };
 
   manifestEntries.push({

@@ -865,6 +865,586 @@
           }
         ]
       }
+    },
+    "familyTree": {
+      "title": "Silsilah & Pohon Keluarga Nabi Muhammad ﷺ (Adam AS → Nabi Muhammad ﷺ)",
+      "subtitle": "Silsilah klasik lengkap dari Nabi Adam AS melalui Nuh AS, Ibrahim AS, Isma'il AS, Adnan, dan Hasyim hingga Nabi Muhammad ﷺ, para istri, putra-putri, dan cucu beliau.",
+      "note": "Ulama klasik (al-Bukhari, Ibnu Ishaq/Ibnu Hisyam) sepakat bahwa 21 generasi dari Nabi Muhammad ﷺ hingga Adnan terjaga kuat. Antara Adnan dan Isma'il AS, para ahli nasab sepakat atas garis keturunannya namun mencatat perbedaan jumlah dan ejaan nama perantara; garis dari Ibrahim AS ke Adam AS mengikuti catatan klasik Sirah & Tarikh (Ibnu Ishaq hlm. 3–4; ath-Thabari Jilid 1).",
+      "generations": [
+        {
+          "id": "gen-adam-nuh",
+          "layout": "chain",
+          "confidence": 1,
+          "sourceNote": "Ibnu Ishaq (hlm. 3–4) & ath-Thabari Jilid 1",
+          "label": "1. Adam AS → Nuh AS (Garis Awal Kemanusiaan)"
+        },
+        {
+          "id": "gen-nuh-ibrahim",
+          "layout": "chain",
+          "confidence": 1,
+          "sourceNote": "Ibnu Ishaq (hlm. 3–4) & ath-Thabari Jilid 1",
+          "label": "2. Sam bin Nuh → Ibrahim AS (Garis Kenabian Ibrahim)"
+        },
+        {
+          "id": "gen-ibrahim-adnan",
+          "layout": "chain",
+          "confidence": 2,
+          "sourceNote": "Keturunan Isma'il AS disepakati; rincian nama perantara bervariasi (Ibnu Ishaq, Ibnu Sa'd, ath-Thabari)",
+          "label": "3. Isma'il AS → Udad (Perantara Pra-Adnan)"
+        },
+        {
+          "id": "gen-adnan-hashim",
+          "layout": "chain",
+          "confidence": 0,
+          "sourceNote": "Rangkaian nasab disepakati ulama (Shahih al-Bukhari & Ibnu Ishaq hlm. 1–3, 58–68)",
+          "label": "4. Adnan → Hasyim (Nasab Arab Terjaga)"
+        },
+        {
+          "id": "gen-grandparents",
+          "layout": "row",
+          "confidence": 0,
+          "sourceNote": null,
+          "label": "5. Kakek"
+        },
+        {
+          "id": "gen-parents",
+          "layout": "row",
+          "confidence": 0,
+          "sourceNote": null,
+          "label": "6. Orang Tua, Paman, Ibu Susuan & Mertua"
+        },
+        {
+          "id": "gen-prophet",
+          "layout": "row",
+          "confidence": 0,
+          "sourceNote": null,
+          "label": "7. Nabi Muhammad ﷺ, Istri & Sepupu"
+        },
+        {
+          "id": "gen-children",
+          "layout": "row",
+          "confidence": 0,
+          "sourceNote": null,
+          "label": "8. Putra-Putri & Menantu"
+        },
+        {
+          "id": "gen-grandchildren",
+          "layout": "row",
+          "confidence": 0,
+          "sourceNote": null,
+          "label": "9. Cucu"
+        }
+      ],
+      "nodes": {
+        "adam-as": {
+          "role": "Manusia & Nabi Pertama",
+          "lifespan": "",
+          "badge": "Nabi AS",
+          "note": "Bapak seluruh umat manusia dan nabi pertama dalam tradisi Islam (QS 3:33; Ibnu Ishaq hlm. 3–4)."
+        },
+        "shith": {
+          "role": "Putra Adam AS",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "yanish": {
+          "role": "Putra Shith",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "qaynan": {
+          "role": "Putra Yanish",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "mahlil": {
+          "role": "Putra Qaynan",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "yarid": {
+          "role": "Putra Mahlil",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "idris-as": {
+          "role": "Nabi (Akhnukh)",
+          "lifespan": "",
+          "badge": "Nabi AS",
+          "note": "Diidentifikasi Ibnu Hisyam sebagai Akhnukh; dikenal dalam riwayat klasik sebagai nabi awal yang diberi hikmah dan tulisan."
+        },
+        "mattushalakh": {
+          "role": "Putra Akhnukh (Idris AS)",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "lamk": {
+          "role": "Ayah Nabi Nuh AS",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "nuh-as": {
+          "role": "Nabi & Rasul Ulul Azmi",
+          "lifespan": "",
+          "badge": "Nabi AS",
+          "note": "Rasul pilihan Allah (QS 3:33); keturunan manusia setelah banjir besar berlanjut melalui putra-putranya termasuk Sam."
+        },
+        "sam": {
+          "role": "Putra Nabi Nuh AS",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "arfakhshadh": {
+          "role": "Putra Sam",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "shalikh": {
+          "role": "Putra Arfakhshadh",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "aybar": {
+          "role": "Putra Shalikh",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "falikh": {
+          "role": "Putra Aybar",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "rau": {
+          "role": "Putra Falikh",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "sarugh": {
+          "role": "Putra Ra'u",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "nahur-anc": {
+          "role": "Kakek Nabi Ibrahim AS",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "tarih": {
+          "role": "Ayah Nabi Ibrahim AS",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "ibrahim-as": {
+          "role": "Khalilullah & Bapak Para Nabi",
+          "lifespan": "",
+          "badge": "Nabi AS",
+          "note": "Bersama putranya Nabi Isma'il AS meninggikan fondasi Ka'bah di Makkah (QS 2:127)."
+        },
+        "ismail-as": {
+          "role": "Putra Sulung Ibrahim AS",
+          "lifespan": "",
+          "badge": "Nabi AS",
+          "note": "Menetap di Makkah bersama Hajar; leluhur bangsa Arab Adnaniyah (QS 2:127; Ibnu Ishaq hlm. 3–4)."
+        },
+        "nabit": {
+          "role": "Putra Isma'il AS (riwayat beragam)",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "yashjub": {
+          "role": "Leluhur perantara",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "yarub": {
+          "role": "Leluhur perantara",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "tayrah": {
+          "role": "Leluhur perantara",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "nahur-hijaz": {
+          "role": "Leluhur perantara",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "muqawwim": {
+          "role": "Leluhur perantara",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "udad": {
+          "role": "Ayah Adnan",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "adnan": {
+          "role": "Batas nasab yang disepakati",
+          "lifespan": "",
+          "badge": "ke-21",
+          "note": "Batas silsilah yang disepakati ketepatannya dalam riwayat Hadis dan Sirah klasik."
+        },
+        "maadd": {
+          "role": "Putra Adnan",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "nizar": {
+          "role": "Putra Ma'add",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "mudar": {
+          "role": "Leluhur Bani Mudhar",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "ilyas": {
+          "role": "Putra Mudhar",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "mudrikah": {
+          "role": "Putra Ilyas",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "khuzaymah": {
+          "role": "Putra Mudrikah",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "kinanah": {
+          "role": "Leluhur Bani Kinanah",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "al-nadr": {
+          "role": "Putra Kinanah",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "malik": {
+          "role": "Putra al-Nadr",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "fihr-quraysh": {
+          "role": "Leluhur kabilah Quraisy",
+          "lifespan": "",
+          "badge": "Quraisy",
+          "note": "Ahli nasab klasik umumnya menisbatkan nama kabilah Quraisy kepada Fihr."
+        },
+        "ghalib": {
+          "role": "Putra Fihr",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "luayy": {
+          "role": "Putra Ghalib",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "kab": {
+          "role": "Putra Lu'ayy",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "murrah": {
+          "role": "Putra Ka'b",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "kilab": {
+          "role": "Ayah Qusayy",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "qusayy": {
+          "role": "Pemersatu Makkah & pemegang kunci Ka'bah",
+          "lifespan": "",
+          "badge": null,
+          "note": "Menghimpun klan-klan Quraisy di Makkah dan menata pelayanan jamaah haji."
+        },
+        "abd-manaf": {
+          "role": "Moyang Nabi ﷺ",
+          "lifespan": "",
+          "badge": null,
+          "note": null
+        },
+        "hashim": {
+          "role": "Kakek buyut & pendiri Bani Hasyim",
+          "lifespan": "",
+          "badge": "Bani Hasyim",
+          "note": "Merintis jalur kafilah dagang musim dingin ke Yaman dan musim panas ke Syam."
+        },
+        "abd-al-muttalib": {
+          "role": "Kakek Nabi ﷺ & Tetua Quraisy",
+          "lifespan": "sek. 497–578 M (perkiraan)",
+          "badge": null,
+          "note": null
+        },
+        "abdullah-father": {
+          "role": "Ayahanda Nabi Muhammad ﷺ",
+          "lifespan": "sek. 545–570 M",
+          "badge": null,
+          "note": "Putra Abdul Muthalib; wafat di Yatsrib (Madinah) saat perjalanan dagang menjelang atau tak lama setelah kelahiran Nabi ﷺ."
+        },
+        "aminah": {
+          "role": "Ibunda Nabi Muhammad ﷺ",
+          "lifespan": "wafat sek. 576 M (perkiraan)",
+          "badge": null,
+          "note": null
+        },
+        "halimah": {
+          "role": "Ibu Susu dari Bani Sa'd",
+          "lifespan": "Abad ke-6–7 M",
+          "badge": "Susuan",
+          "note": null
+        },
+        "abu-talib": {
+          "role": "Paman & Pemimpin Klan Bani Hasyim",
+          "lifespan": "sek. 535–619 M (perkiraan)",
+          "badge": null,
+          "note": null
+        },
+        "hamzah": {
+          "role": "Paman Nabi ﷺ & Pahlawan Badar–Uhud",
+          "lifespan": "sek. 568–625 M (perkiraan)",
+          "badge": null,
+          "note": null
+        },
+        "abu-lahab": {
+          "role": "Paman & Penentang Keras di Makkah",
+          "lifespan": "wafat sek. 624 M",
+          "badge": null,
+          "note": null
+        },
+        "abu-bakr": {
+          "role": "Sahabat Terdekat & Khalifah Pertama",
+          "lifespan": "sek. 573–634 M",
+          "badge": null,
+          "note": null
+        },
+        "muhammad-pbuh": {
+          "role": "Nabi & Rasul Terakhir dalam Islam",
+          "lifespan": "sek. 570–632 M",
+          "badge": "Nabi ﷺ",
+          "note": null
+        },
+        "khadijah": {
+          "role": "Istri Pertama & Muslimah Pertama",
+          "lifespan": "sek. 555–619 M (perkiraan)",
+          "badge": "Istri Pertama",
+          "note": null
+        },
+        "aishah": {
+          "role": "Istri Nabi ﷺ & Perawi Utama Hadis",
+          "lifespan": "sek. 613–678 M (perkiraan)",
+          "badge": "Istri",
+          "note": null
+        },
+        "waraqah": {
+          "role": "Cendekiawan Tauhid Makkah & Sepupu Khadijah",
+          "lifespan": "wafat sek. 610–611 M (perkiraan)",
+          "badge": null,
+          "note": null
+        },
+        "ali": {
+          "role": "Sepupu, Menantu & Khalifah Keempat",
+          "lifespan": "sek. 600–661 M",
+          "badge": null,
+          "note": null
+        },
+        "jafar": {
+          "role": "Sepupu & Juru Bicara di Habasyah",
+          "lifespan": "sek. 589–629 M",
+          "badge": null,
+          "note": null
+        },
+        "uthman": {
+          "role": "Sahabat Utama & Khalifah Ketiga",
+          "lifespan": "sek. 576–656 M",
+          "badge": null,
+          "note": null
+        },
+        "al-qasim": {
+          "role": "Putra sulung (wafat saat kecil)",
+          "lifespan": "",
+          "badge": null,
+          "note": "Putra Nabi Muhammad ﷺ dan Khadijah; dari namanya Nabi ﷺ bergelar kunyah Abu al-Qasim."
+        },
+        "zaynab": {
+          "role": "Putri sulung Nabi ﷺ",
+          "lifespan": "w. sek. 629 M (8 H)",
+          "badge": null,
+          "note": "Putri sulung Nabi Muhammad ﷺ dan Khadijah; menikah dengan Abu al-'Ash bin al-Rabi'."
+        },
+        "ruqayyah": {
+          "role": "Putri Nabi Muhammad ﷺ",
+          "lifespan": "sek. 601–624 M (perkiraan)",
+          "badge": null,
+          "note": null
+        },
+        "umm-kulthum": {
+          "role": "Putri Nabi ﷺ & Khadijah",
+          "lifespan": "w. sek. 630 M (9 H)",
+          "badge": null,
+          "note": "Dinikahi Utsman bin Affan setelah kakaknya, Ruqayyah, wafat."
+        },
+        "fatimah": {
+          "role": "Putri Nabi Muhammad ﷺ",
+          "lifespan": "sek. 605–632 M (perkiraan)",
+          "badge": null,
+          "note": null
+        },
+        "abdullah-son": {
+          "role": "Putra (wafat saat kecil)",
+          "lifespan": "",
+          "badge": null,
+          "note": "Putra Nabi Muhammad ﷺ dan Khadijah yang lahir di Makkah dan wafat pada masa kanak-kanak."
+        },
+        "ibrahim-son": {
+          "role": "Putra bungsu (dari Mariyah al-Qibthiyah)",
+          "lifespan": "sek. 630–632 M (8–10 H)",
+          "badge": null,
+          "note": "Lahir di Madinah dari Mariyah al-Qibthiyah dan wafat saat bayi pada tahun 10 H."
+        },
+        "al-hasan": {
+          "role": "Cucu sulung Nabi ﷺ (putra Ali & Fatimah)",
+          "lifespan": "sek. 625–670 M (3–50 H)",
+          "badge": null,
+          "note": "Cucu Nabi Muhammad ﷺ; dikenal dalam sejarah Islam karena menyerahkan kekhalifahan pada 41 H demi persatuan umat."
+        },
+        "al-husayn": {
+          "role": "Cucu Nabi ﷺ (putra Ali & Fatimah)",
+          "lifespan": "sek. 626–680 M (4–61 H)",
+          "badge": null,
+          "note": "Cucu Nabi Muhammad ﷺ; syahid di Karbala pada tahun 61 H (680 M)."
+        }
+      },
+      "edges": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Menikah",
+        null,
+        null,
+        "Ibu susuan",
+        null,
+        null,
+        null,
+        "Pernikahan pertama",
+        null,
+        "Sepupu",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
     }
   },
   "ibn-battuta": {
@@ -1081,7 +1661,8 @@
           }
         ]
       }
-    }
+    },
+    "familyTree": null
   },
   "spaceflight-milestones": {
     "title": "Tonggak Eksplorasi Antariksa",
@@ -1363,6 +1944,7 @@
           }
         ]
       }
-    }
+    },
+    "familyTree": null
   }
 }

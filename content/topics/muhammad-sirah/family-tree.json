@@ -1,0 +1,513 @@
+{
+  "rootNodeId": "muhammad-pbuh",
+  "title": {
+    "en": "Prophetic Lineage & Family Tree (Adam AS → Muhammad ﷺ)",
+    "id": "Silsilah & Pohon Keluarga Nabi Muhammad ﷺ (Adam AS → Nabi Muhammad ﷺ)"
+  },
+  "subtitle": {
+    "en": "Full classical genealogy from Adam AS through Nuh AS, Ibrahim AS, Isma'il AS, Adnan, and Hashim down to Muhammad ﷺ, his spouses, children, and grandchildren.",
+    "id": "Silsilah klasik lengkap dari Nabi Adam AS melalui Nuh AS, Ibrahim AS, Isma'il AS, Adnan, dan Hasyim hingga Nabi Muhammad ﷺ, para istri, putra-putri, dan cucu beliau."
+  },
+  "note": {
+    "en": "Classical scholars (al-Bukhari, Ibn Ishaq/Ibn Hisham) treat the 21-generation chain from Muhammad ﷺ back to Adnan as unanimously preserved. Between Adnan and Isma'il AS, classical genealogists agree on the descent while noting variations in the number and spelling of intermediate names; earlier links from Ibrahim AS back to Adam AS follow classical Sirah and Tarikh accounts (Ibn Ishaq pp. 3–4; al-Tabari Vol. 1).",
+    "id": "Ulama klasik (al-Bukhari, Ibnu Ishaq/Ibnu Hisyam) sepakat bahwa 21 generasi dari Nabi Muhammad ﷺ hingga Adnan terjaga kuat. Antara Adnan dan Isma'il AS, para ahli nasab sepakat atas garis keturunannya namun mencatat perbedaan jumlah dan ejaan nama perantara; garis dari Ibrahim AS ke Adam AS mengikuti catatan klasik Sirah & Tarikh (Ibnu Ishaq hlm. 3–4; ath-Thabari Jilid 1)."
+  },
+  "generations": [
+    {
+      "id": "gen-adam-nuh",
+      "layout": "chain",
+      "confidence": 1,
+      "sourceNote": {
+        "en": "Ibn Ishaq (pp. 3–4) & al-Tabari Vol. 1",
+        "id": "Ibnu Ishaq (hlm. 3–4) & ath-Thabari Jilid 1"
+      },
+      "label": {
+        "en": "1. Adam AS → Nuh AS (Prophetic Primordial Lineage)",
+        "id": "1. Adam AS → Nuh AS (Garis Awal Kemanusiaan)"
+      }
+    },
+    {
+      "id": "gen-nuh-ibrahim",
+      "layout": "chain",
+      "confidence": 1,
+      "sourceNote": {
+        "en": "Ibn Ishaq (pp. 3–4) & al-Tabari Vol. 1",
+        "id": "Ibnu Ishaq (hlm. 3–4) & ath-Thabari Jilid 1"
+      },
+      "label": {
+        "en": "2. Sam ibn Nuh → Ibrahim AS (Abrahamic Lineage)",
+        "id": "2. Sam bin Nuh → Ibrahim AS (Garis Kenabian Ibrahim)"
+      }
+    },
+    {
+      "id": "gen-ibrahim-adnan",
+      "layout": "chain",
+      "confidence": 2,
+      "sourceNote": {
+        "en": "Descent from Isma'il AS agreed; exact intermediate names vary (Ibn Ishaq, Ibn Sa'd, al-Tabari)",
+        "id": "Keturunan Isma'il AS disepakati; rincian nama perantara bervariasi (Ibnu Ishaq, Ibnu Sa'd, ath-Thabari)"
+      },
+      "label": {
+        "en": "3. Isma'il AS → Udad (Pre-Adnan Lineage)",
+        "id": "3. Isma'il AS → Udad (Perantara Pra-Adnan)"
+      }
+    },
+    {
+      "id": "gen-adnan-hashim",
+      "layout": "chain",
+      "confidence": 0,
+      "sourceNote": {
+        "en": "Unanimously preserved chain (Sahih al-Bukhari & Ibn Ishaq pp. 1–3, 58–68)",
+        "id": "Rangkaian nasab disepakati ulama (Shahih al-Bukhari & Ibnu Ishaq hlm. 1–3, 58–68)"
+      },
+      "label": {
+        "en": "4. Adnan → Hashim (Preserved Arab Lineage)",
+        "id": "4. Adnan → Hasyim (Nasab Arab Terjaga)"
+      }
+    },
+    {
+      "id": "gen-grandparents",
+      "layout": "row",
+      "confidence": 0,
+      "label": {
+        "en": "5. Grandfather",
+        "id": "5. Kakek"
+      }
+    },
+    {
+      "id": "gen-parents",
+      "layout": "row",
+      "confidence": 0,
+      "label": {
+        "en": "6. Parents, Uncles, Foster Family & In-Laws",
+        "id": "6. Orang Tua, Paman, Ibu Susuan & Mertua"
+      }
+    },
+    {
+      "id": "gen-prophet",
+      "layout": "row",
+      "confidence": 0,
+      "label": {
+        "en": "7. Prophet Muhammad ﷺ, Spouses & Cousins",
+        "id": "7. Nabi Muhammad ﷺ, Istri & Sepupu"
+      }
+    },
+    {
+      "id": "gen-children",
+      "layout": "row",
+      "confidence": 0,
+      "label": {
+        "en": "8. Children & Sons-in-Law",
+        "id": "8. Putra-Putri & Menantu"
+      }
+    },
+    {
+      "id": "gen-grandchildren",
+      "layout": "row",
+      "confidence": 0,
+      "label": {
+        "en": "9. Grandchildren",
+        "id": "9. Cucu"
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "id": "adam-as",
+      "generationId": "gen-adam-nuh",
+      "personId": null,
+      "name": "Adam AS",
+      "badge": { "en": "Prophet", "id": "Nabi AS" },
+      "role": { "en": "First Human & First Prophet", "id": "Manusia & Nabi Pertama" },
+      "note": {
+        "en": "Father of humanity and first prophet in Islamic tradition (Qur'an 3:33; Ibn Ishaq pp. 3–4).",
+        "id": "Bapak seluruh umat manusia dan nabi pertama dalam tradisi Islam (QS 3:33; Ibnu Ishaq hlm. 3–4)."
+      }
+    },
+    { "id": "shith", "generationId": "gen-adam-nuh", "personId": null, "name": "Shith (Seth)", "role": { "en": "Son of Adam AS", "id": "Putra Adam AS" } },
+    { "id": "yanish", "generationId": "gen-adam-nuh", "personId": null, "name": "Yanish (Enosh)", "role": { "en": "Son of Shith", "id": "Putra Shith" } },
+    { "id": "qaynan", "generationId": "gen-adam-nuh", "personId": null, "name": "Qaynan", "role": { "en": "Son of Yanish", "id": "Putra Yanish" } },
+    { "id": "mahlil", "generationId": "gen-adam-nuh", "personId": null, "name": "Mahlil", "role": { "en": "Son of Qaynan", "id": "Putra Qaynan" } },
+    { "id": "yarid", "generationId": "gen-adam-nuh", "personId": null, "name": "Yarid", "role": { "en": "Son of Mahlil", "id": "Putra Mahlil" } },
+    {
+      "id": "idris-as",
+      "generationId": "gen-adam-nuh",
+      "personId": null,
+      "name": "Idris AS (Akhnukh)",
+      "badge": { "en": "Prophet", "id": "Nabi AS" },
+      "role": { "en": "Prophet in early lineage", "id": "Nabi (Akhnukh)" },
+      "note": {
+        "en": "Identified by Ibn Hisham as Akhnukh; noted as an early prophet associated with writing and wisdom.",
+        "id": "Diidentifikasi Ibnu Hisyam sebagai Akhnukh; dikenal dalam riwayat klasik sebagai nabi awal yang diberi hikmah dan tulisan."
+      }
+    },
+    { "id": "mattushalakh", "generationId": "gen-adam-nuh", "personId": null, "name": "Mattushalakh", "role": { "en": "Son of Akhnukh (Idris AS)", "id": "Putra Akhnukh (Idris AS)" } },
+    { "id": "lamk", "generationId": "gen-adam-nuh", "personId": null, "name": "Lamk", "role": { "en": "Father of Nuh AS", "id": "Ayah Nabi Nuh AS" } },
+    {
+      "id": "nuh-as",
+      "generationId": "gen-adam-nuh",
+      "personId": null,
+      "name": "Nuh AS (Noah)",
+      "badge": { "en": "Prophet", "id": "Nabi AS" },
+      "role": { "en": "Prophet of the Flood", "id": "Nabi & Rasul Ulul Azmi" },
+      "note": {
+        "en": "Messenger chosen by God (Qur'an 3:33); humanity's post-Flood lineage continued through his sons including Sam.",
+        "id": "Rasul pilihan Allah (QS 3:33); keturunan manusia setelah banjir besar berlanjut melalui putra-putranya termasuk Sam."
+      }
+    },
+
+    { "id": "sam", "generationId": "gen-nuh-ibrahim", "personId": null, "name": "Sam (Shem)", "role": { "en": "Son of Nuh AS", "id": "Putra Nabi Nuh AS" } },
+    { "id": "arfakhshadh", "generationId": "gen-nuh-ibrahim", "personId": null, "name": "Arfakhshadh", "role": { "en": "Son of Sam", "id": "Putra Sam" } },
+    { "id": "shalikh", "generationId": "gen-nuh-ibrahim", "personId": null, "name": "Shalikh", "role": { "en": "Son of Arfakhshadh", "id": "Putra Arfakhshadh" } },
+    { "id": "aybar", "generationId": "gen-nuh-ibrahim", "personId": null, "name": "Aybar", "role": { "en": "Son of Shalikh", "id": "Putra Shalikh" } },
+    { "id": "falikh", "generationId": "gen-nuh-ibrahim", "personId": null, "name": "Falikh", "role": { "en": "Son of Aybar", "id": "Putra Aybar" } },
+    { "id": "rau", "generationId": "gen-nuh-ibrahim", "personId": null, "name": "Ra'u", "role": { "en": "Son of Falikh", "id": "Putra Falikh" } },
+    { "id": "sarugh", "generationId": "gen-nuh-ibrahim", "personId": null, "name": "Sarugh", "role": { "en": "Son of Ra'u", "id": "Putra Ra'u" } },
+    { "id": "nahur-anc", "generationId": "gen-nuh-ibrahim", "personId": null, "name": "Nahur", "role": { "en": "Grandfather of Ibrahim AS", "id": "Kakek Nabi Ibrahim AS" } },
+    { "id": "tarih", "generationId": "gen-nuh-ibrahim", "personId": null, "name": "Tarih (Azar)", "role": { "en": "Father of Ibrahim AS", "id": "Ayah Nabi Ibrahim AS" } },
+    {
+      "id": "ibrahim-as",
+      "generationId": "gen-nuh-ibrahim",
+      "personId": null,
+      "name": "Ibrahim AS (Abraham)",
+      "badge": { "en": "Prophet", "id": "Nabi AS" },
+      "role": { "en": "Khalilullah & Patriarch", "id": "Khalilullah & Bapak Para Nabi" },
+      "note": {
+        "en": "Together with his son Isma'il AS, raised the foundations of the Ka'bah in Mecca (Qur'an 2:127).",
+        "id": "Bersama putranya Nabi Isma'il AS meninggikan fondasi Ka'bah di Makkah (QS 2:127)."
+      }
+    },
+
+    {
+      "id": "ismail-as",
+      "generationId": "gen-ibrahim-adnan",
+      "personId": null,
+      "name": "Isma'il AS (Ishmael)",
+      "badge": { "en": "Prophet", "id": "Nabi AS" },
+      "role": { "en": "Eldest son of Ibrahim AS", "id": "Putra Sulung Ibrahim AS" },
+      "note": {
+        "en": "Settled in Mecca with Hajar; ancestor of the Adnanite Arabs (Qur'an 2:127; Ibn Ishaq pp. 3–4).",
+        "id": "Menetap di Makkah bersama Hajar; leluhur bangsa Arab Adnaniyah (QS 2:127; Ibnu Ishaq hlm. 3–4)."
+      }
+    },
+    { "id": "nabit", "generationId": "gen-ibrahim-adnan", "personId": null, "name": "Nabit (or Qaydar)", "role": { "en": "Son of Isma'il AS (traditions vary)", "id": "Putra Isma'il AS (riwayat beragam)" } },
+    { "id": "yashjub", "generationId": "gen-ibrahim-adnan", "personId": null, "name": "Yashjub", "role": { "en": "Intermediate ancestor", "id": "Leluhur perantara" } },
+    { "id": "yarub", "generationId": "gen-ibrahim-adnan", "personId": null, "name": "Ya'rub", "role": { "en": "Intermediate ancestor", "id": "Leluhur perantara" } },
+    { "id": "tayrah", "generationId": "gen-ibrahim-adnan", "personId": null, "name": "Tayrah", "role": { "en": "Intermediate ancestor", "id": "Leluhur perantara" } },
+    { "id": "nahur-hijaz", "generationId": "gen-ibrahim-adnan", "personId": null, "name": "Nahur (Hijaz)", "role": { "en": "Intermediate ancestor", "id": "Leluhur perantara" } },
+    { "id": "muqawwim", "generationId": "gen-ibrahim-adnan", "personId": null, "name": "Muqawwim", "role": { "en": "Intermediate ancestor", "id": "Leluhur perantara" } },
+    { "id": "udad", "generationId": "gen-ibrahim-adnan", "personId": null, "name": "Udad (Udd)", "role": { "en": "Father of Adnan", "id": "Ayah Adnan" } },
+
+    {
+      "id": "adnan",
+      "generationId": "gen-adnan-hashim",
+      "personId": null,
+      "name": "Adnan",
+      "badge": { "en": "21st", "id": "ke-21" },
+      "role": { "en": "Unanimously agreed lineage root", "id": "Batas nasab yang disepakati" },
+      "note": {
+        "en": "Unanimously accepted stopping point of well-preserved Arab genealogy in classical Hadith & Sirah.",
+        "id": "Batas silsilah yang disepakati ketepatannya dalam riwayat Hadis dan Sirah klasik."
+      }
+    },
+    { "id": "maadd", "generationId": "gen-adnan-hashim", "personId": null, "name": "Ma'add", "role": { "en": "Son of Adnan", "id": "Putra Adnan" } },
+    { "id": "nizar", "generationId": "gen-adnan-hashim", "personId": null, "name": "Nizar", "role": { "en": "Son of Ma'add", "id": "Putra Ma'add" } },
+    { "id": "mudar", "generationId": "gen-adnan-hashim", "personId": null, "name": "Mudar", "role": { "en": "Progenitor of Mudar", "id": "Leluhur Bani Mudhar" } },
+    { "id": "ilyas", "generationId": "gen-adnan-hashim", "personId": null, "name": "Ilyas", "role": { "en": "Son of Mudar", "id": "Putra Mudhar" } },
+    { "id": "mudrikah", "generationId": "gen-adnan-hashim", "personId": null, "name": "Mudrikah", "role": { "en": "Son of Ilyas", "id": "Putra Ilyas" } },
+    { "id": "khuzaymah", "generationId": "gen-adnan-hashim", "personId": null, "name": "Khuzaymah", "role": { "en": "Son of Mudrikah", "id": "Putra Mudrikah" } },
+    { "id": "kinanah", "generationId": "gen-adnan-hashim", "personId": null, "name": "Kinanah", "role": { "en": "Progenitor of Banu Kinanah", "id": "Leluhur Bani Kinanah" } },
+    { "id": "al-nadr", "generationId": "gen-adnan-hashim", "personId": null, "name": "al-Nadr", "role": { "en": "Son of Kinanah", "id": "Putra Kinanah" } },
+    { "id": "malik", "generationId": "gen-adnan-hashim", "personId": null, "name": "Malik", "role": { "en": "Son of al-Nadr", "id": "Putra al-Nadr" } },
+    {
+      "id": "fihr-quraysh",
+      "generationId": "gen-adnan-hashim",
+      "personId": null,
+      "name": "Fihr (Quraysh)",
+      "badge": { "en": "Quraysh", "id": "Quraisy" },
+      "role": { "en": "Progenitor of Quraysh", "id": "Leluhur kabilah Quraisy" },
+      "note": {
+        "en": "Classical genealogists generally identify Fihr as the eponym of the Quraysh confederation.",
+        "id": "Ahli nasab klasik umumnya menisbatkan nama kabilah Quraisy kepada Fihr."
+      }
+    },
+    { "id": "ghalib", "generationId": "gen-adnan-hashim", "personId": null, "name": "Ghalib", "role": { "en": "Son of Fihr", "id": "Putra Fihr" } },
+    { "id": "luayy", "generationId": "gen-adnan-hashim", "personId": null, "name": "Lu'ayy", "role": { "en": "Son of Ghalib", "id": "Putra Ghalib" } },
+    { "id": "kab", "generationId": "gen-adnan-hashim", "personId": null, "name": "Ka'b", "role": { "en": "Son of Lu'ayy", "id": "Putra Lu'ayy" } },
+    { "id": "murrah", "generationId": "gen-adnan-hashim", "personId": null, "name": "Murrah", "role": { "en": "Son of Ka'b", "id": "Putra Ka'b" } },
+    { "id": "kilab", "generationId": "gen-adnan-hashim", "personId": null, "name": "Kilab", "role": { "en": "Father of Qusayy", "id": "Ayah Qusayy" } },
+    {
+      "id": "qusayy",
+      "generationId": "gen-adnan-hashim",
+      "personId": null,
+      "name": "Qusayy ibn Kilab",
+      "role": { "en": "Unifier of Mecca & Ka'bah custodian", "id": "Pemersatu Makkah & pemegang kunci Ka'bah" },
+      "note": {
+        "en": "Gathered Quraysh clans into Mecca and organized pilgrimage hospitality (al-Rifadah & al-Siqayah).",
+        "id": "Menghimpun klan-klan Quraisy di Makkah dan menata pelayanan jamaah haji."
+      }
+    },
+    { "id": "abd-manaf", "generationId": "gen-adnan-hashim", "personId": null, "name": "Abd Manaf", "role": { "en": "Great-great-grandfather", "id": "Moyang Nabi ﷺ" } },
+    {
+      "id": "hashim",
+      "generationId": "gen-adnan-hashim",
+      "personId": null,
+      "name": "Hashim ibn Abd Manaf",
+      "badge": { "en": "Banu Hashim", "id": "Bani Hasyim" },
+      "role": { "en": "Great-grandfather & clan founder", "id": "Kakek buyut & pendiri Bani Hasyim" },
+      "note": {
+        "en": "Established Mecca's seasonal trade caravans (winter to Yemen, summer to Syria) and served pilgrims.",
+        "id": "Merintis jalur kafilah dagang musim dingin ke Yaman dan musim panas ke Syam."
+      }
+    },
+
+    {
+      "id": "abd-al-muttalib",
+      "generationId": "gen-grandparents",
+      "personId": "abd-al-muttalib"
+    },
+    {
+      "id": "abdullah-father",
+      "generationId": "gen-parents",
+      "personId": null,
+      "name": "Abdullah ibn Abd al-Muttalib",
+      "lifespan": { "en": "c. 545–570 CE", "id": "sek. 545–570 M" },
+      "role": { "en": "Father of Muhammad ﷺ", "id": "Ayahanda Nabi Muhammad ﷺ" },
+      "note": {
+        "en": "Son of Abd al-Muttalib; passed away in Yathrib (Medina) during a return trade journey before or shortly after his son's birth.",
+        "id": "Putra Abdul Muthalib; wafat di Yatsrib (Madinah) saat perjalanan dagang menjelang atau tak lama setelah kelahiran Nabi ﷺ."
+      }
+    },
+    { "id": "aminah", "generationId": "gen-parents", "personId": "aminah-bint-wahb" },
+    { "id": "halimah", "generationId": "gen-parents", "personId": "halimah-al-sa-diyyah", "badge": { "en": "Foster", "id": "Susuan" } },
+    { "id": "abu-talib", "generationId": "gen-parents", "personId": "abu-talib" },
+    { "id": "hamzah", "generationId": "gen-parents", "personId": "hamzah-ibn-abd-al-muttalib" },
+    { "id": "abu-lahab", "generationId": "gen-parents", "personId": "abu-lahab" },
+    { "id": "abu-bakr", "generationId": "gen-parents", "personId": "abu-bakr" },
+
+    {
+      "id": "muhammad-pbuh",
+      "generationId": "gen-prophet",
+      "personId": "muhammad-pbuh",
+      "highlight": true,
+      "badge": { "en": "Prophet ﷺ", "id": "Nabi ﷺ" }
+    },
+    { "id": "khadijah", "generationId": "gen-prophet", "personId": "khadijah-bint-khuwaylid", "badge": { "en": "1st Wife", "id": "Istri Pertama" } },
+    { "id": "aishah", "generationId": "gen-prophet", "personId": "aishah-bint-abi-bakr", "badge": { "en": "Wife", "id": "Istri" } },
+    { "id": "waraqah", "generationId": "gen-prophet", "personId": "waraqah-ibn-nawfal" },
+    { "id": "ali", "generationId": "gen-prophet", "personId": "ali-ibn-abi-talib" },
+    { "id": "jafar", "generationId": "gen-prophet", "personId": "ja-far-ibn-abi-talib" },
+    { "id": "uthman", "generationId": "gen-prophet", "personId": "uthman-ibn-affan" },
+
+    {
+      "id": "al-qasim",
+      "generationId": "gen-children",
+      "personId": null,
+      "name": "al-Qasim ibn Muhammad",
+      "role": { "en": "Eldest son (died in infancy)", "id": "Putra sulung (wafat saat kecil)" },
+      "note": {
+        "en": "Son of Muhammad ﷺ and Khadijah; from him the Prophet ﷺ bore the kunyah Abu al-Qasim.",
+        "id": "Putra Nabi Muhammad ﷺ dan Khadijah; dari namanya Nabi ﷺ bergelar kunyah Abu al-Qasim."
+      }
+    },
+    {
+      "id": "zaynab",
+      "generationId": "gen-children",
+      "personId": null,
+      "name": "Zaynab bint Muhammad",
+      "lifespan": { "en": "d. c. 629 CE (8 AH)", "id": "w. sek. 629 M (8 H)" },
+      "role": { "en": "Eldest daughter", "id": "Putri sulung Nabi ﷺ" },
+      "note": {
+        "en": "Eldest daughter of Muhammad ﷺ and Khadijah; married Abu al-As ibn al-Rabi'.",
+        "id": "Putri sulung Nabi Muhammad ﷺ dan Khadijah; menikah dengan Abu al-'Ash bin al-Rabi'."
+      }
+    },
+    { "id": "ruqayyah", "generationId": "gen-children", "personId": "ruqayyah-bint-muhammad" },
+    {
+      "id": "umm-kulthum",
+      "generationId": "gen-children",
+      "personId": null,
+      "name": "Umm Kulthum bint Muhammad",
+      "lifespan": { "en": "d. c. 630 CE (9 AH)", "id": "w. sek. 630 M (9 H)" },
+      "role": { "en": "Daughter of Muhammad ﷺ & Khadijah", "id": "Putri Nabi ﷺ & Khadijah" },
+      "note": {
+        "en": "Married Uthman ibn Affan after the passing of her sister Ruqayyah.",
+        "id": "Dinikahi Utsman bin Affan setelah kakaknya, Ruqayyah, wafat."
+      }
+    },
+    { "id": "fatimah", "generationId": "gen-children", "personId": "fatimah-bint-muhammad" },
+    {
+      "id": "abdullah-son",
+      "generationId": "gen-children",
+      "personId": null,
+      "name": "Abdullah (al-Tahir / al-Tayyib)",
+      "role": { "en": "Son (died in infancy)", "id": "Putra (wafat saat kecil)" },
+      "note": {
+        "en": "Son of Muhammad ﷺ and Khadijah born in Mecca, passed away in early childhood.",
+        "id": "Putra Nabi Muhammad ﷺ dan Khadijah yang lahir di Makkah dan wafat pada masa kanak-kanak."
+      }
+    },
+    {
+      "id": "ibrahim-son",
+      "generationId": "gen-children",
+      "personId": null,
+      "name": "Ibrahim ibn Muhammad",
+      "lifespan": { "en": "c. 630–632 CE (8–10 AH)", "id": "sek. 630–632 M (8–10 H)" },
+      "role": { "en": "Youngest son (with Mariyah al-Qibtiyyah)", "id": "Putra bungsu (dari Mariyah al-Qibthiyah)" },
+      "note": {
+        "en": "Born in Medina to Mariyah al-Qibtiyyah; passed away in infancy in 10 AH.",
+        "id": "Lahir di Madinah dari Mariyah al-Qibthiyah dan wafat saat bayi pada tahun 10 H."
+      }
+    },
+
+    {
+      "id": "al-hasan",
+      "generationId": "gen-grandchildren",
+      "personId": null,
+      "name": "al-Hasan ibn Ali",
+      "lifespan": { "en": "c. 625–670 CE (3–50 AH)", "id": "sek. 625–670 M (3–50 H)" },
+      "role": { "en": "Eldest grandson (son of Ali & Fatimah)", "id": "Cucu sulung Nabi ﷺ (putra Ali & Fatimah)" },
+      "note": {
+        "en": "Grandson of Prophet Muhammad ﷺ; remembered in Islamic history for relinquishing the caliphate in 41 AH to unite the community.",
+        "id": "Cucu Nabi Muhammad ﷺ; dikenal dalam sejarah Islam karena menyerahkan kekhalifahan pada 41 H demi persatuan umat."
+      }
+    },
+    {
+      "id": "al-husayn",
+      "generationId": "gen-grandchildren",
+      "personId": null,
+      "name": "al-Husayn ibn Ali",
+      "lifespan": { "en": "c. 626–680 CE (4–61 AH)", "id": "sek. 626–680 M (4–61 H)" },
+      "role": { "en": "Grandson (son of Ali & Fatimah)", "id": "Cucu Nabi ﷺ (putra Ali & Fatimah)" },
+      "note": {
+        "en": "Grandson of Prophet Muhammad ﷺ; martyred at Karbala in 61 AH (680 CE).",
+        "id": "Cucu Nabi Muhammad ﷺ; syahid di Karbala pada tahun 61 H (680 M)."
+      }
+    }
+  ],
+  "edges": [
+    { "from": "adam-as", "to": "shith", "type": "parent" },
+    { "from": "shith", "to": "yanish", "type": "parent" },
+    { "from": "yanish", "to": "qaynan", "type": "parent" },
+    { "from": "qaynan", "to": "mahlil", "type": "parent" },
+    { "from": "mahlil", "to": "yarid", "type": "parent" },
+    { "from": "yarid", "to": "idris-as", "type": "parent" },
+    { "from": "idris-as", "to": "mattushalakh", "type": "parent" },
+    { "from": "mattushalakh", "to": "lamk", "type": "parent" },
+    { "from": "lamk", "to": "nuh-as", "type": "parent" },
+    { "from": "nuh-as", "to": "sam", "type": "parent" },
+
+    { "from": "sam", "to": "arfakhshadh", "type": "parent" },
+    { "from": "arfakhshadh", "to": "shalikh", "type": "parent" },
+    { "from": "shalikh", "to": "aybar", "type": "parent" },
+    { "from": "aybar", "to": "falikh", "type": "parent" },
+    { "from": "falikh", "to": "rau", "type": "parent" },
+    { "from": "rau", "to": "sarugh", "type": "parent" },
+    { "from": "sarugh", "to": "nahur-anc", "type": "parent" },
+    { "from": "nahur-anc", "to": "tarih", "type": "parent" },
+    { "from": "tarih", "to": "ibrahim-as", "type": "parent" },
+    { "from": "ibrahim-as", "to": "ismail-as", "type": "parent" },
+
+    { "from": "ismail-as", "to": "nabit", "type": "parent" },
+    { "from": "nabit", "to": "yashjub", "type": "parent" },
+    { "from": "yashjub", "to": "yarub", "type": "parent" },
+    { "from": "yarub", "to": "tayrah", "type": "parent" },
+    { "from": "tayrah", "to": "nahur-hijaz", "type": "parent" },
+    { "from": "nahur-hijaz", "to": "muqawwim", "type": "parent" },
+    { "from": "muqawwim", "to": "udad", "type": "parent" },
+    { "from": "udad", "to": "adnan", "type": "parent" },
+
+    { "from": "adnan", "to": "maadd", "type": "parent" },
+    { "from": "maadd", "to": "nizar", "type": "parent" },
+    { "from": "nizar", "to": "mudar", "type": "parent" },
+    { "from": "mudar", "to": "ilyas", "type": "parent" },
+    { "from": "ilyas", "to": "mudrikah", "type": "parent" },
+    { "from": "mudrikah", "to": "khuzaymah", "type": "parent" },
+    { "from": "khuzaymah", "to": "kinanah", "type": "parent" },
+    { "from": "kinanah", "to": "al-nadr", "type": "parent" },
+    { "from": "al-nadr", "to": "malik", "type": "parent" },
+    { "from": "malik", "to": "fihr-quraysh", "type": "parent" },
+    { "from": "fihr-quraysh", "to": "ghalib", "type": "parent" },
+    { "from": "ghalib", "to": "luayy", "type": "parent" },
+    { "from": "luayy", "to": "kab", "type": "parent" },
+    { "from": "kab", "to": "murrah", "type": "parent" },
+    { "from": "murrah", "to": "kilab", "type": "parent" },
+    { "from": "kilab", "to": "qusayy", "type": "parent" },
+    { "from": "qusayy", "to": "abd-manaf", "type": "parent" },
+    { "from": "abd-manaf", "to": "hashim", "type": "parent" },
+    { "from": "hashim", "to": "abd-al-muttalib", "type": "parent" },
+
+    { "from": "abd-al-muttalib", "to": "abdullah-father", "type": "parent" },
+    { "from": "abd-al-muttalib", "to": "abu-talib", "type": "parent" },
+    { "from": "abd-al-muttalib", "to": "hamzah", "type": "parent" },
+    { "from": "abd-al-muttalib", "to": "abu-lahab", "type": "parent" },
+    { "from": "abdullah-father", "to": "aminah", "type": "spouse", "label": { "en": "Marriage", "id": "Menikah" } },
+    { "from": "abdullah-father", "to": "muhammad-pbuh", "type": "parent" },
+    { "from": "aminah", "to": "muhammad-pbuh", "type": "parent" },
+    { "from": "halimah", "to": "muhammad-pbuh", "type": "foster", "label": { "en": "Foster mother", "id": "Ibu susuan" } },
+    { "from": "abu-bakr", "to": "aishah", "type": "parent" },
+    { "from": "abu-talib", "to": "ali", "type": "parent" },
+    { "from": "abu-talib", "to": "jafar", "type": "parent" },
+    { "from": "muhammad-pbuh", "to": "khadijah", "type": "spouse", "label": { "en": "First marriage", "id": "Pernikahan pertama" } },
+    { "from": "muhammad-pbuh", "to": "aishah", "type": "spouse" },
+    { "from": "khadijah", "to": "waraqah", "type": "kin", "label": { "en": "Cousins", "id": "Sepupu" } },
+    { "from": "muhammad-pbuh", "to": "al-qasim", "type": "parent" },
+    { "from": "muhammad-pbuh", "to": "zaynab", "type": "parent" },
+    { "from": "muhammad-pbuh", "to": "ruqayyah", "type": "parent" },
+    { "from": "muhammad-pbuh", "to": "umm-kulthum", "type": "parent" },
+    { "from": "muhammad-pbuh", "to": "fatimah", "type": "parent" },
+    { "from": "muhammad-pbuh", "to": "abdullah-son", "type": "parent" },
+    { "from": "muhammad-pbuh", "to": "ibrahim-son", "type": "parent" },
+    { "from": "khadijah", "to": "al-qasim", "type": "parent" },
+    { "from": "khadijah", "to": "zaynab", "type": "parent" },
+    { "from": "khadijah", "to": "ruqayyah", "type": "parent" },
+    { "from": "khadijah", "to": "umm-kulthum", "type": "parent" },
+    { "from": "khadijah", "to": "fatimah", "type": "parent" },
+    { "from": "khadijah", "to": "abdullah-son", "type": "parent" },
+    { "from": "uthman", "to": "ruqayyah", "type": "spouse" },
+    { "from": "ali", "to": "fatimah", "type": "spouse" },
+    { "from": "ali", "to": "al-hasan", "type": "parent" },
+    { "from": "fatimah", "to": "al-hasan", "type": "parent" },
+    { "from": "ali", "to": "al-husayn", "type": "parent" },
+    { "from": "fatimah", "to": "al-husayn", "type": "parent" }
+  ],
+  "sources": [
+    {
+      "sourceId": "quran",
+      "section": "Surah al-Baqarah (Ibrahim & Isma'il raising the Ka'bah) & Surah Ali 'Imran (Lineage of Adam, Nuh & Ibrahim)",
+      "locator": "QS 2:127; 3:33–34",
+      "edition": "Quran.com",
+      "verified": true,
+      "url": "https://quran.com/2/127"
+    },
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Book of Virtues of the Ansar — Preserved Prophetic Lineage up to Adnan",
+      "locator": "Sahih al-Bukhari #3851",
+      "edition": "Sunnah.com",
+      "verified": true,
+      "url": "https://sunnah.com/bukhari:3851"
+    },
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Hisham & Ibn Ishaq, Genealogy of the Prophet back to Adam, Hashim, Abd al-Muttalib & Khadijah",
+      "locator": "pp. 3–4; 58–69; 82",
+      "edition": "Oxford trans. A. Guillaume (1955)",
+      "verified": true
+    },
+    {
+      "sourceId": "al-tabari-tarikh",
+      "section": "Tarikh al-Rusul wa'l-Muluk — Prophets from Adam to Ibrahim and Meccan Ancestry",
+      "locator": "Vol. 1 (Prophets & Patriarchs) & Vol. 6 (Muhammad at Mecca)",
+      "edition": "Tarikh / SUNY Press History of al-Tabari",
+      "verified": false
+    },
+    {
+      "sourceId": "ibn-sad-tabaqat",
+      "section": "Kitab al-Tabaqat al-Kabir — Genealogy, Wives & Children of the Prophet",
+      "locator": "Genealogy, Wives & Children sections",
+      "edition": "Kitab al-Tabaqat al-Kabir (classical edition)",
+      "verified": false
+    }
+  ]
+}

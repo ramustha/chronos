@@ -251,6 +251,14 @@ export function normalizeDataset(raw) {
     },
     chapters,
     peopleProfiles,
+    familyTree: raw.familyTree
+      ? {
+          ...raw.familyTree,
+          sources: Array.isArray(raw.familyTree.sources)
+            ? raw.familyTree.sources.map(normalizeSource)
+            : []
+        }
+      : null,
     confidenceLevels,
     i18n: raw.i18n && typeof raw.i18n === "object" ? raw.i18n : null,
     events,

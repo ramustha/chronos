@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Chronos Topic Family Tree",
+  "type": "object",
+  "required": ["title", "subtitle", "generations", "nodes", "edges", "sources"],
+  "additionalProperties": false,
+  "properties": {
+    "rootNodeId": { "type": ["string", "null"] },
+    "title": {
+      "type": "object",
+      "required": ["en", "id"],
+      "properties": {
+        "en": { "type": "string", "minLength": 1 },
+        "id": { "type": "string", "minLength": 1 }
+      }
+    },
+    "subtitle": {
+      "type": "object",
+      "required": ["en", "id"],
+      "properties": {
+        "en": { "type": "string", "minLength": 1 },
+        "id": { "type": "string", "minLength": 1 }
+      }
+    },
+    "note": {
+      "type": ["object", "null"],
+      "properties": {
+        "en": { "type": "string" },
+        "id": { "type": "string" }
+      }
+    },
+    "generations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "label"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "layout": { "type": "string", "enum": ["row", "chain"] },
+          "confidence": { "type": ["integer", "null"], "enum": [0, 1, 2, null] },
+          "sourceNote": {
+            "type": ["object", "null"],
+            "properties": {
+              "en": { "type": "string" },
+              "id": { "type": "string" }
+            }
+          },
+          "label": {
+            "type": "object",
+            "required": ["en", "id"],
+            "properties": {
+              "en": { "type": "string", "minLength": 1 },
+              "id": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    },
+    "nodes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "generationId"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "generationId": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "personId": { "type": ["string", "null"] },
+          "name": { "type": ["string", "null"] },
+          "highlight": { "type": "boolean" },
+          "role": {
+            "type": ["object", "null"],
+            "properties": {
+              "en": { "type": "string" },
+              "id": { "type": "string" }
+            }
+          },
+          "lifespan": {
+            "type": ["object", "null"],
+            "properties": {
+              "en": { "type": "string" },
+              "id": { "type": "string" }
+            }
+          },
+          "badge": {
+            "type": ["object", "null"],
+            "properties": {
+              "en": { "type": "string" },
+              "id": { "type": "string" }
+            }
+          },
+          "note": {
+            "type": ["object", "null"],
+            "properties": {
+              "en": { "type": "string" },
+              "id": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["from", "to", "type"],
+        "properties": {
+          "from": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "to": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "type": { "type": "string", "enum": ["parent", "spouse", "foster", "kin"] },
+          "label": {
+            "type": ["object", "null"],
+            "properties": {
+              "en": { "type": "string" },
+              "id": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["sourceId", "section", "locator", "verified"],
+        "properties": {
+          "sourceId": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "section": { "type": "string", "minLength": 1 },
+          "locator": { "type": "string", "minLength": 1 },
+          "edition": { "type": ["string", "null"] },
+          "verified": { "type": "boolean" },
+          "url": { "type": ["string", "null"] },
+          "reliabilityNote": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}

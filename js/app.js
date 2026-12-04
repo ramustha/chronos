@@ -3,6 +3,7 @@ import {
   createStarterTemplate
 } from "./schema-normalizer.js";
 import { Map2DView } from "./map-2d-view.js";
+import { FamilyTreeView } from "./family-tree-view.js";
 import { GuidedTour } from "./tour.js";
 import {
   t,
@@ -27,7 +28,9 @@ const state = {
   detailEventId: null,
   profilePersonName: null,
   popupPersonName: null,
+  popupTreeNode: null,
   popupPersonStack: [],
+  peopleSubMode: "list", // "list" | "tree"
   peopleSearchQuery: "",
   theme: "dark",
   mapStyle: "satellite",
@@ -44,6 +47,7 @@ const state = {
 
 const els = {};
 let map2DView = null;
+let familyTreeView = null;
 let guidedTour = null;
 let scrollObserver = null;
 let suppressScrollSyncUntil = 0;
@@ -69,13 +73,14 @@ function cacheDom() {
     "view-person-profile", "person-profile-article",
     "search-input", "confidence-pills", "who-banner", "who-banner-text",
     "clear-who-btn", "story-scroll", "topic-category", "era-badge",
-    "edit-topic-btn", "topic-title", "topic-subtitle", "chapter-nav", "dataset-disclaimer",
+    "edit-topic-btn", "topic-title", "topic-subtitle", "chapter-nav", "open-family-tree-btn", "dataset-disclaimer",
     "dataset-date-note", "story-feed", "prev-btn", "play-btn", "play-icon",
     "pause-icon", "next-btn", "step-status", "progress-fill",
     "map2d-container", "map-loading", "route-toggle-btn",
     "reset-view-btn", "map-active-place", "edit-active-place-btn",
     "causes-section", "causes-grid", "timeline-chapters",
-    "people-search-input", "people-grid", "toast"
+    "people-subtabs", "subtab-people-list", "subtab-family-tree", "people-search-wrap",
+    "people-search-input", "people-grid", "family-tree-panel", "toast"
   ].forEach((id) => {
     els[id] = $(id);
   });
@@ -556,15 +561,24 @@ function activateDataset(baseDataset, { resetFiltersState = true } = {}) {
   });
   renderTimelineBoard();
   renderPeopleDirectory();
+  syncFamilyTreeAvailability();
 
-  // Keep dedicated open page & open person popup refreshed on language switch
+  // Keep dedicated open page & open person/tree popup refreshed on language switch
   if (state.activeView === "event-detail" && state.detailEventId) {
     renderEventDetailPage(state.detailEventId);
   } else if (state.activeView === "person-profile" && state.profilePersonName) {
     renderPersonProfilePage(state.profilePersonName);
   }
-  if (state.popupPersonName && !els["person-modal"].classList.contains("hidden")) {
-    renderPersonPopup();
+  if (!els["person-modal"].classList.contains("hidden")) {
+    if (state.popupPersonName) {
+      renderPersonPopup();
+    } else if (state.popupTreeNode && state.dataset.familyTree) {
+      const latestNode = state.dataset.familyTree.nodes.find((n) => n.id === state.popupTreeNode.id);
+      if (latestNode) {
+        state.popupTreeNode = latestNode;
+        renderTreeNodePopup();
+      }
+    }
   }
 }
 
@@ -592,6 +606,8 @@ function showView(viewName, { pushHash = false, hashValue = null } = {}) {
 
   if (viewName === "story") {
     requestAnimationFrame(() => map2DView?.invalidate());
+  } else if (viewName === "people" && state.peopleSubMode === "tree") {
+    requestAnimationFrame(() => familyTreeView?.drawEdges());
   } else if (viewName === "event-detail") {
     els["view-event-detail"].scrollTop = 0;
   } else if (viewName === "person-profile") {
@@ -647,10 +663,57 @@ function applyHashRoute() {
     showView("timeline", { pushHash: false });
     return;
   } else if (h === "#people") {
+    setPeopleSubMode("list");
+    showView("people", { pushHash: false });
+    return;
+  } else if (h === "#family" && state.dataset.familyTree) {
+    setPeopleSubMode("tree");
     showView("people", { pushHash: false });
     return;
   }
   showView("story", { pushHash: false });
+}
+
+function syncFamilyTreeAvailability() {
+  const hasTree = Boolean(state.dataset?.familyTree);
+  els["open-family-tree-btn"].classList.toggle("hidden", !hasTree);
+  els["people-subtabs"].classList.toggle("hidden", !hasTree);
+  if (!hasTree && state.peopleSubMode === "tree") {
+    state.peopleSubMode = "list";
+  }
+  setPeopleSubMode(state.peopleSubMode);
+  if (hasTree) {
+    if (!familyTreeView) {
+      familyTreeView = new FamilyTreeView(els["family-tree-panel"], {
+        onOpenPerson: (personName) => openPersonPopup(personName),
+        onOpenTreeNode: (node) => openTreeNodePopup(node),
+        buildSourceItem: buildSourceItemElement,
+        makeEditIconLink
+      });
+    }
+    familyTreeView.render(state.dataset.familyTree, state.lang, state.dataset.confidenceLevels);
+  } else {
+    els["family-tree-panel"].innerHTML = "";
+  }
+}
+
+function setPeopleSubMode(mode) {
+  const hasTree = Boolean(state.dataset?.familyTree);
+  state.peopleSubMode = mode === "tree" && hasTree ? "tree" : "list";
+  const isTree = state.peopleSubMode === "tree";
+
+  els["subtab-people-list"].classList.toggle("is-active", !isTree);
+  els["subtab-people-list"].setAttribute("aria-selected", String(!isTree));
+  els["subtab-family-tree"].classList.toggle("is-active", isTree);
+  els["subtab-family-tree"].setAttribute("aria-selected", String(isTree));
+
+  els["people-search-wrap"].classList.toggle("hidden", isTree);
+  els["people-grid"].classList.toggle("hidden", isTree);
+  els["family-tree-panel"].classList.toggle("hidden", !isTree);
+
+  if (isTree) {
+    requestAnimationFrame(() => familyTreeView?.drawEdges());
+  }
 }
 
 /* CONFIDENCE PILLS & CHAPTER JUMP */
@@ -1843,12 +1906,36 @@ function closeGuideModal() {
 function openPersonPopup(personName, { pushStack = false } = {}) {
   if (!personName || !state.dataset?.facets?.peopleCounts?.has(personName)) return;
   if (pushStack && state.popupPersonName && state.popupPersonName !== personName) {
-    state.popupPersonStack.push(state.popupPersonName);
+    state.popupPersonStack.push({ type: "person", value: state.popupPersonName });
+  } else if (pushStack && state.popupTreeNode) {
+    state.popupPersonStack.push({ type: "tree", value: state.popupTreeNode });
   } else if (!pushStack) {
     state.popupPersonStack = [];
   }
+  state.popupTreeNode = null;
   state.popupPersonName = personName;
   renderPersonPopup();
+  els["person-modal-trace-btn"].classList.remove("hidden");
+  els["person-modal-full-btn"].classList.remove("hidden");
+  els["person-modal"].classList.remove("hidden");
+  els["person-modal-body"].scrollTop = 0;
+  els["close-person-modal-btn"].focus();
+}
+
+function openTreeNodePopup(node, { pushStack = false } = {}) {
+  if (!node || !state.dataset?.familyTree) return;
+  if (pushStack && state.popupPersonName) {
+    state.popupPersonStack.push({ type: "person", value: state.popupPersonName });
+  } else if (pushStack && state.popupTreeNode && state.popupTreeNode.id !== node.id) {
+    state.popupPersonStack.push({ type: "tree", value: state.popupTreeNode });
+  } else if (!pushStack) {
+    state.popupPersonStack = [];
+  }
+  state.popupPersonName = null;
+  state.popupTreeNode = node;
+  renderTreeNodePopup();
+  els["person-modal-trace-btn"].classList.add("hidden");
+  els["person-modal-full-btn"].classList.add("hidden");
   els["person-modal"].classList.remove("hidden");
   els["person-modal-body"].scrollTop = 0;
   els["close-person-modal-btn"].focus();
@@ -1857,7 +1944,81 @@ function openPersonPopup(personName, { pushStack = false } = {}) {
 function closePersonPopup() {
   els["person-modal"].classList.add("hidden");
   state.popupPersonName = null;
+  state.popupTreeNode = null;
   state.popupPersonStack = [];
+}
+
+function renderTreeNodePopup() {
+  const node = state.popupTreeNode;
+  const tree = state.dataset?.familyTree;
+  if (!node || !tree) return;
+
+  els["person-modal-back-btn"].classList.toggle("hidden", state.popupPersonStack.length === 0);
+  if (node.role) {
+    els["person-modal-role"].textContent = node.role;
+    els["person-modal-role"].classList.remove("hidden");
+  } else {
+    els["person-modal-role"].classList.add("hidden");
+  }
+  els["person-modal-title"].textContent = node.name;
+  syncEditLink(els["edit-person-modal-btn"], tree.editUrl, "ftEditTooltip");
+  els["person-modal-meta"].textContent = node.lifespan || tree.title;
+
+  const body = els["person-modal-body"];
+  body.innerHTML = "";
+
+  if (node.note) {
+    const bioSec = document.createElement("section");
+    bioSec.className = "person-popup-section";
+    const bioLbl = document.createElement("h3");
+    bioLbl.className = "person-popup-section-title";
+    bioLbl.textContent = t(state.lang, "bioHeading");
+    const bioP = document.createElement("p");
+    bioP.className = "person-popup-bio";
+    bioP.textContent = node.note;
+    bioSec.append(bioLbl, bioP);
+    body.appendChild(bioSec);
+  }
+
+  // Connected relatives in the family tree
+  const nodeById = new Map((tree.nodes || []).map((n) => [n.id, n]));
+  const relItems = [];
+  for (const e of tree.edges || []) {
+    if (e.from === node.id && nodeById.has(e.to)) {
+      relItems.push({ other: nodeById.get(e.to), edge: e });
+    } else if (e.to === node.id && nodeById.has(e.from)) {
+      relItems.push({ other: nodeById.get(e.from), edge: e });
+    }
+  }
+  if (relItems.length > 0) {
+    const relRow = document.createElement("div");
+    relRow.className = "person-co-row";
+    const lbl = document.createElement("span");
+    lbl.textContent = t(state.lang, "bioRelationsHeading");
+    relRow.appendChild(lbl);
+    for (const { other, edge } of relItems) {
+      const chip = document.createElement("button");
+      chip.type = "button";
+      chip.className = "relation-chip";
+      const nSpan = document.createElement("span");
+      nSpan.textContent = other.name;
+      const rSpan = document.createElement("span");
+      rSpan.className = "relation-tag";
+      rSpan.textContent = edge.label ? `· ${edge.label}` : `· ${edge.type}`;
+      chip.append(nSpan, rSpan);
+      chip.addEventListener("click", () => {
+        if (other.personName) openPersonPopup(other.personName, { pushStack: true });
+        else openTreeNodePopup(other, { pushStack: true });
+      });
+      relRow.appendChild(chip);
+    }
+    body.appendChild(relRow);
+  }
+
+  const refSec = document.createElement("section");
+  refSec.className = "person-popup-section";
+  refSec.appendChild(buildExternalBioBar(node.name));
+  body.appendChild(refSec);
 }
 
 function renderPersonPopup() {
@@ -2046,17 +2207,40 @@ function bindEvents() {
     els[`tab-${tab}`].addEventListener("click", () => showView(tab, { pushHash: true }));
   });
 
+  els["open-family-tree-btn"].addEventListener("click", () => {
+    setPeopleSubMode("tree");
+    showView("people", { pushHash: true, hashValue: "#family" });
+  });
+  els["subtab-people-list"].addEventListener("click", () => {
+    setPeopleSubMode("list");
+    if (window.location.hash === "#family") history.pushState(null, "", "#people");
+  });
+  els["subtab-family-tree"].addEventListener("click", () => {
+    setPeopleSubMode("tree");
+    if (window.location.hash !== "#family") history.pushState(null, "", "#family");
+  });
+
   els["close-person-modal-btn"].addEventListener("click", closePersonPopup);
   els["person-modal"].addEventListener("click", (e) => {
     if (e.target === els["person-modal"]) closePersonPopup();
   });
   els["person-modal-back-btn"].addEventListener("click", () => {
     const prev = state.popupPersonStack.pop();
-    if (prev) {
-      state.popupPersonName = prev;
+    if (!prev) return;
+    if (prev.type === "tree") {
+      state.popupPersonName = null;
+      state.popupTreeNode = prev.value;
+      els["person-modal-trace-btn"].classList.add("hidden");
+      els["person-modal-full-btn"].classList.add("hidden");
+      renderTreeNodePopup();
+    } else {
+      state.popupTreeNode = null;
+      state.popupPersonName = prev.value;
+      els["person-modal-trace-btn"].classList.remove("hidden");
+      els["person-modal-full-btn"].classList.remove("hidden");
       renderPersonPopup();
-      els["person-modal-body"].scrollTop = 0;
     }
+    els["person-modal-body"].scrollTop = 0;
   });
   els["person-modal-trace-btn"].addEventListener("click", () => {
     const name = state.popupPersonName;

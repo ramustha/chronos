@@ -112,6 +112,15 @@ export const UI_STRINGS = {
     personCoAppears: "Appears alongside:",
     studyOnMapBtn: "Trace on Map →",
     viewOnMapBtn: "View on Map →",
+    subtabPeopleList: "People List",
+    subtabFamilyTree: "Family Tree",
+    openFamilyTreeBtn: "Family Tree ↗",
+    ftLegendParent: "Parent / Lineage",
+    ftLegendSpouse: "Marriage",
+    ftLegendKin: "Foster / Kin",
+    ftHint: "Hover any figure to highlight direct family connections. Click any card to read their biography and sources.",
+    ftSourcesHeading: "Genealogy & Family Sources",
+    ftEditTooltip: "Edit family tree on GitHub ↗",
     stepStatus: "Step {current} of {total}",
     eventsAtPlace: "{count} events here",
     toastLoadedCustom: "Loaded \"{title}\" ({count} events)",
@@ -230,6 +239,15 @@ export const UI_STRINGS = {
     personCoAppears: "Terkait bersama:",
     studyOnMapBtn: "Lacak di Peta →",
     viewOnMapBtn: "Lihat di Peta →",
+    subtabPeopleList: "Daftar Tokoh",
+    subtabFamilyTree: "Silsilah Keluarga",
+    openFamilyTreeBtn: "Silsilah Keluarga ↗",
+    ftLegendParent: "Orang tua / Nasab",
+    ftLegendSpouse: "Pernikahan",
+    ftLegendKin: "Susuan / Kerabat",
+    ftHint: "Arahkan kursor ke tokoh untuk menyorot hubungan langsungnya. Klik kartu untuk membuka biografi & sumber.",
+    ftSourcesHeading: "Sumber Silsilah & Keluarga",
+    ftEditTooltip: "Ubah silsilah di GitHub ↗",
     stepStatus: "Langkah {current} dari {total}",
     eventsAtPlace: "{count} peristiwa di sini",
     toastLoadedCustom: "Berhasil memuat \"{title}\" ({count} peristiwa)",
@@ -318,6 +336,33 @@ export function getLocalizedDataset(baseDataset, lang, externalBundle = null) {
 
   const placeSet = new Set(events.map((e) => e.place));
 
+  let familyTree = baseDataset.familyTree || null;
+  if (familyTree && overlay.familyTree) {
+    const ftPatch = overlay.familyTree;
+    familyTree = {
+      ...familyTree,
+      title: ftPatch.title ?? familyTree.title,
+      subtitle: ftPatch.subtitle ?? familyTree.subtitle,
+      note: ftPatch.note !== undefined ? ftPatch.note : familyTree.note,
+      generations: Array.isArray(ftPatch.generations) ? ftPatch.generations : familyTree.generations,
+      nodes: (familyTree.nodes || []).map((n) => {
+        const np = ftPatch.nodes?.[n.id];
+        if (!np) return n;
+        return {
+          ...n,
+          role: np.role ?? n.role,
+          lifespan: np.lifespan ?? n.lifespan,
+          badge: np.badge !== undefined ? np.badge : n.badge,
+          note: np.note !== undefined ? np.note : n.note
+        };
+      }),
+      edges: (familyTree.edges || []).map((e, idx) => ({
+        ...e,
+        label: ftPatch.edges?.[idx] !== undefined ? ftPatch.edges[idx] : e.label
+      }))
+    };
+  }
+
   return {
     ...baseDataset,
     title: overlay.title ?? baseDataset.title,
@@ -331,6 +376,7 @@ export function getLocalizedDataset(baseDataset, lang, externalBundle = null) {
         ? overlay.chapters
         : baseDataset.chapters,
     peopleProfiles,
+    familyTree,
     confidenceLevels:
       Array.isArray(overlay.confidenceLevels) && overlay.confidenceLevels.length === 3
         ? overlay.confidenceLevels

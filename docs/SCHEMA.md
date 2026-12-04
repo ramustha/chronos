@@ -117,3 +117,6 @@ Explicit cause-and-effect or thematic connections with supporting source citatio
   }
 ]
 ```
+
+## 6. Optional Family Tree (`content/topics/<topic>/family-tree.json`)
+Add an optional `family-tree.json` (validated against `schema/family-tree.schema.json`) with `generations`, `nodes` (`personId` or inline `name` + `role`), `edges` (`parent`, `spouse`, `foster`, `kin`), and `sources[]`. Chronos automatically enables the **Family Tree / Silsilah Keluarga** view for any topic that provides it.

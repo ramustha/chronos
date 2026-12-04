@@ -2571,6 +2571,292 @@ a.inline-source-chip:hover {
   border-bottom-style: solid;
 }
 
+.hero-shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.hero-tree-chip {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+/* Interactive Family Tree Panel */
+.family-tree-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ft-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.ft-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ft-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.28rem;
+  color: var(--text-primary);
+}
+
+.ft-subtitle {
+  margin: 4px 0 0;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}
+
+.ft-legend {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+}
+
+.ft-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ft-swatch {
+  display: inline-block;
+  width: 18px;
+  height: 0;
+  border-top: 2px solid var(--accent);
+}
+
+.ft-swatch-parent {
+  border-top-color: var(--accent);
+}
+
+.ft-swatch-spouse {
+  border-top: 2px dashed var(--arc-cause);
+}
+
+.ft-swatch-kin {
+  border-top: 2px dotted var(--conf-0);
+}
+
+.ft-hint {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.ft-canvas-scroll {
+  overflow-x: auto;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  padding: 18px 16px;
+}
+
+.ft-canvas {
+  position: relative;
+  min-width: 780px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.ft-svg-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.ft-edge {
+  fill: none;
+  stroke-width: 1.7;
+  opacity: 0.52;
+  transition: opacity 0.16s ease, stroke-width 0.16s ease;
+}
+
+.ft-edge-parent {
+  stroke: var(--accent);
+}
+
+.ft-edge-spouse {
+  stroke: var(--arc-cause);
+  stroke-dasharray: 6 4;
+}
+
+.ft-edge-foster,
+.ft-edge-kin {
+  stroke: var(--conf-0);
+  stroke-dasharray: 2.5 4;
+}
+
+.ft-edge.is-active {
+  opacity: 1;
+  stroke-width: 2.6;
+}
+
+.ft-edge.is-dimmed {
+  opacity: 0.12;
+}
+
+.ft-gen-band {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ft-gen-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ft-gen-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.ft-gen-source {
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+}
+
+.ft-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.ft-chain {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.ft-chain .ft-node {
+  min-width: 112px;
+  max-width: 175px;
+  padding: 6px 9px;
+}
+
+.ft-chain .ft-node-name {
+  font-size: 0.84rem;
+}
+
+.ft-node.is-milestone {
+  border-color: var(--conf-0);
+}
+
+.ft-chain-arrow {
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.ft-node {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  min-width: 152px;
+  max-width: 205px;
+  padding: 9px 11px;
+  border-radius: 12px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-app);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.12s ease, opacity 0.15s ease, box-shadow 0.15s ease;
+}
+
+.ft-node:hover,
+.ft-node.is-focused {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+.ft-node.is-root {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.ft-node.is-connected {
+  border-color: var(--accent);
+}
+
+.ft-node.is-dimmed {
+  opacity: 0.34;
+}
+
+.ft-node-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 6px;
+  width: 100%;
+}
+
+.ft-node-name {
+  font-family: var(--font-serif);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.ft-node-badge {
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.64rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.ft-node-role {
+  font-size: 0.72rem;
+  line-height: 1.35;
+  color: var(--text-secondary);
+}
+
+.ft-node-life {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--text-muted);
+}
+
+.ft-sources {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
 /* First-Time Interactive Spotlight Guided Tour */
 .tour-layer {
   position: fixed;

@@ -209,6 +209,77 @@ for (const topicId of topicIds) {
       }
     }
   }
+
+  // Optional topic family tree validation
+  const ftFile = path.join(tDir, "family-tree.json");
+  if (fs.existsSync(ftFile)) {
+    const ft = readJsonStrict(ftFile);
+    if (ft && typeof ft === "object") {
+      assertLangObj(ftFile, ft.title, "title");
+      assertLangObj(ftFile, ft.subtitle, "subtitle");
+      if (ft.note) assertLangObj(ftFile, ft.note, "note");
+
+      const genIds = new Set();
+      if (!Array.isArray(ft.generations) || ft.generations.length === 0) {
+        fail(ftFile, "generations must be a non-empty array");
+      } else {
+        for (const g of ft.generations) {
+          if (!SLUG_RE.test(g.id || "")) fail(ftFile, `invalid generation id "${g.id}"`);
+          if (genIds.has(g.id)) fail(ftFile, `duplicate generation id "${g.id}"`);
+          genIds.add(g.id);
+          assertLangObj(ftFile, g.label, `generation(${g.id}).label`);
+          if (g.confidence !== undefined && g.confidence !== null && ![0, 1, 2].includes(g.confidence)) {
+            fail(ftFile, `generation(${g.id}).confidence must be 0, 1, or 2`);
+          }
+          if (g.sourceNote) assertLangObj(ftFile, g.sourceNote, `generation(${g.id}).sourceNote`);
+        }
+      }
+
+      const nodeIds = new Set();
+      if (!Array.isArray(ft.nodes) || ft.nodes.length === 0) {
+        fail(ftFile, "nodes must be a non-empty array");
+      } else {
+        for (const n of ft.nodes) {
+          if (!SLUG_RE.test(n.id || "")) fail(ftFile, `invalid node id "${n.id}"`);
+          if (nodeIds.has(n.id)) fail(ftFile, `duplicate node id "${n.id}"`);
+          nodeIds.add(n.id);
+          if (!genIds.has(n.generationId)) {
+            fail(ftFile, `node(${n.id}) references unknown generationId "${n.generationId}"`);
+          }
+          if (n.personId) {
+            if (!people.has(n.personId)) {
+              fail(ftFile, `node(${n.id}) references unknown personId "${n.personId}"`);
+            }
+          } else {
+            if (!n.name || typeof n.name !== "string") {
+              fail(ftFile, `node(${n.id}) without personId must specify name`);
+            }
+            assertLangObj(ftFile, n.role, `node(${n.id}).role`);
+          }
+        }
+      }
+
+      if (ft.rootNodeId && !nodeIds.has(ft.rootNodeId)) {
+        fail(ftFile, `rootNodeId "${ft.rootNodeId}" not found in nodes`);
+      }
+
+      const VALID_EDGE_TYPES = new Set(["parent", "spouse", "foster", "kin"]);
+      for (const e of ft.edges || []) {
+        if (!nodeIds.has(e.from)) fail(ftFile, `edge.from "${e.from}" not found in nodes`);
+        if (!nodeIds.has(e.to)) fail(ftFile, `edge.to "${e.to}" not found in nodes`);
+        if (!VALID_EDGE_TYPES.has(e.type)) fail(ftFile, `invalid edge type "${e.type}"`);
+        if (e.label) assertLangObj(ftFile, e.label, `edge(${e.from}->${e.to}).label`);
+      }
+
+      if (!Array.isArray(ft.sources) || ft.sources.length === 0) {
+        fail(ftFile, "family-tree.json must cite at least one source");
+      } else {
+        for (const sRef of ft.sources) {
+          validateSourceRef(ftFile, sRef, "family-tree source");
+        }
+      }
+    }
+  }
 }
 
 // 5. Validate EN/ID UI String Parity

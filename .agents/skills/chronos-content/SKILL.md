@@ -154,6 +154,9 @@ Must include `id` (matching folder name), `order`, `defaultView`, `chapters[]`, 
 ]
 ```
 
+### 7. Optional Family / Relationship Tree (`content/topics/<topic-id>/family-tree.json`)
+If a topic benefits from a genealogy or lineage view (validated against `schema/family-tree.schema.json`), add `family-tree.json` with `generations` (`"row"` or `"chain"`), `nodes` (referencing `personId` when in `content/people/` or inline `name` + `role`), `edges` (`parent`, `spouse`, `foster`, `kin`), and `sources[]` (`locator`, `verified`). Chronos automatically shows the **Family Tree / Silsilah Keluarga** view when present and hides it when absent.
+
 ---
 
 ## Step 3: Inline Tokoh Linking Check
