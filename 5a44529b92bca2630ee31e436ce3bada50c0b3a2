@@ -1,0 +1,431 @@
+content/topics/muhammad-sirah/events/18-tre.en.md
+  ff6ef516aee2a805 1-3
+content/people/ali-ibn-abi-talib.json
+  ff6ef516aee2a805 1-57
+content/places/delhi.json
+  ff6ef516aee2a805 1-9
+content/places/granada.json
+  ff6ef516aee2a805 1-9
+content/topics/ibn-battuta/events/04-del.json
+  ff6ef516aee2a805 1-42
+.github/workflows/deploy-pages.yml
+  ff6ef516aee2a805 1-34
+content/topics/muhammad-sirah/events/23-dea.en.md
+  ff6ef516aee2a805 1-3
+content/people/uthman-ibn-affan.json
+  ff6ef516aee2a805 1-38
+content/topics/muhammad-sirah/events/02-inf.json
+  ff6ef516aee2a805 1-39
+content/topics/muhammad-sirah/events/10-aby.id.md
+  ff6ef516aee2a805 1-3
+content/topics/spaceflight-milestones/topic.json
+  ff6ef516aee2a805 1-97
+js/studio.js
+  ff6ef516aee2a805 1-697
+content/topics/muhammad-sirah/events/19-hud.json
+  ff6ef516aee2a805 1-45
+schema/topic.schema.json
+  ff6ef516aee2a805 1-39
+content/people/ja-far-ibn-abi-talib.json
+  ff6ef516aee2a805 1-45
+content/people/khalid-ibn-al-walid.json
+  ff6ef516aee2a805 1-31
+data/countries-110m.json
+  ff6ef516aee2a805 1
+content/topics/spaceflight-milestones/events/03-a11.id.md
+  ff6ef516aee2a805 1-3
+content/topics/spaceflight-milestones/events/06-ch3.id.md
+  ff6ef516aee2a805 1-3
+.gitignore
+  ff6ef516aee2a805 1-3
+content/places/guiana-space-centre.json
+  ff6ef516aee2a805 1-9
+content/people/isro.json
+  ff6ef516aee2a805 1-31
+content/topics/muhammad-sirah/events/15-con.json
+  ff6ef516aee2a805 1-44
+content/places/jabal-al-nur.json
+  ff6ef516aee2a805 1-9
+content/topics/muhammad-sirah/events/07-bla.json
+  ff6ef516aee2a805 1-38
+content/topics/muhammad-sirah/events/18-tre.json
+  ff6ef516aee2a805 1-45
+content/topics/spaceflight-milestones/events/06-ch3.json
+  ff6ef516aee2a805 1-38
+content/places/jerusalem.json
+  ff6ef516aee2a805 1-9
+content/people/roscosmos.json
+  ff6ef516aee2a805 1-32
+content/topics/muhammad-sirah/events/04-abd.json
+  ff6ef516aee2a805 1-40
+content/topics/muhammad-sirah/events/01-bir.json
+  ff6ef516aee2a805 1-43
+content/topics/muhammad-sirah/events/14-hij.en.md
+  ff6ef516aee2a805 1-3
+public/data/manifest.json
+  ff6ef516aee2a805 1-29
+content/sources/al-tabari-tarikh.json
+  ff6ef516aee2a805 1-8
+content/people/ibn-battuta.json
+  ff6ef516aee2a805 1-49
+content/places/al-hudaybiyyah.json
+  ff6ef516aee2a805 1-9
+content/topics/ibn-battuta/events/02-cai.json
+  ff6ef516aee2a805 1-33
+content/topics/muhammad-sirah/links.json
+  ff6ef516aee2a805 1-96
+content/topics/ibn-battuta/events/07-grn.json
+  ff6ef516aee2a805 1-33
+schema/event.schema.json
+  ff6ef516aee2a805 1-66
+content/sources/jami-tirmidhi.json
+  ff6ef516aee2a805 1-8
+schema/links.schema.json
+  ff6ef516aee2a805 1-28
+content/places/tabuk.json
+  ff6ef516aee2a805 1-9
+js/app.js
+  ff6ef516aee2a805 1-1827
+content/people/aishah-bint-abi-bakr.json
+  ff6ef516aee2a805 1-38
+content/places/male.json
+  ff6ef516aee2a805 1-9
+content/topics/muhammad-sirah/events/01-bir.en.md
+  ff6ef516aee2a805 1-3
+content/topics/spaceflight-milestones/events/01-spu.id.md
+  ff6ef516aee2a805 1-3
+package.json
+  ff6ef516aee2a805 1-16
+schema/place.schema.json
+  ff6ef516aee2a805 1-20
+content/topics/muhammad-sirah/events/19-hud.id.md
+  ff6ef516aee2a805 1-3
+public/data/spaceflight-milestones.json
+  ff6ef516aee2a805 1-637
+content/people/aminah-bint-wahb.json
+  ff6ef516aee2a805 1-45
+content/people/ansar-of-yathrib.json
+  ff6ef516aee2a805 1-38
+content/topics/ibn-battuta/events/01-tan.id.md
+  ff6ef516aee2a805 1-3
+scripts/build-content.mjs
+  ff6ef516aee2a805 1-252
+content/people/michael-collins.json
+  ff6ef516aee2a805 1-39
+content/topics/muhammad-sirah/events/14-hij.id.md
+  ff6ef516aee2a805 1-3
+content/people/confederate-tribes-al-ahzab.json
+  ff6ef516aee2a805 1-32
+content/topics/muhammad-sirah/events/20-mec.en.md
+  ff6ef516aee2a805 1-3
+content/people/ibn-juzayy.json
+  ff6ef516aee2a805 1-31
+content/topics/spaceflight-milestones/events/04-iss.json
+  ff6ef516aee2a805 1-36
+content/sources/quran.json
+  ff6ef516aee2a805 1-8
+content/topics/muhammad-sirah/topic.json
+  ff6ef516aee2a805 1-123
+content/topics/muhammad-sirah/events/17-uhu.en.md
+  ff6ef516aee2a805 1-3
+public/data/registry.json
+  ff6ef516aee2a805 1-969
+content/sources/isro-archives.json
+  ff6ef516aee2a805 1-8
+content/topics/muhammad-sirah/events/12-sor.en.md
+  ff6ef516aee2a805 1-3
+content/people/umm-ayman.json
+  ff6ef516aee2a805 1-45
+public/data/ibn-battuta.json
+  ff6ef516aee2a805 1-561
+content/people/banu-hashim.json
+  ff6ef516aee2a805 1-45
+content/places/baikonur-cosmodrome.json
+  ff6ef516aee2a805 1-9
+content/people/muhammad-pbuh.json
+  ff6ef516aee2a805 1-70
+content/places/medina.json
+  ff6ef516aee2a805 1-9
+content/topics/muhammad-sirah/events/17-uhu.id.md
+  ff6ef516aee2a805 1-3
+public/data/muhammad-sirah.json
+  ff6ef516aee2a805 1-2353
+js/schema-normalizer.js
+  ff6ef516aee2a805 1-326
+content/people/ruqayyah-bint-muhammad.json
+  ff6ef516aee2a805 1-45
+content/topics/muhammad-sirah/events/09-pre.id.md
+  ff6ef516aee2a805 1-3
+content/places/mecca.json
+  ff6ef516aee2a805 1-9
+content/topics/muhammad-sirah/events/23-dea.json
+  ff6ef516aee2a805 1-51
+content/people/abd-al-muttalib.json
+  ff6ef516aee2a805 1-52
+content/people/waraqah-ibn-nawfal.json
+  ff6ef516aee2a805 1-38
+content/people/yuri-gagarin.json
+  ff6ef516aee2a805 1-32
+content/topics/muhammad-sirah/events/09-pre.en.md
+  ff6ef516aee2a805 1-3
+content/topics/muhammad-sirah/events/23-dea.id.md
+  ff6ef516aee2a805 1-3
+docs/SCHEMA.md
+  ff6ef516aee2a805 1-102
+README.md
+  ff6ef516aee2a805 1-20
+content/places/kennedy-space-center.json
+  ff6ef516aee2a805 1-9
+public/data/i18n/id.json
+  ff6ef516aee2a805 1-1368
+content/sources/sahih-bukhari.json
+  ff6ef516aee2a805 1-8
+content/topics/muhammad-sirah/events/12-sor.id.md
+  ff6ef516aee2a805 1-3
+content/people/khadijah-bint-khuwaylid.json
+  ff6ef516aee2a805 1-56
+content/sources/ibn-sad-tabaqat.json
+  ff6ef516aee2a805 1-8
+content/topics/ibn-battuta/events/04-del.id.md
+  ff6ef516aee2a805 1-3
+content/people/medinan-jewish-tribes.json
+  ff6ef516aee2a805 1-31
+content/topics/muhammad-sirah/events/16-bad.json
+  ff6ef516aee2a805 1-52
+.github/PULL_REQUEST_TEMPLATE.md
+  ff6ef516aee2a805 1-19
+js/map-2d-view.js
+  ff6ef516aee2a805 1-562
+content/topics/muhammad-sirah/events/08-hir.en.md
+  ff6ef516aee2a805 1-3
+content/topics/muhammad-sirah/events/15-con.en.md
+  ff6ef516aee2a805 1-3
+content/sources/international-space-station-assembly-tim.json
+  ff6ef516aee2a805 1-8
+content/topics/muhammad-sirah/events/14-hij.json
+  ff6ef516aee2a805 1-50
+content/sources/nasa-archives.json
+  ff6ef516aee2a805 1-8
+content/people/muhammad-bin-tughluq.json
+  ff6ef516aee2a805 1-31
+content/topics/muhammad-sirah/events/17-uhu.json
+  ff6ef516aee2a805 1-50
+content/places/quanzhou.json
+  ff6ef516aee2a805 1-9
+content/people/abu-sufyan.json
+  ff6ef516aee2a805 1-31
+content/people/hamzah-ibn-abd-al-muttalib.json
+  ff6ef516aee2a805 1-45
+content/topics/spaceflight-milestones/events/01-spu.en.md
+  ff6ef516aee2a805 1-3
+content/people/suhayl-ibn-amr.json
+  ff6ef516aee2a805 1-31
+css/styles.css
+  ff6ef516aee2a805 1-2682
+docs/CONTRIBUTING.md
+  ff6ef516aee2a805 1-74
+content/people/abu-jahl.json
+  ff6ef516aee2a805 1-31
+content/topics/spaceflight-milestones/events/01-spu.json
+  ff6ef516aee2a805 1-38
+scripts/validate-content.mjs
+  ff6ef516aee2a805 1-215
+content/people/neil-armstrong.json
+  ff6ef516aee2a805 1-39
+content/topics/muhammad-sirah/events/09-pre.json
+  ff6ef516aee2a805 1-51
+content/people/al-najashi-negus.json
+  ff6ef516aee2a805 1-31
+content/places/busra.json
+  ff6ef516aee2a805 1-9
+content/topics/muhammad-sirah/events/01-bir.id.md
+  ff6ef516aee2a805 1-3
+content/people/bilal-ibn-rabah.json
+  ff6ef516aee2a805 1-38
+content/topics/muhammad-sirah/events/05-bah.json
+  ff6ef516aee2a805 1-44
+content/topics/muhammad-sirah/events/10-aby.en.md
+  ff6ef516aee2a805 1-3
+content/people/buzz-aldrin.json
+  ff6ef516aee2a805 1-39
+.github/workflows/pr-validate.yml
+  ff6ef516aee2a805 1-34
+content/places/mount-uhud.json
+  ff6ef516aee2a805 1-9
+content/people/csa.json
+  ff6ef516aee2a805 1-39
+content/places/tangier.json
+  ff6ef516aee2a805 1-9
+content/topics/ibn-battuta/events/01-tan.en.md
+  ff6ef516aee2a805 1-3
+content/topics/ibn-battuta/events/06-qzh.json
+  ff6ef516aee2a805 1-41
+content/topics/muhammad-sirah/events/15-con.id.md
+  ff6ef516aee2a805 1-3
+content/topics/spaceflight-milestones/events/03-a11.en.md
+  ff6ef516aee2a805 1-3
+content/topics/spaceflight-milestones/events/03-a11.json
+  ff6ef516aee2a805 1-40
+content/people/quraysh-clans.json
+  ff6ef516aee2a805 1-45
+index.html
+  ff6ef516aee2a805 1-259
+content/people/nasa.json
+  ff6ef516aee2a805 1-39
+content/topics/muhammad-sirah/events/06-kha.json
+  ff6ef516aee2a805 1-38
+content/people/salman-al-farisi.json
+  ff6ef516aee2a805 1-31
+content/people/s-somanath.json
+  ff6ef516aee2a805 1-31
+content/places/plain-of-arafat.json
+  ff6ef516aee2a805 1-9
+content/places/badr.json
+  ff6ef516aee2a805 1-9
+content/topics/muhammad-sirah/events/08-hir.id.md
+  ff6ef516aee2a805 1-3
+content/topics/muhammad-sirah/events/12-sor.json
+  ff6ef516aee2a805 1-44
+content/topics/muhammad-sirah/events/18-tre.id.md
+  ff6ef516aee2a805 1-3
+content/people/mansa-sulayman.json
+  ff6ef516aee2a805 1-31
+content/people/al-nasir-muhammad.json
+  ff6ef516aee2a805 1-31
+content/people/abu-talib.json
+  ff6ef516aee2a805 1-52
+content/people/zayd-ibn-harithah.json
+  ff6ef516aee2a805 1-38
+content/people/sergei-korolev.json
+  ff6ef516aee2a805 1-32
+content/people/fatimah-bint-muhammad.json
+  ff6ef516aee2a805 1-45
+content/places/ta-if.json
+  ff6ef516aee2a805 1-9
+content/sources/ibn-ishaq-sirah.json
+  ff6ef516aee2a805 1-8
+content/people/abu-lahab.json
+  ff6ef516aee2a805 1-45
+content/topics/muhammad-sirah/events/10-aby.json
+  ff6ef516aee2a805 1-44
+content/topics/muhammad-sirah/events/19-hud.en.md
+  ff6ef516aee2a805 1-3
+content/places/satish-dhawan-space-centre.json
+  ff6ef516aee2a805 1-9
+content/topics/muhammad-sirah/events/21-tab.json
+  ff6ef516aee2a805 1-41
+content/people/umar-ibn-al-khattab.json
+  ff6ef516aee2a805 1-38
+content/topics/muhammad-sirah/events/03-abw.json
+  ff6ef516aee2a805 1-39
+content/topics/muhammad-sirah/events/22-far.json
+  ff6ef516aee2a805 1-51
+content/topics/spaceflight-milestones/events/06-ch3.en.md
+  ff6ef516aee2a805 1-3
+content/topics/muhammad-sirah/events/20-mec.id.md
+  ff6ef516aee2a805 1-3
+schema/source.schema.json
+  ff6ef516aee2a805 1-15
+content/topics/ibn-battuta/events/06-qzh.id.md
+  ff6ef516aee2a805 1-3
+content/sources/ross-dunn-ibn-battuta.json
+  ff6ef516aee2a805 1-8
+content/places/territory-of-banu-sa-d.json
+  ff6ef516aee2a805 1-9
+content/places/timbuktu.json
+  ff6ef516aee2a805 1-9
+content/topics/spaceflight-milestones/events/02-vos.json
+  ff6ef516aee2a805 1-35
+content/topics/spaceflight-milestones/links.json
+  ff6ef516aee2a805 1-34
+content/topics/muhammad-sirah/events/22-far.id.md
+  ff6ef516aee2a805 1-3
+content/topics/ibn-battuta/events/06-qzh.en.md
+  ff6ef516aee2a805 1-3
+content/people/esa.json
+  ff6ef516aee2a805 1-32
+content/people/sultana-khadijah-of-maldives.json
+  ff6ef516aee2a805 1-31
+content/people/jaxa.json
+  ff6ef516aee2a805 1-32
+content/sources/musnad-ahmad.json
+  ff6ef516aee2a805 1-8
+content/topics/muhammad-sirah/events/16-bad.en.md
+  ff6ef516aee2a805 1-3
+content/people/abu-bakr.json
+  ff6ef516aee2a805 1-49
+content/people/soviet-space-program.json
+  ff6ef516aee2a805 1-39
+content/topics/ibn-battuta/events/03-mkk.json
+  ff6ef516aee2a805 1-32
+content/topics/ibn-battuta/events/08-tmb.json
+  ff6ef516aee2a805 1-36
+content/places/al-abwa.json
+  ff6ef516aee2a805 1-9
+content/topics/ibn-battuta/events/05-mld.json
+  ff6ef516aee2a805 1-33
+content/sources/abu-ubayd-amwal.json
+  ff6ef516aee2a805 1-8
+content/people/halimah-al-sa-diyyah.json
+  ff6ef516aee2a805 1-38
+content/topics/ibn-battuta/events/01-tan.json
+  ff6ef516aee2a805 1-36
+content/topics/ibn-battuta/events/04-del.en.md
+  ff6ef516aee2a805 1-3
+content/people/bahira.json
+  ff6ef516aee2a805 1-38
+content/topics/ibn-battuta/events/08-tmb.en.md
+  ff6ef516aee2a805 1
+content/people/muhajirun.json
+  ff6ef516aee2a805 1-38
+content/topics/muhammad-sirah/events/08-hir.json
+  ff6ef516aee2a805 1-49
+content/sources/ibn-battuta-rihla.json
+  ff6ef516aee2a805 1-8
+content/topics/muhammad-sirah/events/22-far.en.md
+  ff6ef516aee2a805 1-3
+content/topics/spaceflight-milestones/events/05-jwt.json
+  ff6ef516aee2a805 1-35
+content/topics/muhammad-sirah/events/16-bad.id.md
+  ff6ef516aee2a805 1-3
+content/sources/martin-lings-muhammad.json
+  ff6ef516aee2a805 1-8
+content/places/aksum.json
+  ff6ef516aee2a805 1-9
+content/places/cairo.json
+  ff6ef516aee2a805 1-9
+content/topics/ibn-battuta/links.json
+  ff6ef516aee2a805 1-50
+content/topics/ibn-battuta/topic.json
+  ff6ef516aee2a805 1-110
+content/topics/muhammad-sirah/events/11-boy.json
+  ff6ef516aee2a805 1-41
+content/topics/muhammad-sirah/events/13-isr.json
+  ff6ef516aee2a805 1-44
+content/topics/muhammad-sirah/events/20-mec.json
+  ff6ef516aee2a805 1-49
+js/i18n.js
+  ff6ef516aee2a805 1-325
+schema/person.schema.json
+  ff6ef516aee2a805 1-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.23",
+  "base_commit_sha": "5a44529b92bca2630ee31e436ce3bada50c0b3a2",
+  "prompts": {
+    "ff6ef516aee2a805": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "9067c400-5ca4-4313-b2f3-f4f323c95fb8",
+        "model": "unknown"
+      },
+      "human_author": "Ramadhani Musthofa <13850126+ramustha@users.noreply.github.com>",
+      "messages": [],
+      "total_additions": 18136,
+      "total_deletions": 0,
+      "accepted_lines": 18136,
+      "overriden_lines": 0
+    }
+  }
+}
