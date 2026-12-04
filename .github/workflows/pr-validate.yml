@@ -11,19 +11,38 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-node@v4
         with:
           node-version: 22
 
-      - name: Validate modular content/, schemas, refs, and EN/ID parity
+      - name: Validate modular content/, schemas, refs, EN/ID parity, and agent doc sync
         run: npm run validate
+
+      - name: Remind reviewers when schema/*.schema.json changes in PR
+        if: github.event_name == 'pull_request'
+        run: |
+          CHANGED_SCHEMAS=$(git diff --name-only "origin/${GITHUB_BASE_REF}...HEAD" -- 'schema/*.schema.json')
+          if [ -n "$CHANGED_SCHEMAS" ]; then
+            echo "::warning title=Schema Change Reminder::schema/*.schema.json changed. Verify AGENTS.md, .agents/skills/chronos-content/SKILL.md, and docs/SCHEMA.md templates match the updated schema."
+            {
+              echo "### Schema Change Sync Reminder"
+              echo "This PR modifies the following schema file(s):"
+              echo "$CHANGED_SCHEMAS" | sed 's/^/- `/' | sed 's/$/`/'
+              echo ""
+              echo "- Auto-synced table & fingerprint verified by \`npm run check:docs\`."
+              echo "- Please double-check prose templates/examples in \`AGENTS.md\`, \`.agents/skills/chronos-content/SKILL.md\`, and \`docs/SCHEMA.md\`."
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
 
       - name: Compile content/ into public/data/
         run: npm run build
 
       - name: Verify JS module syntax
         run: |
+          node --check scripts/sync-schema-docs.mjs
           node --check js/schema-normalizer.js
           node --check js/i18n.js
           node --check js/map-2d-view.js
