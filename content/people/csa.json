@@ -1,0 +1,39 @@
+{
+  "id": "csa",
+  "name": "CSA",
+  "lifespan": {
+    "en": "Founded 1989",
+    "id": "Didirikan 1989"
+  },
+  "role": {
+    "en": "Canadian Space Agency",
+    "id": "Badan Antariksa Kanada"
+  },
+  "bio": {
+    "en": "Canada's national space agency; engineered the Canadarm2 robotics on the ISS and key guidance/infrared instruments aboard the James Webb Space Telescope.",
+    "id": "Lembaga antariksa Kanada; merancang lengan robotik Canadarm2 di ISS serta instrumen pemandu Teleskop James Webb."
+  },
+  "relations": [
+    {
+      "personId": "nasa",
+      "relation": {
+        "en": "ISS & Webb partner",
+        "id": "ISS & Webb partner"
+      }
+    },
+    {
+      "personId": "esa",
+      "relation": {
+        "en": "Webb partner",
+        "id": "Webb partner"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "nasa-archives",
+      "section": "Webb Mission Partners",
+      "url": "https://science.nasa.gov/mission/webb/"
+    }
+  ]
+}

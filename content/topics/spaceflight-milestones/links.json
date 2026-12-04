@@ -1,0 +1,34 @@
+[
+  {
+    "from": "spu",
+    "to": "vos",
+    "type": "cause",
+    "label": {
+      "en": "accelerated human flight",
+      "id": "mempercepat penerbangan berawak"
+    },
+    "note": null,
+    "sources": [
+      {
+        "sourceId": "nasa-archives",
+        "section": "NASA History — Space Race & Apollo Chronology"
+      }
+    ]
+  },
+  {
+    "from": "vos",
+    "to": "a11",
+    "type": "cause",
+    "label": {
+      "en": "sparked lunar race",
+      "id": "memicu perlombaan ke Bulan"
+    },
+    "note": null,
+    "sources": [
+      {
+        "sourceId": "nasa-archives",
+        "section": "NASA History — Space Race & Apollo Chronology"
+      }
+    ]
+  }
+]

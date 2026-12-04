@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Chronos Topic Links",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["from", "to", "type", "label"],
+    "properties": {
+      "from": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+      "to": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+      "type": { "type": "string", "enum": ["cause", "related", "sequence"] },
+      "label": {
+        "type": "object",
+        "required": ["en", "id"]
+      },
+      "note": {
+        "type": ["object", "null"]
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["sourceId", "section"]
+        }
+      }
+    }
+  }
+}

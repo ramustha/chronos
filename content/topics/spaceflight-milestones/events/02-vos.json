@@ -1,0 +1,35 @@
+{
+  "id": "vos",
+  "year": 1961,
+  "placeId": "baikonur-cosmodrome",
+  "peopleIds": [
+    "yuri-gagarin",
+    "sergei-korolev",
+    "soviet-space-program"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "12 April 1961",
+      "title": "First Human Spaceflight (Vostok 1)",
+      "summary": "Cosmonaut Yuri Gagarin completed one full orbit of Earth aboard Vostok 1 in 108 minutes, becoming the first human to journey into outer space.",
+      "disputed": null,
+      "historiographyNote": "The Soviet Union initially omitted that Gagarin ejected and parachuted separately from the capsule before landing—a detail later publicly confirmed."
+    },
+    "id": {
+      "displayDate": "12 April 1961",
+      "title": "Penerbangan Antariksa Manusia Pertama (Vostok 1)",
+      "summary": "Kosmonaut Yuri Gagarin menyelesaikan satu orbit penuh mengelilingi Bumi di dalam Vostok 1 selama 108 menit, menjadi manusia pertama yang menjelajah luar angkasa.",
+      "disputed": null,
+      "historiographyNote": "Uni Soviet awalnya tidak mengumumkan bahwa Gagarin melontarkan diri dan mendarat terpisah dengan parasut—rincian yang baru dikonfirmasi publik bertahun-tahun kemudian."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "nasa-archives",
+      "section": "ESA / NASA Historical Record of Vostok 1",
+      "url": "https://www.nasa.gov/mission/vostok-1/",
+      "reliabilityNote": "Cross-checked against FAI certification records and declassified archives."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "jwt",
+  "year": 2021,
+  "placeId": "guiana-space-centre",
+  "peopleIds": [
+    "nasa",
+    "esa",
+    "csa"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "25 December 2021",
+      "title": "James Webb Space Telescope Launch",
+      "summary": "Launched aboard an Ariane 5 rocket from French Guiana, the James Webb Space Telescope deployed its 6.5-meter gold-coated mirror at the Sun-Earth L2 point to observe the early universe in infrared.",
+      "disputed": null,
+      "historiographyNote": null
+    },
+    "id": {
+      "displayDate": "25 Desember 2021",
+      "title": "Peluncuran Teleskop Antariksa James Webb",
+      "summary": "Diluncurkan dengan roket Ariane 5 dari Guyana Prancis, Teleskop Antariksa James Webb membentangkan cermin berlapis emas 6,5 meter di titik L2 Matahari–Bumi untuk mengamati alam semesta awal dalam inframerah.",
+      "disputed": null,
+      "historiographyNote": null
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "nasa-archives",
+      "section": "ESA / NASA Webb Launch & Mission Portal",
+      "url": "https://science.nasa.gov/mission/webb/",
+      "reliabilityNote": "Public telemetry and peer-reviewed scientific observations."
+    }
+  ]
+}

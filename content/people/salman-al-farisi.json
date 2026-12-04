@@ -1,0 +1,31 @@
+{
+  "id": "salman-al-farisi",
+  "name": "Salman al-Farisi",
+  "lifespan": {
+    "en": "d. c. 656 CE",
+    "id": "wafat sek. 656 M"
+  },
+  "role": {
+    "en": "Persian Companion & Strategist of the Trench",
+    "id": "Sahabat Asal Persia & Penggagas Parit"
+  },
+  "bio": {
+    "en": "A Persian seeker who journeyed across Syria and Arabia before embracing Islam in Medina. During the 627 CE coalition siege, he famously proposed digging a defensive trench—a Persian military tactic unfamiliar to Meccan cavalry.",
+    "id": "Pencari kebenaran asal Persia yang menempuh perjalanan panjang melewati Syam hingga Madinah. Saat pengepungan koalisi 627 M, ia mengusulkan penggalian parit pertahanan—strategi militer Persia yang belum dikenal kavaleri Quraisy."
+  },
+  "relations": [
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Companion",
+        "id": "Sahabat"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham — Sirah, Story of Salman & Trench (verify)"
+    }
+  ]
+}

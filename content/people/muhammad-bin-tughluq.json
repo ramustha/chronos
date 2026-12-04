@@ -1,0 +1,31 @@
+{
+  "id": "muhammad-bin-tughluq",
+  "name": "Muhammad bin Tughluq",
+  "lifespan": {
+    "en": "c. 1290–1351 CE",
+    "id": "sek. 1290–1351 M"
+  },
+  "role": {
+    "en": "Sultan of Delhi",
+    "id": "Sultan Delhi"
+  },
+  "bio": {
+    "en": "Ruler of the Delhi Sultanate from 1325 to 1351 CE, remembered for ambitious intellectual patronage alongside controversial policies such as transferring his capital to Daulatabad and issuing token copper currency.",
+    "id": "Penguasa Kesultanan Delhi (1325–1351 M) yang dikenal gemar mengundang cendekiawan asing sekaligus mengambil kebijakan politik kontroversial."
+  },
+  "relations": [
+    {
+      "personId": "ibn-battuta",
+      "relation": {
+        "en": "Appointed qadi & envoy",
+        "id": "Menunjuk sebagai qadi & utusan"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ross-dunn-ibn-battuta",
+      "section": "Ross E. Dunn — The Adventures of Ibn Battuta (Delhi chapters)"
+    }
+  ]
+}

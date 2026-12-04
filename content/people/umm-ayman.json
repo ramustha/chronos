@@ -1,0 +1,45 @@
+{
+  "id": "umm-ayman",
+  "name": "Umm Ayman",
+  "lifespan": {
+    "en": "d. c. 645 CE (approximate)",
+    "id": "wafat sek. 645 M (perkiraan)"
+  },
+  "role": {
+    "en": "Caretaker & Early Companion (Barakah)",
+    "id": "Pengasuh Masa Kecil & Sahabat Awal (Barakah)"
+  },
+  "bio": {
+    "en": "Abyssinian-born caretaker (Barakah) who served Abdullah and Aminah, brought the orphaned six-year-old Muhammad ﷺ safely back to Mecca from al-Abwa', and remained cherished like a second mother throughout his life. Later married Zayd ibn Harithah.",
+    "id": "Pengasuh asal Habasyah bernama Barakah yang mendampingi keluarga Abdullah dan Aminah, membawa pulang Muhammad ﷺ kecil dari al-Abwa' ke Makkah, dan dihormati bak ibu kedua sepanjang hidup Nabi ﷺ. Kelak menikah dengan Zayd ibn Harithah."
+  },
+  "relations": [
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Caretaker since infancy",
+        "id": "Pengasuh sejak kecil"
+      }
+    },
+    {
+      "personId": "aminah-bint-wahb",
+      "relation": {
+        "en": "Household companion",
+        "id": "Pendamping keluarga"
+      }
+    },
+    {
+      "personId": "zayd-ibn-harithah",
+      "relation": {
+        "en": "Husband",
+        "id": "Suami"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-sad-tabaqat",
+      "section": "Ibn Sa'd — Tabaqat, Women's Volume (verify)"
+    }
+  ]
+}

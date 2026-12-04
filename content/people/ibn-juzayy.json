@@ -1,0 +1,31 @@
+{
+  "id": "ibn-juzayy",
+  "name": "Ibn Juzayy",
+  "lifespan": {
+    "en": "1321–1357 CE",
+    "id": "1321–1357 M"
+  },
+  "role": {
+    "en": "Andalusian Scholar & Compiler of the Rihla",
+    "id": "Sastrawan Andalusia & Penyusun Rihlah"
+  },
+  "bio": {
+    "en": "A young literary scholar from Granada whom Ibn Battuta met in al-Andalus and later worked with in Fez under the Marinid sultan to compose and polish the Rihla (Tuhfat al-Nuzzar) in 1355 CE.",
+    "id": "Cendekiawan muda Granada yang bertemu Ibnu Batutah di al-Andalus dan kelak menyusun naskah Rihlah di Fez pada 1355 M."
+  },
+  "relations": [
+    {
+      "personId": "ibn-battuta",
+      "relation": {
+        "en": "Collaborator & narrator",
+        "id": "Narasumber Rihlah"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-battuta-rihla",
+      "section": "Tuhfat al-Nuzzar (The Rihla) — Introduction & Epilogue"
+    }
+  ]
+}

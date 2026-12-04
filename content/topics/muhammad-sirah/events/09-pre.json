@@ -1,0 +1,51 @@
+{
+  "id": "pre",
+  "year": 613,
+  "placeId": "mecca",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "abu-bakr",
+    "ali-ibn-abi-talib",
+    "abu-lahab",
+    "quraysh-clans"
+  ],
+  "confidence": 1,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 613 CE (approximate)",
+      "title": "Start of Public Preaching",
+      "summary": "After an initial period of private invitation among close family and companions, Muhammad ﷺ began publicly proclaiming monotheism and social accountability in Mecca, drawing growing opposition from Quraysh leaders.",
+      "disputed": null,
+      "historiographyNote": "The exact year separating private and public phases (commonly three years after 610 CE) is approximate."
+    },
+    "id": {
+      "displayDate": "sek. 613 M (perkiraan)",
+      "title": "Awal Dakwah Terang-terangan",
+      "summary": "Setelah masa dakwah terbatas di kalangan keluarga dan sahabat dekat, Muhammad ﷺ mulai menyampaikan seruan tauhid dan tanggung jawab sosial secara terbuka di Makkah, memicu penentangan dari para pemuka Quraisy.",
+      "disputed": null,
+      "historiographyNote": "Tahun pasti peralihan dari fase sembunyi-sembunyi ke terbuka (umumnya tiga tahun setelah 610 M) bersifat perkiraan."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "quran",
+      "section": "Qur'an, Surah al-Hijr & Surah al-Shu'ara' (command to proclaim openly; verify)",
+      "url": "https://quran.com/15",
+      "reliabilityNote": "Scriptural anchor for the transition to public proclamation."
+    },
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari — Book of Tafsir, Mount Safa narration (verify)",
+      "reliabilityNote": "Recounts the gathering of Quraysh clans at Mount Safa."
+    },
+    {
+      "sourceId": "al-tabari-tarikh",
+      "section": "al-Tabari, Tarikh — Early Meccan Call section (verify)",
+      "reliabilityNote": "Records early clan banquet and public preaching reports."
+    }
+  ],
+  "storyFiles": {
+    "en": "09-pre.en.md",
+    "id": "09-pre.id.md"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mld",
+  "year": 1343,
+  "placeId": "male",
+  "peopleIds": [
+    "ibn-battuta",
+    "sultana-khadijah-of-maldives"
+  ],
+  "confidence": 1,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 1343–1344 CE (approximate)",
+      "title": "Chief Judge in the Maldives",
+      "summary": "After his diplomatic ships to China were wrecked off Calicut, Ibn Battuta sailed to the Maldives, where he remained for about nine months serving as chief qadi and documenting local island governance and cowrie-shell trade.",
+      "disputed": null,
+      "historiographyNote": "Provides rare 14th-century testimony on the Maldives, though personal anecdotes reflect his own perspective."
+    },
+    "id": {
+      "displayDate": "sek. 1343–1344 M (perkiraan)",
+      "title": "Hakim Agung di Maladewa",
+      "summary": "Setelah kapal diplomatiknya ke Tiongkok karam di dekat Calicut, Ibnu Batutah berlayar ke Maladewa dan menetap sekitar sembilan bulan sebagai qadi agung sambil mencatat tata pemerintahan pulau dan perdagangan kulit kerang cowrie.",
+      "disputed": null,
+      "historiographyNote": "Menjadi kesaksian langka abad ke-14 mengenai Maladewa, meski anekdot pribadi mencerminkan sudut pandangnya sendiri."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "ibn-battuta-rihla",
+      "section": "Ibn Battuta, The Rihla — Maldives section",
+      "reliabilityNote": "Detailed firsthand geographical and social observations."
+    }
+  ]
+}

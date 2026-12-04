@@ -1,0 +1,50 @@
+{
+  "id": "hij",
+  "year": 622,
+  "placeId": "medina",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "abu-bakr",
+    "ali-ibn-abi-talib",
+    "ansar-of-yathrib"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "c. September 622 CE (1 AH, approximate)",
+      "title": "The Hijrah (Migration to Medina)",
+      "summary": "Invited by the Aws and Khazraj tribes of Yathrib following pledges at al-Aqabah, Muhammad ﷺ and Abu Bakr migrated from Mecca to Yathrib (thereafter Medina), marking Year 1 of the Islamic (Hijri) calendar.",
+      "disputed": null,
+      "historiographyNote": "Universally accepted as a firm chronological anchor in both Islamic and secular historiography."
+    },
+    "id": {
+      "displayDate": "sek. September 622 M (1 H, perkiraan)",
+      "title": "Hijrah ke Madinah",
+      "summary": "Atas undangan suku Aus dan Khazraj di Yatsrib setelah Baiat al-Aqabah, Muhammad ﷺ dan Abu Bakar berhijrah dari Makkah ke Yatsrib (kemudian Madinah), menandai Tahun 1 kalender Hijriah.",
+      "disputed": null,
+      "historiographyNote": "Diterima secara universal sebagai patokan kronologis yang kokoh dalam historiografi Islam maupun sekuler."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "quran",
+      "section": "Qur'an, Surah al-Tawbah (reference to the Cave during migration; verify)",
+      "url": "https://quran.com/9",
+      "reliabilityNote": "Direct contemporary scriptural allusion."
+    },
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari — Book of Virtues of the Ansar, Hijrah narrative (verify)",
+      "reliabilityNote": "Detailed canonical account."
+    },
+    {
+      "sourceId": "al-tabari-tarikh",
+      "section": "al-Tabari, Tarikh — Year 1 AH section (verify)",
+      "reliabilityNote": "Establishes the Hijri annalistic framework."
+    }
+  ],
+  "storyFiles": {
+    "en": "14-hij.en.md",
+    "id": "14-hij.id.md"
+  }
+}

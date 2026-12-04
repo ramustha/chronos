@@ -1,0 +1,29 @@
+{
+  "defaultDatasetId": "muhammad-sirah",
+  "datasets": [
+    {
+      "id": "muhammad-sirah",
+      "title": "Life of Prophet Muhammad ﷺ",
+      "subtitle": "Interactive geographic timeline of the Sirah — Mecca, Medina & Arabia",
+      "category": "Classical Biography",
+      "eraLabel": "c. 570–632 CE",
+      "file": "public/data/muhammad-sirah.json"
+    },
+    {
+      "id": "ibn-battuta",
+      "title": "Travels of Ibn Battuta",
+      "subtitle": "29-year Afro-Eurasian journey documented in the Rihla",
+      "category": "Historical Travelogue",
+      "eraLabel": "c. 1325–1354 CE",
+      "file": "public/data/ibn-battuta.json"
+    },
+    {
+      "id": "spaceflight-milestones",
+      "title": "Milestones of Space Exploration",
+      "subtitle": "From the first artificial satellite to lunar south-pole landings",
+      "category": "Modern Science & History",
+      "eraLabel": "1957–2023 CE",
+      "file": "public/data/spaceflight-milestones.json"
+    }
+  ]
+}

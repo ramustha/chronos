@@ -1,0 +1,40 @@
+{
+  "id": "a11",
+  "year": 1969,
+  "placeId": "kennedy-space-center",
+  "peopleIds": [
+    "neil-armstrong",
+    "buzz-aldrin",
+    "michael-collins",
+    "nasa"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "16–20 July 1969",
+      "title": "Apollo 11 Crewed Moon Landing",
+      "summary": "Launching atop a Saturn V rocket from Florida, Apollo 11 landed Neil Armstrong and Buzz Aldrin on the Moon's Sea of Tranquility, returning 21.5 kg of lunar samples to Earth.",
+      "disputed": null,
+      "historiographyNote": "Independently verified by lunar laser retroreflectors, returned rock samples, and orbital imagery from Japanese, Indian, and US spacecraft."
+    },
+    "id": {
+      "displayDate": "16–20 Juli 1969",
+      "title": "Pendaratan Manusia di Bulan Apollo 11",
+      "summary": "Meluncur dengan roket Saturn V dari Florida, Apollo 11 mendaratkan Neil Armstrong dan Buzz Aldrin di Laut Ketenangan Bulan dan membawa pulang 21,5 kg sampel batuan bulan ke Bumi.",
+      "disputed": null,
+      "historiographyNote": "Terverifikasi independen lewat retroreflektor laser di Bulan, sampel batuan, dan citra orbit wahana Jepang, India, serta AS."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "nasa-archives",
+      "section": "NASA Apollo 11 Mission Overview",
+      "url": "https://www.nasa.gov/mission/apollo-11/",
+      "reliabilityNote": "Extensive primary telemetry, lunar samples, and third-party orbital imaging."
+    }
+  ],
+  "storyFiles": {
+    "en": "03-a11.en.md",
+    "id": "03-a11.id.md"
+  }
+}

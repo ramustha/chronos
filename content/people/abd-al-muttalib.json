@@ -1,0 +1,52 @@
+{
+  "id": "abd-al-muttalib",
+  "name": "Abd al-Muttalib",
+  "lifespan": {
+    "en": "c. 497–578 CE (approximate)",
+    "id": "sek. 497–578 M (perkiraan)"
+  },
+  "role": {
+    "en": "Paternal Grandfather & Elder of Quraysh",
+    "id": "Kakek Nabi ﷺ & Tetua Quraisy"
+  },
+  "bio": {
+    "en": "Respected patriarch of Banu Hashim and custodian of the Zamzam well in Mecca. Following the deaths of Abdullah and Aminah, he lovingly cared for his orphaned grandson Muhammad ﷺ until passing away around c. 578 CE, entrusting guardianship to Abu Talib.",
+    "id": "Pemimpin terpandang Bani Hasyim dan pemelihara sumur Zamzam di Makkah. Menyusul wafatnya Abdullah dan Aminah, ia merawat cucunya Muhammad ﷺ dengan penuh kasih hingga wafat sekitar 578 M lalu menitipkannya kepada Abu Thalib."
+  },
+  "relations": [
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Grandson",
+        "id": "Cucu"
+      }
+    },
+    {
+      "personId": "abu-talib",
+      "relation": {
+        "en": "Son",
+        "id": "Putra"
+      }
+    },
+    {
+      "personId": "hamzah-ibn-abd-al-muttalib",
+      "relation": {
+        "en": "Son",
+        "id": "Putra"
+      }
+    },
+    {
+      "personId": "abu-lahab",
+      "relation": {
+        "en": "Son",
+        "id": "Putra"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham — Sirah, Ancestry & Childhood (verify)"
+    }
+  ]
+}

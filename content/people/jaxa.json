@@ -1,0 +1,32 @@
+{
+  "id": "jaxa",
+  "name": "JAXA",
+  "lifespan": {
+    "en": "Founded 2003 (predecessors 1969)",
+    "id": "Didirikan 2003"
+  },
+  "role": {
+    "en": "Japan Aerospace Exploration Agency",
+    "id": "Badan Antariksa Jepang"
+  },
+  "bio": {
+    "en": "Japan's national space agency; operates the Kibo laboratory module on the International Space Station and leads lunar and asteroid sample-return missions.",
+    "id": "Lembaga antariksa nasional Jepang; mengoperasikan laboratorium Kibo di ISS serta misi pengambilan sampel asteroid dan Bulan."
+  },
+  "relations": [
+    {
+      "personId": "nasa",
+      "relation": {
+        "en": "ISS partner",
+        "id": "ISS partner"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "nasa-archives",
+      "section": "ISS International Partners",
+      "url": "https://www.nasa.gov/international-space-station/"
+    }
+  ]
+}

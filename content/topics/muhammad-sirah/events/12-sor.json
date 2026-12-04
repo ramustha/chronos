@@ -1,0 +1,44 @@
+{
+  "id": "sor",
+  "year": 619,
+  "placeId": "ta-if",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "khadijah-bint-khuwaylid",
+    "abu-talib",
+    "zayd-ibn-harithah"
+  ],
+  "confidence": 1,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 619 CE (approximate)",
+      "title": "Year of Sorrow & Visit to Ta'if",
+      "summary": "Following the deaths of both Khadijah and Abu Talib, loss of clan protection made life in Mecca precarious. Muhammad ﷺ traveled to Ta'if seeking allies and protection, but was rejected by local leaders.",
+      "disputed": null,
+      "historiographyNote": "Marks the pivotal crisis that prompted outreach to tribes outside Mecca, including pilgrims from Yathrib."
+    },
+    "id": {
+      "displayDate": "sek. 619 M (perkiraan)",
+      "title": "Tahun Kesedihan & Perjalanan ke Ta'if",
+      "summary": "Menyusul wafatnya Khadijah dan Abu Thalib, hilangnya perlindungan klan membuat situasi di Makkah kian berbahaya. Muhammad ﷺ pergi ke Ta'if mencari sekutu dan perlindungan, namun ditolak para pemuka setempat.",
+      "disputed": null,
+      "historiographyNote": "Menandai krisis penting yang mendorong upaya menjalin dukungan suku-suku di luar Makkah, termasuk para peziarah dari Yatsrib."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham, Sirah — Deaths of Khadijah & Abu Talib; Journey to Ta'if (verify)",
+      "reliabilityNote": "Core traditional narrative of the late Meccan turning point."
+    },
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari & Sahih Muslim — Narration on the hardest day at Ta'if (verify)",
+      "reliabilityNote": "Corroborates the rejection at Ta'if."
+    }
+  ],
+  "storyFiles": {
+    "en": "12-sor.en.md",
+    "id": "12-sor.id.md"
+  }
+}

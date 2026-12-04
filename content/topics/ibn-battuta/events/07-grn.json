@@ -1,0 +1,33 @@
+{
+  "id": "grn",
+  "year": 1350,
+  "placeId": "granada",
+  "peopleIds": [
+    "ibn-battuta",
+    "ibn-juzayy"
+  ],
+  "confidence": 1,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 1350 CE (approximate)",
+      "title": "Journey to al-Andalus & Granada",
+      "summary": "After returning to Morocco during the Black Death era, Ibn Battuta crossed the Strait of Gibraltar to visit Nasrid Granada, where he met the young literary scholar Ibn Juzayy who would later write down his Rihla.",
+      "disputed": null,
+      "historiographyNote": null
+    },
+    "id": {
+      "displayDate": "sek. 1350 M (perkiraan)",
+      "title": "Perjalanan ke al-Andalus & Granada",
+      "summary": "Setelah kembali ke Maroko pada masa Wabah Hitam, Ibnu Batutah menyeberangi Selat Gibraltar mengunjungi Granada Dinasti Nasrid, tempat ia bertemu sastrawan muda Ibn Juzayy yang kelak menuliskan Rihlah-nya.",
+      "disputed": null,
+      "historiographyNote": null
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "ibn-battuta-rihla",
+      "section": "Ibn Battuta, The Rihla — al-Andalus chapter",
+      "reliabilityNote": "Ibn Juzayy personally corroborates their meeting in Granada."
+    }
+  ]
+}

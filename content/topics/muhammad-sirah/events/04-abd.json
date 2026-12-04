@@ -1,0 +1,40 @@
+{
+  "id": "abd",
+  "year": 578,
+  "placeId": "mecca",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "abd-al-muttalib",
+    "abu-talib"
+  ],
+  "confidence": 1,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 578 CE (approximate)",
+      "title": "Grandfather Dies; Ward of Abu Talib",
+      "summary": "After the death of his grandfather Abd al-Muttalib, guardianship passed to his paternal uncle Abu Talib, leader of Banu Hashim, who raised and protected him.",
+      "disputed": null,
+      "historiographyNote": null
+    },
+    "id": {
+      "displayDate": "sek. 578 M (perkiraan)",
+      "title": "Kakek Wafat; Dalam Asuhan Abu Thalib",
+      "summary": "Setelah kakeknya Abd al-Muttalib wafat, pengasuhan beralih kepada pamannya Abu Thalib, pemimpin Bani Hasyim, yang membesarkan dan melindunginya.",
+      "disputed": null,
+      "historiographyNote": null
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham, Sirah — Guardianship of Abu Talib section (verify)",
+      "reliabilityNote": "Core biographical tradition; Qur'an Surah al-Duha also alludes to orphanhood and shelter."
+    },
+    {
+      "sourceId": "quran",
+      "section": "Qur'an, Surah al-Duha (allusion to orphanhood and shelter; verify)",
+      "url": "https://quran.com/93",
+      "reliabilityNote": "Earliest textual witness to orphanhood motif, without naming individuals."
+    }
+  ]
+}

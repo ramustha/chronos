@@ -1,0 +1,31 @@
+{
+  "id": "mansa-sulayman",
+  "name": "Mansa Sulayman",
+  "lifespan": {
+    "en": "r. 1341–1360 CE",
+    "id": "memerintah 1341–1360 M"
+  },
+  "role": {
+    "en": "Mansa (Emperor) of Mali",
+    "id": "Mansa (Kaisar) Mali"
+  },
+  "bio": {
+    "en": "Brother of the famed Mansa Musa who governed the wealthy West African Mali Empire during Ibn Battuta's trans-Saharan visit in 1352–1353 CE, maintaining secure trade corridors and diplomatic links with Morocco.",
+    "id": "Saudara Mansa Musa yang memimpin Kekaisaran Mali saat kunjungan lintas Sahara Ibnu Batutah pada 1352–1353 M."
+  },
+  "relations": [
+    {
+      "personId": "ibn-battuta",
+      "relation": {
+        "en": "Visiting jurist & guest",
+        "id": "Tamu & ahli hukum"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-battuta-rihla",
+      "section": "Ibn Battuta — The Rihla, Mali chapter"
+    }
+  ]
+}

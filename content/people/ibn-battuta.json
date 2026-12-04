@@ -1,0 +1,49 @@
+{
+  "id": "ibn-battuta",
+  "name": "Ibn Battuta",
+  "lifespan": {
+    "en": "1304–c. 1369 CE",
+    "id": "1304–sek. 1369 M"
+  },
+  "role": {
+    "en": "Moroccan Jurist & World Traveler",
+    "id": "Ahli Hukum & Penjelajah Dunia asal Maroko"
+  },
+  "bio": {
+    "en": "Born in Tangier to a family of Maliki jurists, Shams al-Din Abu Abdullah Muhammad ibn Battuta traveled roughly 117,000 km across North and West Africa, the Middle East, Central Asia, India, Southeast Asia, and China over 29 years before dictating his Rihla in Fez.",
+    "id": "Lahir di Tangier dari keluarga ahli hukum Mazhab Maliki, Ibnu Batutah menempuh perjalanan sekitar 117.000 km melintasi Afrika, Timur Tengah, Asia Tengah, India, Asia Tenggara, dan Tiongkok selama 29 tahun sebelum mendiktekan Rihlah di Fez."
+  },
+  "relations": [
+    {
+      "personId": "ibn-juzayy",
+      "relation": {
+        "en": "Scribe & editor of the Rihla",
+        "id": "Penulis & penyunting Rihlah"
+      }
+    },
+    {
+      "personId": "muhammad-bin-tughluq",
+      "relation": {
+        "en": "Patron in Delhi",
+        "id": "Pelindung di Delhi"
+      }
+    },
+    {
+      "personId": "mansa-sulayman",
+      "relation": {
+        "en": "Host ruler in Mali",
+        "id": "Penguasa tuan rumah di Mali"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ross-dunn-ibn-battuta",
+      "section": "Ross E. Dunn — The Adventures of Ibn Battuta"
+    },
+    {
+      "sourceId": "ibn-battuta-rihla",
+      "section": "H.A.R. Gibb (trans.) — The Travels of Ibn Battuta (Hakluyt Society)"
+    }
+  ]
+}

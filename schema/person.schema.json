@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Chronos Person Biography",
+  "type": "object",
+  "required": ["id", "name", "role", "bio"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "name": { "type": "string", "minLength": 1 },
+    "lifespan": {
+      "type": "object",
+      "properties": {
+        "en": { "type": "string" },
+        "id": { "type": "string" }
+      }
+    },
+    "role": {
+      "type": "object",
+      "required": ["en", "id"],
+      "properties": {
+        "en": { "type": "string", "minLength": 1 },
+        "id": { "type": "string", "minLength": 1 }
+      }
+    },
+    "bio": {
+      "type": "object",
+      "required": ["en", "id"],
+      "properties": {
+        "en": { "type": "string", "minLength": 1 },
+        "id": { "type": "string", "minLength": 1 }
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["personId", "relation"],
+        "properties": {
+          "personId": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "relation": {
+            "type": "object",
+            "required": ["en", "id"],
+            "properties": {
+              "en": { "type": "string", "minLength": 1 },
+              "id": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["sourceId", "section"],
+        "properties": {
+          "sourceId": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "section": { "type": "string", "minLength": 1 },
+          "url": { "type": ["string", "null"] },
+          "reliabilityNote": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}

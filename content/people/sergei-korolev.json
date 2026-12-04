@@ -1,0 +1,32 @@
+{
+  "id": "sergei-korolev",
+  "name": "Sergei Korolev",
+  "lifespan": {
+    "en": "1907–1966",
+    "id": "1907–1966"
+  },
+  "role": {
+    "en": "Chief Designer, Soviet Space Program",
+    "id": "Kepala Perancang Program Antariksa Soviet"
+  },
+  "bio": {
+    "en": "Ukrainian-born aerospace engineer whose identity was kept a state secret during his lifetime. He led development of the R-7 rocket family that launched Sputnik 1 and Yuri Gagarin's Vostok 1.",
+    "id": "Insinyur dirgantara yang identitasnya dirahasiakan semasa hidup; memimpin pengembangan keluarga roket R-7 yang meluncurkan Sputnik 1 dan Yuri Gagarin."
+  },
+  "relations": [
+    {
+      "personId": "yuri-gagarin",
+      "relation": {
+        "en": "First cosmonaut launched",
+        "id": "Kosmonaut pertama yang diluncurkan"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "nasa-archives",
+      "section": "NASA History — Sputnik & Korolev Biography",
+      "url": "https://www.nasa.gov/history/sputnik/"
+    }
+  ]
+}

@@ -1,0 +1,2353 @@
+{
+  "id": "muhammad-sirah",
+  "title": "Life of Prophet Muhammad ﷺ",
+  "subtitle": "Interactive geographic timeline of the Sirah — Mecca, Medina & Arabia",
+  "category": "Classical Biography",
+  "eraLabel": "c. 570–632 CE",
+  "dateNote": "Dates are approximate conversions between the Islamic (Hijri) and Common Era calendars.",
+  "verificationMode": "classical-historical",
+  "disclaimer": "Confidence ratings are editorial indicators for prototype exploration, not a scholarly verdict. Source citations list works and general sections only and must be reviewed by a qualified scholar before public release.",
+  "defaultView": {
+    "lat": 24,
+    "lng": 39.5,
+    "altitude": 1.35
+  },
+  "chapters": [
+    {
+      "id": "ch-early",
+      "title": "Early Life in Mecca",
+      "subtitle": "Orphanhood, guardianship, marriage, and standing among Quraysh",
+      "startYear": 570,
+      "endYear": 609
+    },
+    {
+      "id": "ch-revelation",
+      "title": "Revelation & Persecution",
+      "subtitle": "Cave Hira, public call, refuge in Abyssinia, and the Meccan crisis",
+      "startYear": 610,
+      "endYear": 621
+    },
+    {
+      "id": "ch-medina",
+      "title": "Hijrah & Defense of Medina",
+      "subtitle": "Founding the Medinan community through Badr, Uhud, and the Trench",
+      "startYear": 622,
+      "endYear": 627
+    },
+    {
+      "id": "ch-return",
+      "title": "Diplomacy, Return & Farewell",
+      "subtitle": "Hudaybiyyah, peaceful entry to Mecca, Farewell Pilgrimage, and passing",
+      "startYear": 628,
+      "endYear": 632
+    }
+  ],
+  "confidenceLevels": [
+    {
+      "level": 0,
+      "label": "Well-attested",
+      "description": "Broadly corroborated across multiple early Islamic sources and widely accepted in historical scholarship."
+    },
+    {
+      "level": 1,
+      "label": "Traditional account",
+      "description": "Preserved in classical Sirah, Tabaqat, and Hadith traditions; exact dating or narrative details may vary across reports."
+    },
+    {
+      "level": 2,
+      "label": "Contested",
+      "description": "Dating, textual unity, or historical details are debated across classical reports or modern academic historiography."
+    }
+  ],
+  "events": [
+    {
+      "id": "bir",
+      "year": 570,
+      "placeId": "mecca",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "aminah-bint-wahb",
+        "abd-al-muttalib"
+      ],
+      "displayDate": "c. 570 CE (Year of the Elephant, approximate)",
+      "title": "Birth of Prophet Muhammad ﷺ",
+      "place": "Mecca",
+      "lat": 21.42,
+      "lng": 39.83,
+      "who": [
+        "Muhammad ﷺ",
+        "Aminah bint Wahb",
+        "Abd al-Muttalib"
+      ],
+      "summary": "Born in Mecca to Aminah bint Wahb and Abdullah ibn Abd al-Muttalib (who passed away before or shortly after his birth) in the Banu Hashim clan of Quraysh.",
+      "confidence": 1,
+      "disputed": null,
+      "historiographyNote": "Classical sources generally link the birth to the Year of the Elephant (commonly placed around 570 CE), though some modern historians note uncertainty in synchronizing pre-Islamic Meccan chronology.",
+      "sources": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham, Sirah — Birth and Ancestry section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": "Foundational Sirah compilation; chronology of pre-revelation years relies on later oral transmission."
+        },
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "kind": "Early biography",
+          "name": "Ibn Sa'd, Kitab al-Tabaqat al-Kabir — Early Life section (verify)",
+          "url": null,
+          "publisher": "Classical manuscript tradition",
+          "century": "9th c. CE",
+          "reliabilityNote": "Compiles multiple early reports with chains of transmission."
+        }
+      ],
+      "longStory": [
+        "Mecca in the late 6th century CE was a sanctuary city centered around the Ka'bah and a hub of caravan commerce connecting Yemen and Syria. Muhammad ﷺ was born into Banu Hashim, a noble but modest branch of the ruling Quraysh tribe.",
+        "Because his father Abdullah passed away before or shortly after his birth, his grandfather Abd al-Muttalib assumed family prominence in naming and caring for the child alongside his mother Aminah."
+      ]
+    },
+    {
+      "id": "inf",
+      "year": 571,
+      "placeId": "territory-of-banu-sa-d",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "halimah-al-sa-diyyah",
+        "aminah-bint-wahb"
+      ],
+      "displayDate": "c. 571–575 CE (approximate)",
+      "title": "Childhood with Banu Sa'd",
+      "place": "Territory of Banu Sa'd (near Ta'if)",
+      "lat": 21.2,
+      "lng": 41,
+      "who": [
+        "Muhammad ﷺ",
+        "Halimah al-Sa'diyyah",
+        "Aminah bint Wahb"
+      ],
+      "summary": "Following a Meccan custom for infants, young Muhammad ﷺ was entrusted to the wet-nurse Halimah al-Sa'diyyah in the desert highlands of Banu Sa'd.",
+      "confidence": 1,
+      "disputed": null,
+      "historiographyNote": "Coordinates represent the approximate region southeast of Mecca associated with Banu Sa'd rather than a single excavated site.",
+      "sources": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham, Sirah — Fosterage with Halimah section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": "Preserved as part of early biographical narrative."
+        },
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "kind": "Early biography",
+          "name": "Ibn Sa'd, Tabaqat — Infancy section (verify)",
+          "url": null,
+          "publisher": "Classical manuscript tradition",
+          "century": "9th c. CE",
+          "reliabilityNote": "Parallel traditional account."
+        }
+      ]
+    },
+    {
+      "id": "abw",
+      "year": 576,
+      "placeId": "al-abwa",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "aminah-bint-wahb",
+        "umm-ayman"
+      ],
+      "displayDate": "c. 576 CE (approximate)",
+      "title": "Death of Mother Aminah",
+      "place": "al-Abwa'",
+      "lat": 23.19,
+      "lng": 39.01,
+      "who": [
+        "Muhammad ﷺ",
+        "Aminah bint Wahb",
+        "Umm Ayman"
+      ],
+      "summary": "On a return journey from visiting relatives in Yathrib (later Medina), Aminah bint Wahb fell ill and passed away at al-Abwa', leaving Muhammad ﷺ orphaned at around age six.",
+      "confidence": 1,
+      "disputed": null,
+      "historiographyNote": null,
+      "sources": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham, Sirah — Death of Aminah section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": "Widely transmitted in early Sirah literature."
+        },
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "kind": "Early biography",
+          "name": "Ibn Sa'd, Tabaqat — Orphanhood section (verify)",
+          "url": null,
+          "publisher": "Classical manuscript tradition",
+          "century": "9th c. CE",
+          "reliabilityNote": "Corroborates location at al-Abwa'."
+        }
+      ]
+    },
+    {
+      "id": "abd",
+      "year": 578,
+      "placeId": "mecca",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "abd-al-muttalib",
+        "abu-talib"
+      ],
+      "displayDate": "c. 578 CE (approximate)",
+      "title": "Grandfather Dies; Ward of Abu Talib",
+      "place": "Mecca",
+      "lat": 21.42,
+      "lng": 39.83,
+      "who": [
+        "Muhammad ﷺ",
+        "Abd al-Muttalib",
+        "Abu Talib"
+      ],
+      "summary": "After the death of his grandfather Abd al-Muttalib, guardianship passed to his paternal uncle Abu Talib, leader of Banu Hashim, who raised and protected him.",
+      "confidence": 1,
+      "disputed": null,
+      "historiographyNote": null,
+      "sources": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham, Sirah — Guardianship of Abu Talib section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": "Core biographical tradition; Qur'an Surah al-Duha also alludes to orphanhood and shelter."
+        },
+        {
+          "sourceId": "quran",
+          "kind": "Qur'an",
+          "name": "Qur'an, Surah al-Duha (allusion to orphanhood and shelter; verify)",
+          "url": "https://quran.com/93",
+          "publisher": "Primary scriptural text (Quran.com)",
+          "century": "7th c. CE",
+          "reliabilityNote": "Earliest textual witness to orphanhood motif, without naming individuals."
+        }
+      ]
+    },
+    {
+      "id": "bah",
+      "year": 582,
+      "placeId": "busra",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "abu-talib",
+        "bahira"
+      ],
+      "displayDate": "c. 582 CE (approximate)",
+      "title": "Syria Caravan & Bahira Account",
+      "place": "Busra (Syria)",
+      "lat": 32.52,
+      "lng": 36.48,
+      "who": [
+        "Muhammad ﷺ",
+        "Abu Talib",
+        "Bahira"
+      ],
+      "summary": "Traditional narratives recount that young Muhammad ﷺ accompanied Abu Talib on a trade caravan to Syria, where a Christian monk named Bahira at Busra recognized signs of prophethood.",
+      "confidence": 2,
+      "disputed": "Historicity and narrative details are debated in both classical hadith criticism and modern academic historiography.",
+      "historiographyNote": "While preserved in Ibn Ishaq, al-Tabari, and al-Tirmidhi, several classical critics scrutinized chains of transmission (e.g., anachronistic mention of certain companions in some versions), and modern historians often view the story as a literary motif of prophetic recognition.",
+      "sources": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham, Sirah — Journey to Syria & Bahira section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": "Primary source for the classical narrative."
+        },
+        {
+          "sourceId": "jami-tirmidhi",
+          "kind": "Hadith",
+          "name": "Jami' al-Tirmidhi — Chapters on Virtues (Manaqib) (verify)",
+          "url": "https://sunnah.com/tirmidhi",
+          "publisher": "Classical hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": "Contains a narration discussed by classical hadith scholars regarding its chain and text."
+        },
+        {
+          "sourceId": "al-tabari-tarikh",
+          "kind": "Chronicle",
+          "name": "al-Tabari, Tarikh al-Rusul wa'l-Muluk — Pre-prophetic era section (verify)",
+          "url": null,
+          "publisher": "The History of al-Tabari, SUNY Press (Book)",
+          "century": "9th–10th c. CE",
+          "reliabilityNote": "Records the narrative from earlier authorities."
+        }
+      ]
+    },
+    {
+      "id": "kha",
+      "year": 595,
+      "placeId": "mecca",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "khadijah-bint-khuwaylid"
+      ],
+      "displayDate": "c. 595 CE (approximate)",
+      "title": "Marriage to Khadijah",
+      "place": "Mecca",
+      "lat": 21.42,
+      "lng": 39.83,
+      "who": [
+        "Muhammad ﷺ",
+        "Khadijah bint Khuwaylid"
+      ],
+      "summary": "After managing trade caravans for the respected Meccan merchant Khadijah bint Khuwaylid, Muhammad ﷺ married her. She became his closest confidante and first supporter.",
+      "confidence": 1,
+      "disputed": null,
+      "historiographyNote": "The marriage itself is universally attested in traditional sources, though reports on Khadijah's exact age at marriage vary across classical texts.",
+      "sources": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham, Sirah — Marriage to Khadijah section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": "Widely attested across Sirah and Tabaqat sources."
+        },
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "kind": "Early biography",
+          "name": "Ibn Sa'd, Tabaqat — Biography of Khadijah section (verify)",
+          "url": null,
+          "publisher": "Classical manuscript tradition",
+          "century": "9th c. CE",
+          "reliabilityNote": "Provides additional biographical reports."
+        }
+      ]
+    },
+    {
+      "id": "bla",
+      "year": 605,
+      "placeId": "mecca",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "quraysh-clans"
+      ],
+      "displayDate": "c. 605 CE (approximate)",
+      "title": "Rebuilding the Ka'bah & Black Stone Arbitration",
+      "place": "Mecca",
+      "lat": 21.42,
+      "lng": 39.83,
+      "who": [
+        "Muhammad ﷺ",
+        "Quraysh clans"
+      ],
+      "summary": "When Quraysh rebuilt the Ka'bah and disputed which clan should set the Black Stone in place, Muhammad ﷺ—known as al-Amin (the Trustworthy)—proposed placing it on a cloak lifted together by representatives of the clans.",
+      "confidence": 1,
+      "disputed": null,
+      "historiographyNote": null,
+      "sources": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham, Sirah — Rebuilding of the Ka'bah section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": "Classical account illustrating pre-prophetic standing in Mecca."
+        },
+        {
+          "sourceId": "musnad-ahmad",
+          "kind": "Hadith",
+          "name": "Musnad Ahmad — Reports on rebuilding the Ka'bah (verify)",
+          "url": "https://sunnah.com/ahmad",
+          "publisher": "Classical hadith compilation (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": "Contains supporting early narrations."
+        }
+      ]
+    },
+    {
+      "id": "hir",
+      "year": 610,
+      "placeId": "jabal-al-nur",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "khadijah-bint-khuwaylid",
+        "waraqah-ibn-nawfal"
+      ],
+      "displayDate": "c. 610 CE (Ramadan, approximate)",
+      "title": "First Revelation at Cave Hira",
+      "place": "Jabal al-Nur (Cave Hira), Mecca",
+      "lat": 21.457,
+      "lng": 39.859,
+      "who": [
+        "Muhammad ﷺ",
+        "Khadijah bint Khuwaylid",
+        "Waraqah ibn Nawfal"
+      ],
+      "summary": "During contemplative retreat in Cave Hira on Jabal al-Nur, Muhammad ﷺ received the first Qur'anic revelation (associated in tradition with the opening verses of Surah al-'Alaq), reassured afterward by Khadijah and her cousin Waraqah ibn Nawfal.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": "The emergence of the Qur'anic proclamation around 610 CE is foundational in both Islamic tradition and modern historical scholarship.",
+      "sources": [
+        {
+          "sourceId": "quran",
+          "kind": "Qur'an",
+          "name": "Qur'an, Surah al-'Alaq & Surah al-Qadr (verify)",
+          "url": "https://quran.com/96",
+          "publisher": "Primary scriptural text (Quran.com)",
+          "century": "7th c. CE",
+          "reliabilityNote": "Opening verses of Surah al-'Alaq are classically linked to the first revelation."
+        },
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari & Sahih Muslim — Book of Revelation (Bad' al-Wahy) (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": "Among the highest-graded narrations in classical hadith scholarship."
+        },
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham, Sirah — Beginning of Revelation section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": "Parallel early biographical witness."
+        }
+      ],
+      "longStory": [
+        "In the years preceding c. 610 CE, Muhammad ﷺ periodically withdrew from Meccan commercial life to meditate in Cave Hira on Jabal al-Nur northeast of the city, reflecting on moral decay and monotheistic devotion.",
+        "Traditional accounts describe his deep awe upon the initial encounter and return home to Khadijah, who comforted him and brought him to her cousin Waraqah ibn Nawfal—a learned monotheist familiar with earlier scriptures—who affirmed the prophetic nature of the experience."
+      ]
+    },
+    {
+      "id": "pre",
+      "year": 613,
+      "placeId": "mecca",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "abu-bakr",
+        "ali-ibn-abi-talib",
+        "abu-lahab",
+        "quraysh-clans"
+      ],
+      "displayDate": "c. 613 CE (approximate)",
+      "title": "Start of Public Preaching",
+      "place": "Mecca",
+      "lat": 21.42,
+      "lng": 39.83,
+      "who": [
+        "Muhammad ﷺ",
+        "Abu Bakr",
+        "Ali ibn Abi Talib",
+        "Abu Lahab",
+        "Quraysh clans"
+      ],
+      "summary": "After an initial period of private invitation among close family and companions, Muhammad ﷺ began publicly proclaiming monotheism and social accountability in Mecca, drawing growing opposition from Quraysh leaders.",
+      "confidence": 1,
+      "disputed": null,
+      "historiographyNote": "The exact year separating private and public phases (commonly three years after 610 CE) is approximate.",
+      "sources": [
+        {
+          "sourceId": "quran",
+          "kind": "Qur'an",
+          "name": "Qur'an, Surah al-Hijr & Surah al-Shu'ara' (command to proclaim openly; verify)",
+          "url": "https://quran.com/15",
+          "publisher": "Primary scriptural text (Quran.com)",
+          "century": "7th c. CE",
+          "reliabilityNote": "Scriptural anchor for the transition to public proclamation."
+        },
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari — Book of Tafsir, Mount Safa narration (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": "Recounts the gathering of Quraysh clans at Mount Safa."
+        },
+        {
+          "sourceId": "al-tabari-tarikh",
+          "kind": "Chronicle",
+          "name": "al-Tabari, Tarikh — Early Meccan Call section (verify)",
+          "url": null,
+          "publisher": "The History of al-Tabari, SUNY Press (Book)",
+          "century": "9th–10th c. CE",
+          "reliabilityNote": "Records early clan banquet and public preaching reports."
+        }
+      ],
+      "longStory": [
+        "During the initial three years, the message spread quietly among household members and trusted friends—including Khadijah, Ali, Zayd ibn Harithah, and Abu Bakr. Public preaching challenged both polytheistic sanctuary economics and entrenched clan hierarchies.",
+        "While clan solidarity under Abu Talib shielded Muhammad ﷺ personally, vulnerable converts without strong tribal backing faced harsh social and physical pressure in Mecca."
+      ]
+    },
+    {
+      "id": "aby",
+      "year": 615,
+      "placeId": "aksum",
+      "peopleIds": [
+        "ja-far-ibn-abi-talib",
+        "uthman-ibn-affan",
+        "ruqayyah-bint-muhammad",
+        "al-najashi-negus"
+      ],
+      "displayDate": "c. 615 CE (approximate)",
+      "title": "Migration to Abyssinia",
+      "place": "Aksum (Abyssinia)",
+      "lat": 14.13,
+      "lng": 38.72,
+      "who": [
+        "Ja'far ibn Abi Talib",
+        "Uthman ibn Affan",
+        "Ruqayyah bint Muhammad",
+        "al-Najashi (Negus)"
+      ],
+      "summary": "Facing escalating persecution in Mecca, a group of early Muslims sought refuge across the Red Sea in the Christian Kingdom of Aksum, where the Negus (al-Najashi) granted them protection.",
+      "confidence": 1,
+      "disputed": null,
+      "historiographyNote": "Classical sources describe two waves of migration; modern scholars note Aksumite-Hijazi maritime ties align with late antique Red Sea history.",
+      "sources": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham, Sirah — Migration to Abyssinia section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": "Detailed account including Ja'far's address before the Negus."
+        },
+        {
+          "sourceId": "musnad-ahmad",
+          "kind": "Hadith",
+          "name": "Musnad Ahmad — Account of Umm Salamah on Abyssinia (verify)",
+          "url": "https://sunnah.com/ahmad",
+          "publisher": "Classical hadith compilation (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": "Early narration attributed to a participant."
+        }
+      ],
+      "longStory": [
+        "Seeking safety for persecuted followers, Muhammad ﷺ advised a group of believers to cross the Red Sea to the Kingdom of Aksum, describing its Christian ruler (the Negus) as a just monarch under whom no one was wronged.",
+        "When Quraysh sent envoys to request extradition, Ja'far ibn Abi Talib explained Islamic teachings and recited passages from Surah Maryam before the royal court, securing continued asylum."
+      ]
+    },
+    {
+      "id": "boy",
+      "year": 616,
+      "placeId": "mecca",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "abu-talib",
+        "khadijah-bint-khuwaylid",
+        "banu-hashim",
+        "quraysh-clans"
+      ],
+      "displayDate": "c. 616–619 CE (approximate)",
+      "title": "Boycott of Banu Hashim",
+      "place": "Mecca",
+      "lat": 21.42,
+      "lng": 39.83,
+      "who": [
+        "Muhammad ﷺ",
+        "Abu Talib",
+        "Khadijah bint Khuwaylid",
+        "Banu Hashim",
+        "Quraysh clans"
+      ],
+      "summary": "Rival Quraysh clans imposed a social and commercial boycott on Banu Hashim and Banu al-Muttalib to pressure Abu Talib into withdrawing protection from Muhammad ﷺ, confining them to a Meccan valley for roughly two to three years.",
+      "confidence": 1,
+      "disputed": null,
+      "historiographyNote": "Reports vary slightly on the exact duration and severity of the embargo.",
+      "sources": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham, Sirah — The Boycott Document section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": "Primary Sirah narrative of the boycott and its cancellation."
+        },
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari — Book of Hajj / Campaigns (reference to the valley of Banu Kinanah; verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": "References the oath of Quraysh against Banu Hashim."
+        }
+      ]
+    },
+    {
+      "id": "sor",
+      "year": 619,
+      "placeId": "ta-if",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "khadijah-bint-khuwaylid",
+        "abu-talib",
+        "zayd-ibn-harithah"
+      ],
+      "displayDate": "c. 619 CE (approximate)",
+      "title": "Year of Sorrow & Visit to Ta'if",
+      "place": "Ta'if",
+      "lat": 21.27,
+      "lng": 40.41,
+      "who": [
+        "Muhammad ﷺ",
+        "Khadijah bint Khuwaylid",
+        "Abu Talib",
+        "Zayd ibn Harithah"
+      ],
+      "summary": "Following the deaths of both Khadijah and Abu Talib, loss of clan protection made life in Mecca precarious. Muhammad ﷺ traveled to Ta'if seeking allies and protection, but was rejected by local leaders.",
+      "confidence": 1,
+      "disputed": null,
+      "historiographyNote": "Marks the pivotal crisis that prompted outreach to tribes outside Mecca, including pilgrims from Yathrib.",
+      "sources": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham, Sirah — Deaths of Khadijah & Abu Talib; Journey to Ta'if (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": "Core traditional narrative of the late Meccan turning point."
+        },
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari & Sahih Muslim — Narration on the hardest day at Ta'if (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": "Corroborates the rejection at Ta'if."
+        }
+      ],
+      "longStory": [
+        "Within a single period around c. 619 CE, Muhammad ﷺ lost both Khadijah—his closest emotional and material support—and Abu Talib, whose clan leadership had deterred Quraysh elders from direct lethal attack.",
+        "Traveling to neighboring Ta'if to seek a new base of protection, he met fierce rejection. Returning to Mecca under temporary protection of al-Mut'im ibn Adi, he began meeting seasonal pilgrims from outside Mecca—opening the path to Yathrib."
+      ]
+    },
+    {
+      "id": "isr",
+      "year": 621,
+      "placeId": "jerusalem",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "abu-bakr"
+      ],
+      "displayDate": "c. 621 CE (date debated; approximate)",
+      "title": "Isra' and Mi'raj (Night Journey & Ascension)",
+      "place": "Jerusalem",
+      "lat": 31.78,
+      "lng": 35.23,
+      "who": [
+        "Muhammad ﷺ",
+        "Abu Bakr"
+      ],
+      "summary": "Islamic tradition recounts a miraculous night journey (Isra') from Mecca to al-Masjid al-Aqsa in Jerusalem and heavenly ascension (Mi'raj), during which the five daily prayers were instituted.",
+      "confidence": 2,
+      "disputed": "Exact year, month, and whether the journey was bodily or spiritual are debated even among classical Muslim scholars; modern historians treat it primarily as a foundational religious-theological event.",
+      "historiographyNote": "Classical scholars place the event variously between 1 and 5 years before the Hijrah (with c. 620–621 CE most common). Qur'an Surah al-Isra' opens with the night journey from al-Masjid al-Haram to al-Masjid al-Aqsa.",
+      "sources": [
+        {
+          "sourceId": "quran",
+          "kind": "Qur'an",
+          "name": "Qur'an, Surah al-Isra' (opening verse) & Surah al-Najm (verify)",
+          "url": "https://quran.com/17",
+          "publisher": "Primary scriptural text (Quran.com)",
+          "century": "7th c. CE",
+          "reliabilityNote": "Primary scriptural basis for the Night Journey."
+        },
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari & Sahih Muslim — Book of Faith / Prayer, Isra' & Mi'raj narrations (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": "Multiple canonical narrations with minor variations in sequence and dating."
+        },
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham, Sirah — The Night Journey section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": "Notes differing early opinions on physical vs. visionary experience."
+        }
+      ]
+    },
+    {
+      "id": "hij",
+      "year": 622,
+      "placeId": "medina",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "abu-bakr",
+        "ali-ibn-abi-talib",
+        "ansar-of-yathrib"
+      ],
+      "displayDate": "c. September 622 CE (1 AH, approximate)",
+      "title": "The Hijrah (Migration to Medina)",
+      "place": "Medina (Yathrib)",
+      "lat": 24.47,
+      "lng": 39.61,
+      "who": [
+        "Muhammad ﷺ",
+        "Abu Bakr",
+        "Ali ibn Abi Talib",
+        "Ansar of Yathrib"
+      ],
+      "summary": "Invited by the Aws and Khazraj tribes of Yathrib following pledges at al-Aqabah, Muhammad ﷺ and Abu Bakr migrated from Mecca to Yathrib (thereafter Medina), marking Year 1 of the Islamic (Hijri) calendar.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": "Universally accepted as a firm chronological anchor in both Islamic and secular historiography.",
+      "sources": [
+        {
+          "sourceId": "quran",
+          "kind": "Qur'an",
+          "name": "Qur'an, Surah al-Tawbah (reference to the Cave during migration; verify)",
+          "url": "https://quran.com/9",
+          "publisher": "Primary scriptural text (Quran.com)",
+          "century": "7th c. CE",
+          "reliabilityNote": "Direct contemporary scriptural allusion."
+        },
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari — Book of Virtues of the Ansar, Hijrah narrative (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": "Detailed canonical account."
+        },
+        {
+          "sourceId": "al-tabari-tarikh",
+          "kind": "Chronicle",
+          "name": "al-Tabari, Tarikh — Year 1 AH section (verify)",
+          "url": null,
+          "publisher": "The History of al-Tabari, SUNY Press (Book)",
+          "century": "9th–10th c. CE",
+          "reliabilityNote": "Establishes the Hijri annalistic framework."
+        }
+      ],
+      "longStory": [
+        "Following two annual pledges at al-Aqabah with delegations from Yathrib's Aws and Khazraj tribes—who sought an impartial arbiter to heal generations of tribal feud—Muslims gradually emigrated northward in small groups.",
+        "Muhammad ﷺ and Abu Bakr departed Mecca last, taking shelter briefly in Cave Thawr before following coastal tracks to Quba' and Medina. The Hijrah transformed a persecuted Meccan circle into an organized civic community and became Year 1 of the Islamic calendar."
+      ]
+    },
+    {
+      "id": "con",
+      "year": 623,
+      "placeId": "medina",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "muhajirun",
+        "ansar-of-yathrib",
+        "medinan-jewish-tribes"
+      ],
+      "displayDate": "c. 622–623 CE (1–2 AH, approximate)",
+      "title": "Constitution of Medina (Sahifat al-Madinah)",
+      "place": "Medina (Yathrib)",
+      "lat": 24.47,
+      "lng": 39.61,
+      "who": [
+        "Muhammad ﷺ",
+        "Muhajirun",
+        "Ansar of Yathrib",
+        "Medinan Jewish tribes"
+      ],
+      "summary": "A compact establishing mutual defense, legal arbitration, and communal rights and duties among the Emigrants (Muhajirun), Helpers (Ansar), and allied tribes in Medina as a single political community (ummah).",
+      "confidence": 2,
+      "disputed": "While widely regarded by modern historians as an authentic early document, scholars debate its exact date and whether the preserved text was drafted as one document or compiled from several agreements over time.",
+      "historiographyNote": "Notable in modern historiography because even skeptical historians (such as Wellhausen, Watt, Serjeant, and Lecker) generally treat the document's archaic wording as genuinely dating to Muhammad's ﷺ lifetime, though they disagree on whether it comprises one charter or several clauses merged later.",
+      "sources": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham, Sirah — Compact of Medina text (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": "Primary surviving full text of the charter."
+        },
+        {
+          "sourceId": "abu-ubayd-amwal",
+          "kind": "Chronicle",
+          "name": "Abu Ubayd, Kitab al-Amwal — Parallel version of the Medinan charter (verify)",
+          "url": null,
+          "publisher": "Classical legal-historical work",
+          "century": "9th c. CE",
+          "reliabilityNote": "Independent recension corroborating core provisions."
+        }
+      ],
+      "longStory": [
+        "Upon arriving in Medina, Muhammad ﷺ established brotherhood bonds between Meccan Emigrants (Muhajirun) and Medinan Helpers (Ansar) and codified communal defense and legal obligations across the city's diverse clans.",
+        "The preserved text outlines shared defense of Medina, blood-money solidarity, religious freedom for allied communities, and referral of intractable disputes to prophetic arbitration."
+      ]
+    },
+    {
+      "id": "bad",
+      "year": 624,
+      "placeId": "badr",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "abu-bakr",
+        "umar-ibn-al-khattab",
+        "ali-ibn-abi-talib",
+        "hamzah-ibn-abd-al-muttalib",
+        "abu-jahl"
+      ],
+      "displayDate": "c. March 624 CE (Ramadan 2 AH, approximate)",
+      "title": "Battle of Badr",
+      "place": "Badr",
+      "lat": 23.74,
+      "lng": 38.79,
+      "who": [
+        "Muhammad ﷺ",
+        "Abu Bakr",
+        "Umar ibn al-Khattab",
+        "Ali ibn Abi Talib",
+        "Hamzah ibn Abd al-Muttalib",
+        "Abu Jahl"
+      ],
+      "summary": "The first major armed confrontation between the Medinan community and a much larger Meccan Quraysh force at the wells of Badr, resulting in a decisive Medinan victory.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": "Directly named in the Qur'an and universally corroborated across all early historical layers.",
+      "sources": [
+        {
+          "sourceId": "quran",
+          "kind": "Qur'an",
+          "name": "Qur'an, Surah Al 'Imran & Surah al-Anfal (explicit mention of Badr; verify)",
+          "url": "https://quran.com/8",
+          "publisher": "Primary scriptural text (Quran.com)",
+          "century": "7th c. CE",
+          "reliabilityNote": "Explicit contemporary reference to Badr."
+        },
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari & Sahih Muslim — Book of Maghazi (Military Expeditions), Badr (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": "Extensive eyewitness-attributed narrations."
+        },
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham, Sirah — Battle of Badr section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": "Includes lists of participants and narrative details."
+        }
+      ],
+      "longStory": [
+        "Intercepting a major Meccan caravan led by Abu Sufyan to recover confiscated emigrant property, roughly 300 Medinan defenders unexpectedly confronted a relief army of around 1,000 Quraysh warriors at the wells of Badr.",
+        "Despite numerical disadvantage, disciplined positioning around the water wells and strong morale yielded a decisive Medinan victory, dramatically shifting Arabia's political balance."
+      ]
+    },
+    {
+      "id": "uhu",
+      "year": 625,
+      "placeId": "mount-uhud",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "hamzah-ibn-abd-al-muttalib",
+        "abu-sufyan",
+        "khalid-ibn-al-walid"
+      ],
+      "displayDate": "c. March 625 CE (Shawwal 3 AH, approximate)",
+      "title": "Battle of Uhud",
+      "place": "Mount Uhud, Medina",
+      "lat": 24.5,
+      "lng": 39.61,
+      "who": [
+        "Muhammad ﷺ",
+        "Hamzah ibn Abd al-Muttalib",
+        "Abu Sufyan",
+        "Khalid ibn al-Walid"
+      ],
+      "summary": "A Meccan force marched north to retaliate for Badr. After initial Medinan gains, archers left their hill position and Meccan cavalry flanked the lines; Hamzah was killed and Muhammad ﷺ was wounded, though Mecca did not capture Medina.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": "Reflectively addressed in Surah Al 'Imran and corroborated across early biographies and hadith.",
+      "sources": [
+        {
+          "sourceId": "quran",
+          "kind": "Qur'an",
+          "name": "Qur'an, Surah Al 'Imran (verses reflecting on the setback at Uhud; verify)",
+          "url": "https://quran.com/3",
+          "publisher": "Primary scriptural text (Quran.com)",
+          "century": "7th c. CE",
+          "reliabilityNote": "Contemporary scriptural reflection on the battle."
+        },
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari — Book of Maghazi, Battle of Uhud section (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": "Canonical narrations describing the archers' hill and aftermath."
+        },
+        {
+          "sourceId": "al-tabari-tarikh",
+          "kind": "Chronicle",
+          "name": "al-Tabari, Tarikh — Year 3 AH section (verify)",
+          "url": null,
+          "publisher": "The History of al-Tabari, SUNY Press (Book)",
+          "century": "9th–10th c. CE",
+          "reliabilityNote": "Detailed annalistic reconstruction."
+        }
+      ],
+      "longStory": [
+        "A year after Badr, Quraysh mobilized roughly 3,000 fighters to avenge their losses and camped near Mount Uhud north of Medina. Muhammad ﷺ stationed archers on a key hill to protect the Medinan flank.",
+        "When early momentum favored Medina, most archers left their post; Khalid ibn al-Walid's cavalry swept behind the lines, inflicting heavy losses including Hamzah ibn Abd al-Muttalib. Though Medina suffered a severe setback, Quraysh withdrew without entering the city."
+      ]
+    },
+    {
+      "id": "tre",
+      "year": 627,
+      "placeId": "medina",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "salman-al-farisi",
+        "abu-sufyan",
+        "confederate-tribes-al-ahzab"
+      ],
+      "displayDate": "c. April 627 CE (Shawwal 5 AH, approximate)",
+      "title": "Battle of the Trench (al-Khandaq / al-Ahzab)",
+      "place": "Medina (Yathrib)",
+      "lat": 24.47,
+      "lng": 39.61,
+      "who": [
+        "Muhammad ﷺ",
+        "Salman al-Farisi",
+        "Abu Sufyan",
+        "Confederate tribes (al-Ahzab)"
+      ],
+      "summary": "When a coalition of Quraysh and allied tribes besieged Medina, the defenders dug a defensive trench on the northern approaches—attributed in tradition to Salman al-Farisi's advice—neutralizing the cavalry until the siege collapsed.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": "The siege of the Confederates (al-Ahzab) is directly referenced in the Qur'an.",
+      "sources": [
+        {
+          "sourceId": "quran",
+          "kind": "Qur'an",
+          "name": "Qur'an, Surah al-Ahzab (The Confederates; verify)",
+          "url": "https://quran.com/33",
+          "publisher": "Primary scriptural text (Quran.com)",
+          "century": "7th c. CE",
+          "reliabilityNote": "Contemporary scriptural account of the coalition siege."
+        },
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari & Sahih Muslim — Book of Maghazi, Battle of the Trench (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": "Multiple early eyewitness narrations."
+        }
+      ],
+      "longStory": [
+        "Quraysh forged a broad tribal confederation (al-Ahzab) of roughly 10,000 men to end the Medinan polity permanently. Taking advantage of Medina's volcanic lava tracts on three sides, defenders dug a wide trench across the open northern plain.",
+        "Unaccustomed to siege trenches, the confederate cavalry stalled for weeks in harsh wind and dwindling supplies until internal distrust broke the coalition apart—marking Quraysh's final offensive against Medina."
+      ]
+    },
+    {
+      "id": "hud",
+      "year": 628,
+      "placeId": "al-hudaybiyyah",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "umar-ibn-al-khattab",
+        "uthman-ibn-affan",
+        "suhayl-ibn-amr"
+      ],
+      "displayDate": "c. March 628 CE (Dhu al-Qi'dah 6 AH, approximate)",
+      "title": "Treaty of Hudaybiyyah",
+      "place": "al-Hudaybiyyah",
+      "lat": 21.43,
+      "lng": 39.68,
+      "who": [
+        "Muhammad ﷺ",
+        "Umar ibn al-Khattab",
+        "Uthman ibn Affan",
+        "Suhayl ibn Amr"
+      ],
+      "summary": "Blocked from entering Mecca for pilgrimage ('Umrah), Muhammad ﷺ negotiated a ten-year truce with Quraysh envoy Suhayl ibn Amr. Though initially seeming unfavorable to some companions, the truce enabled peaceful diplomacy and rapid expansion across Arabia.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": "Widely viewed by both classical and modern historians as a decisive diplomatic turning point.",
+      "sources": [
+        {
+          "sourceId": "quran",
+          "kind": "Qur'an",
+          "name": "Qur'an, Surah al-Fath (The Victory; associated with Hudaybiyyah; verify)",
+          "url": "https://quran.com/48",
+          "publisher": "Primary scriptural text (Quran.com)",
+          "century": "7th c. CE",
+          "reliabilityNote": "References the Pledge under the Tree (Bay'at al-Ridwan) and the clear victory."
+        },
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari — Book of Conditions (al-Shurut), Hudaybiyyah treaty (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": "Long canonical narration preserving treaty clauses."
+        }
+      ],
+      "longStory": [
+        "Leading roughly 1,400 unarmed pilgrims toward Mecca for 'Umrah, Muhammad ﷺ halted at al-Hudaybiyyah on the sanctuary border when Quraysh cavalry blocked the road. Following tense negotiations and the Pledge under the Tree, both sides signed a ten-year truce.",
+        "Although Mecca's envoy insisted on postponing pilgrimage by one year and asymmetric extradition terms, the truce formally recognized Medina as a political equal and allowed open travel and tribal alliances across Arabia."
+      ]
+    },
+    {
+      "id": "mec",
+      "year": 630,
+      "placeId": "mecca",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "abu-sufyan",
+        "khalid-ibn-al-walid",
+        "bilal-ibn-rabah"
+      ],
+      "displayDate": "c. January 630 CE (Ramadan 8 AH, approximate)",
+      "title": "Conquest of Mecca (Fath Makkah)",
+      "place": "Mecca",
+      "lat": 21.42,
+      "lng": 39.83,
+      "who": [
+        "Muhammad ﷺ",
+        "Abu Sufyan",
+        "Khalid ibn al-Walid",
+        "Bilal ibn Rabah"
+      ],
+      "summary": "After Quraysh allies broke the Hudaybiyyah truce by attacking the Medinan-allied Banu Khuza'ah, Muhammad ﷺ marched on Mecca with a large force. The city surrendered with minimal bloodshed, idols in the Ka'bah were removed, and a general amnesty was declared.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": "A major, well-attested turning point in Arabian history.",
+      "sources": [
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari & Sahih Muslim — Book of Maghazi, Conquest of Mecca (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": "Extensively attested across canonical collections."
+        },
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham, Sirah — Conquest of Mecca section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": "Details the breach of truce, march, and general amnesty."
+        },
+        {
+          "sourceId": "al-tabari-tarikh",
+          "kind": "Chronicle",
+          "name": "al-Tabari, Tarikh — Year 8 AH section (verify)",
+          "url": null,
+          "publisher": "The History of al-Tabari, SUNY Press (Book)",
+          "century": "9th–10th c. CE",
+          "reliabilityNote": "Corroborating annalistic account."
+        }
+      ],
+      "longStory": [
+        "Less than two years into the Hudaybiyyah truce, Quraysh-allied Banu Bakr attacked Medinan-allied Banu Khuza'ah with Meccan support, nullifying the treaty. Muhammad ﷺ marched secretly with roughly 10,000 men and entered Mecca from four directions.",
+        "Resistance was minimal; after cleansing the Ka'bah of idols, Muhammad ﷺ proclaimed a general amnesty for former Meccan adversaries—a decisive act of reconciliation that rapidly brought Arabian tribes into alignment with Medina."
+      ]
+    },
+    {
+      "id": "tab",
+      "year": 630,
+      "placeId": "tabuk",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "abu-bakr",
+        "uthman-ibn-affan",
+        "ali-ibn-abi-talib"
+      ],
+      "displayDate": "c. October–December 630 CE (Rajab–Ramadan 9 AH, approximate)",
+      "title": "Tabuk Expedition",
+      "place": "Tabuk",
+      "lat": 28.38,
+      "lng": 36.57,
+      "who": [
+        "Muhammad ﷺ",
+        "Abu Bakr",
+        "Uthman ibn Affan",
+        "Ali ibn Abi Talib"
+      ],
+      "summary": "Hearing reports of Byzantine-aligned mobilization near the Syrian frontier, Muhammad ﷺ led his largest expedition north to Tabuk in harsh summer heat. No battle occurred, and several northern towns concluded treaties with Medina.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": "Referenced in Surah al-Tawbah and marks the northward reach of the Medinan polity.",
+      "sources": [
+        {
+          "sourceId": "quran",
+          "kind": "Qur'an",
+          "name": "Qur'an, Surah al-Tawbah (references to the Hour of Hardship; verify)",
+          "url": "https://quran.com/9",
+          "publisher": "Primary scriptural text (Quran.com)",
+          "century": "7th c. CE",
+          "reliabilityNote": "Contemporary scriptural reflection on the expedition."
+        },
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari & Sahih Muslim — Book of Maghazi, Tabuk expedition (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": "Includes the well-known account of Ka'b ibn Malik."
+        }
+      ]
+    },
+    {
+      "id": "far",
+      "year": 632,
+      "placeId": "plain-of-arafat",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "abu-bakr",
+        "umar-ibn-al-khattab",
+        "aishah-bint-abi-bakr",
+        "fatimah-bint-muhammad"
+      ],
+      "displayDate": "c. March 632 CE (Dhu al-Hijjah 10 AH, approximate)",
+      "title": "Farewell Pilgrimage (Hajjat al-Wada')",
+      "place": "Plain of Arafat, near Mecca",
+      "lat": 21.355,
+      "lng": 39.984,
+      "who": [
+        "Muhammad ﷺ",
+        "Abu Bakr",
+        "Umar ibn al-Khattab",
+        "Aishah bint Abi Bakr",
+        "Fatimah bint Muhammad"
+      ],
+      "summary": "Muhammad ﷺ performed his sole complete Hajj after the Hijrah alongside tens of thousands of pilgrims, delivering the Farewell Sermon at Arafat affirming the sanctity of life and property, human equality, and mutual obligations.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": "Exact wording of the Farewell Sermon varies slightly across early transmissions, though its setting and core themes are widely corroborated.",
+      "sources": [
+        {
+          "sourceId": "quran",
+          "kind": "Qur'an",
+          "name": "Qur'an, Surah al-Ma'idah (perfection of religion verse associated with Arafat; verify)",
+          "url": "https://quran.com/5",
+          "publisher": "Primary scriptural text (Quran.com)",
+          "century": "7th c. CE",
+          "reliabilityNote": "Classically linked to the day of Arafat during the Farewell Pilgrimage."
+        },
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih Muslim — Book of Pilgrimage (Jabir's narration of the Hajj); Sahih al-Bukhari (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": "Detailed eyewitness descriptions of the rites and sermon."
+        },
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham, Sirah — The Farewell Pilgrimage section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": "Preserves a widely cited version of the sermon."
+        }
+      ],
+      "longStory": [
+        "In 10 AH (c. 632 CE), Muhammad ﷺ led his sole complete Hajj after the Hijrah, teaching pilgrimage rites by example before tens of thousands gathered at the plain of Arafat.",
+        "His Farewell Sermon emphasized the inviolability of life and property, the end of pre-Islamic blood feuds and usury, mutual rights between spouses, and human equality irrespective of ethnicity or lineage."
+      ]
+    },
+    {
+      "id": "dea",
+      "year": 632,
+      "placeId": "medina",
+      "peopleIds": [
+        "muhammad-pbuh",
+        "aishah-bint-abi-bakr",
+        "fatimah-bint-muhammad",
+        "abu-bakr",
+        "umar-ibn-al-khattab",
+        "ali-ibn-abi-talib"
+      ],
+      "displayDate": "c. June 632 CE (Rabi' al-Awwal 11 AH, approximate)",
+      "title": "Passing of Prophet Muhammad ﷺ in Medina",
+      "place": "Medina (Yathrib)",
+      "lat": 24.47,
+      "lng": 39.61,
+      "who": [
+        "Muhammad ﷺ",
+        "Aishah bint Abi Bakr",
+        "Fatimah bint Muhammad",
+        "Abu Bakr",
+        "Umar ibn al-Khattab",
+        "Ali ibn Abi Talib"
+      ],
+      "summary": "After a brief illness in Medina, Prophet Muhammad ﷺ passed away in the apartment of Aishah bint Abi Bakr and was buried there, within the site of al-Masjid al-Nabawi.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": "Firmly anchored in both Islamic sources and near-contemporary external 7th-century chronicles; subsequent leadership succession became a defining historical chapter.",
+      "sources": [
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari & Sahih Muslim — Book of Maghazi / Final Illness & Passing (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": "Canonical accounts of the final days and Abu Bakr's address."
+        },
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham, Sirah — Illness and Passing section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": "Foundational biographical record."
+        },
+        {
+          "sourceId": "al-tabari-tarikh",
+          "kind": "Chronicle",
+          "name": "al-Tabari, Tarikh — Year 11 AH section (verify)",
+          "url": null,
+          "publisher": "The History of al-Tabari, SUNY Press (Book)",
+          "century": "9th–10th c. CE",
+          "reliabilityNote": "Compiles multiple early reports on the passing and Saqifah."
+        }
+      ],
+      "longStory": [
+        "Roughly three months after returning from the Farewell Pilgrimage, Muhammad ﷺ fell ill in Medina and requested to be cared for in Aishah's chamber adjacent to the mosque, appointing Abu Bakr to lead congregational prayers.",
+        "Upon his passing in Rabi' al-Awwal 11 AH (c. June 632 CE), Abu Bakr addressed the stunned community, reminding believers of the Qur'anic principle of mortality and constancy of faith."
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "pre",
+      "to": "hir",
+      "type": "cause",
+      "label": "built on",
+      "note": "Public proclamation grew directly out of the Meccan revelations that began at Cave Hira.",
+      "sources": [
+        {
+          "sourceId": "quran",
+          "kind": "Qur'an",
+          "name": "Surah al-'Alaq & Surah al-Hijr (verify)",
+          "url": "https://quran.com/15",
+          "publisher": "Primary scriptural text (Quran.com)",
+          "century": "7th c. CE",
+          "reliabilityNote": null
+        },
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari — Book of Revelation & Tafsir (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    {
+      "from": "sor",
+      "to": "hij",
+      "type": "cause",
+      "label": "persecution led to",
+      "note": "Loss of Khadijah and Abu Talib plus rejection at Ta'if prompted outreach to Yathrib pilgrims and the Hijrah.",
+      "sources": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham, Sirah — Ta'if & Aqabah sections (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": null
+        },
+        {
+          "sourceId": "al-tabari-tarikh",
+          "kind": "Chronicle",
+          "name": "al-Tabari, Tarikh — Late Meccan & Year 1 AH (verify)",
+          "url": null,
+          "publisher": "The History of al-Tabari, SUNY Press (Book)",
+          "century": "9th–10th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    {
+      "from": "bad",
+      "to": "uhu",
+      "type": "cause",
+      "label": "retaliation for",
+      "note": "Quraysh launched the Uhud campaign explicitly to avenge their defeat and losses at Badr.",
+      "sources": [
+        {
+          "sourceId": "quran",
+          "kind": "Qur'an",
+          "name": "Surah Al 'Imran (reflections linking Badr & Uhud; verify)",
+          "url": "https://quran.com/3",
+          "publisher": "Primary scriptural text (Quran.com)",
+          "century": "7th c. CE",
+          "reliabilityNote": null
+        },
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari — Book of Maghazi (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    {
+      "from": "hud",
+      "to": "mec",
+      "type": "cause",
+      "label": "truce broken, led to",
+      "note": "Violation of the Hudaybiyyah truce against Banu Khuza'ah triggered the march on Mecca.",
+      "sources": [
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari — Book of Maghazi, Conquest of Mecca (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        },
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham, Sirah — Breach of Hudaybiyyah (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    }
+  ],
+  "people": {
+    "Muhammad ﷺ": {
+      "id": "muhammad-pbuh",
+      "role": "Prophet & Messenger of Islam",
+      "lifespan": "c. 570–632 CE",
+      "bio": "Born in Mecca into the Banu Hashim clan of Quraysh, Muhammad ﷺ was known for honesty (al-Amin) before receiving the first Qur'anic revelation around c. 610 CE. After years of Meccan opposition, he migrated to Medina in 622 CE, establishing a united community that reshaped Arabian society and world history.",
+      "relations": [
+        {
+          "name": "Khadijah bint Khuwaylid",
+          "relation": "First wife"
+        },
+        {
+          "name": "Abu Talib",
+          "relation": "Uncle & guardian"
+        },
+        {
+          "name": "Abu Bakr",
+          "relation": "Closest companion"
+        },
+        {
+          "name": "Ali ibn Abi Talib",
+          "relation": "Cousin & son-in-law"
+        },
+        {
+          "name": "Aishah bint Abi Bakr",
+          "relation": "Wife"
+        },
+        {
+          "name": "Fatimah bint Muhammad",
+          "relation": "Daughter"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham — al-Sirah al-Nabawiyyah (trans. A. Guillaume)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": null
+        },
+        {
+          "sourceId": "martin-lings-muhammad",
+          "kind": "Academic",
+          "name": "Martin Lings — Muhammad: His Life Based on the Earliest Sources",
+          "url": null,
+          "publisher": "Islamic Texts Society / Inner Traditions",
+          "century": "20th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Aminah bint Wahb": {
+      "id": "aminah-bint-wahb",
+      "role": "Mother of Prophet Muhammad ﷺ",
+      "lifespan": "d. c. 576 CE (approximate)",
+      "bio": "Daughter of Wahb ibn Abd Manaf of the Banu Zuhrah clan of Quraysh and wife of Abdullah ibn Abd al-Muttalib. After Abdullah passed away before or shortly after their son's birth, she raised young Muhammad ﷺ until falling ill and passing away at al-Abwa' on a return trip from Yathrib.",
+      "relations": [
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Son"
+        },
+        {
+          "name": "Abd al-Muttalib",
+          "relation": "Father-in-law"
+        },
+        {
+          "name": "Umm Ayman",
+          "relation": "Household attendant"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "kind": "Early biography",
+          "name": "Ibn Sa'd — Tabaqat, Early Life section (verify)",
+          "url": null,
+          "publisher": "Classical manuscript tradition",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Abd al-Muttalib": {
+      "id": "abd-al-muttalib",
+      "role": "Paternal Grandfather & Elder of Quraysh",
+      "lifespan": "c. 497–578 CE (approximate)",
+      "bio": "Respected patriarch of Banu Hashim and custodian of the Zamzam well in Mecca. Following the deaths of Abdullah and Aminah, he lovingly cared for his orphaned grandson Muhammad ﷺ until passing away around c. 578 CE, entrusting guardianship to Abu Talib.",
+      "relations": [
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Grandson"
+        },
+        {
+          "name": "Abu Talib",
+          "relation": "Son"
+        },
+        {
+          "name": "Hamzah ibn Abd al-Muttalib",
+          "relation": "Son"
+        },
+        {
+          "name": "Abu Lahab",
+          "relation": "Son"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham — Sirah, Ancestry & Childhood (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Halimah al-Sa'diyyah": {
+      "id": "halimah-al-sa-diyyah",
+      "role": "Foster Mother (Wet-Nurse) from Banu Sa'd",
+      "lifespan": "6th–7th c. CE",
+      "bio": "A woman of the highland Banu Sa'd tribe who nursed and raised young Muhammad ﷺ in the clear desert air during his early childhood years. Classical biographies record lifelong affection and respect shown to her and her family by the Prophet ﷺ.",
+      "relations": [
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Foster son"
+        },
+        {
+          "name": "Aminah bint Wahb",
+          "relation": "Mother of foster son"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham — Sirah, Fosterage section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Umm Ayman": {
+      "id": "umm-ayman",
+      "role": "Caretaker & Early Companion (Barakah)",
+      "lifespan": "d. c. 645 CE (approximate)",
+      "bio": "Abyssinian-born caretaker (Barakah) who served Abdullah and Aminah, brought the orphaned six-year-old Muhammad ﷺ safely back to Mecca from al-Abwa', and remained cherished like a second mother throughout his life. Later married Zayd ibn Harithah.",
+      "relations": [
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Caretaker since infancy"
+        },
+        {
+          "name": "Aminah bint Wahb",
+          "relation": "Household companion"
+        },
+        {
+          "name": "Zayd ibn Harithah",
+          "relation": "Husband"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "kind": "Early biography",
+          "name": "Ibn Sa'd — Tabaqat, Women's Volume (verify)",
+          "url": null,
+          "publisher": "Classical manuscript tradition",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Abu Talib": {
+      "id": "abu-talib",
+      "role": "Paternal Uncle & Clan Leader of Banu Hashim",
+      "lifespan": "c. 535–619 CE (approximate)",
+      "bio": "Son of Abd al-Muttalib and father of Ali and Ja'far, Abu Talib became Muhammad's ﷺ guardian around c. 578 CE. As head of Banu Hashim, he staunchly protected his nephew throughout Meccan opposition and the clan boycott until his death in c. 619 CE.",
+      "relations": [
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Nephew & ward"
+        },
+        {
+          "name": "Abd al-Muttalib",
+          "relation": "Father"
+        },
+        {
+          "name": "Ali ibn Abi Talib",
+          "relation": "Son"
+        },
+        {
+          "name": "Ja'far ibn Abi Talib",
+          "relation": "Son"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham — Sirah, Guardianship & Boycott sections (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Bahira": {
+      "id": "bahira",
+      "role": "Christian Monk of Busra (Traditional Account)",
+      "lifespan": "Late 6th c. CE (contested account)",
+      "bio": "According to classical Sirah and chronicle narratives, a Christian monk living near Busra in Syria who hosted Abu Talib's caravan and noted signs of prophethood in young Muhammad ﷺ. Both classical hadith critics and modern historians debate the historicity and textual details of the story.",
+      "relations": [
+        {
+          "name": "Abu Talib",
+          "relation": "Caravan leader in narrative"
+        },
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Young traveler in narrative"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham — Sirah, Bahira section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Khadijah bint Khuwaylid": {
+      "id": "khadijah-bint-khuwaylid",
+      "role": "First Wife & First Believer",
+      "lifespan": "c. 555–619 CE (approximate)",
+      "bio": "A prominent and independent Meccan merchant who employed Muhammad ﷺ to lead her trade caravans before marrying him around c. 595 CE. She stood by him at the moment of the first revelation, comforted him, and sustained the early community with her wealth and counsel until her passing in the Year of Sorrow.",
+      "relations": [
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Husband"
+        },
+        {
+          "name": "Waraqah ibn Nawfal",
+          "relation": "Cousin"
+        },
+        {
+          "name": "Fatimah bint Muhammad",
+          "relation": "Daughter"
+        },
+        {
+          "name": "Ruqayyah bint Muhammad",
+          "relation": "Daughter"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "kind": "Early biography",
+          "name": "Ibn Sa'd — Kitab al-Tabaqat al-Kabir (Women's Volume; verify)",
+          "url": null,
+          "publisher": "Classical manuscript tradition",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        },
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari — Book of Virtues of the Companions (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Quraysh clans": {
+      "id": "quraysh-clans",
+      "role": "Ruling Tribal Confederation of Mecca",
+      "lifespan": "6th–7th c. CE",
+      "bio": "The dominant mercantile tribe of Mecca and custodians of the Ka'bah sanctuary, composed of multiple clans including Banu Hashim, Banu Umayyah, and Banu Makhzum. Leading factions initially resisted Muhammad's ﷺ monotheistic message before reconciling at the Conquest of Mecca in 630 CE.",
+      "relations": [
+        {
+          "name": "Banu Hashim",
+          "relation": "Constituent clan"
+        },
+        {
+          "name": "Abu Sufyan",
+          "relation": "Later leader"
+        },
+        {
+          "name": "Abu Jahl",
+          "relation": "Meccan opponent"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham — Sirah (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Waraqah ibn Nawfal": {
+      "id": "waraqah-ibn-nawfal",
+      "role": "Meccan Monotheist Scholar & Cousin of Khadijah",
+      "lifespan": "d. c. 610–611 CE (approximate)",
+      "bio": "An elderly, learned cousin of Khadijah bint Khuwaylid who studied earlier Jewish and Christian scriptures in Mecca. When Khadijah brought Muhammad ﷺ to him after the first revelation at Cave Hira, Waraqah affirmed the experience and foretold Meccan opposition before passing away soon after.",
+      "relations": [
+        {
+          "name": "Khadijah bint Khuwaylid",
+          "relation": "Cousin"
+        },
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Consulted after first revelation"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari — Book of Revelation (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Abu Bakr": {
+      "id": "abu-bakr",
+      "role": "Closest Companion & First Caliph",
+      "lifespan": "c. 573–634 CE",
+      "bio": "A respected Meccan merchant and genealogist known as al-Siddiq (the Truthful), Abu Bakr was among the earliest believers, freed enslaved converts, and accompanied Muhammad ﷺ during the perilous Hijrah to Medina. He stood beside him across the Medinan campaigns and became the first successor (Caliph) after 632 CE.",
+      "relations": [
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Closest companion"
+        },
+        {
+          "name": "Aishah bint Abi Bakr",
+          "relation": "Daughter"
+        },
+        {
+          "name": "Umar ibn al-Khattab",
+          "relation": "Close colleague"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari — Book of Virtues of the Companions (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        },
+        {
+          "sourceId": "al-tabari-tarikh",
+          "kind": "Chronicle",
+          "name": "al-Tabari — Tarikh, Year 11 AH section (verify)",
+          "url": null,
+          "publisher": "The History of al-Tabari, SUNY Press (Book)",
+          "century": "9th–10th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Ali ibn Abi Talib": {
+      "id": "ali-ibn-abi-talib",
+      "role": "Cousin, Son-in-Law & Fourth Caliph",
+      "lifespan": "c. 600–661 CE",
+      "bio": "Raised in Muhammad's ﷺ household from childhood, Ali was among the earliest youths to embrace Islam. Known for courage and learning, he stayed in Mecca during the Hijrah night to return entrusted goods, fought prominently at Badr and subsequent campaigns, married Fatimah, and later served as the fourth Caliph.",
+      "relations": [
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Cousin & father-in-law"
+        },
+        {
+          "name": "Abu Talib",
+          "relation": "Father"
+        },
+        {
+          "name": "Ja'far ibn Abi Talib",
+          "relation": "Brother"
+        },
+        {
+          "name": "Fatimah bint Muhammad",
+          "relation": "Wife"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham — Sirah (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": null
+        },
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari & Sahih Muslim — Virtues of Ali (verify)",
+          "url": "https://sunnah.com/muslim",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Abu Lahab": {
+      "id": "abu-lahab",
+      "role": "Paternal Uncle & Prominent Meccan Opponent",
+      "lifespan": "d. c. 624 CE",
+      "bio": "Abd al-Uzza ibn Abd al-Muttalib, an uncle of Muhammad ﷺ who became one of the most vocal opponents of his public preaching in Mecca and briefly withdrew Banu Hashim's clan protection after Abu Talib's death.",
+      "relations": [
+        {
+          "name": "Abd al-Muttalib",
+          "relation": "Father"
+        },
+        {
+          "name": "Abu Talib",
+          "relation": "Brother"
+        },
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Nephew"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari — Book of Tafsir, Mount Safa narration (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Ja'far ibn Abi Talib": {
+      "id": "ja-far-ibn-abi-talib",
+      "role": "Cousin & Spokesperson in Abyssinia",
+      "lifespan": "c. 589–629 CE",
+      "bio": "Elder brother of Ali and son of Abu Talib, celebrated for eloquence and compassion for the poor. He led the Muslim refugees in Aksum (Abyssinia) and eloquently presented Islam before the Negus, later returning to Medina before falling at the Battle of Mu'tah.",
+      "relations": [
+        {
+          "name": "Abu Talib",
+          "relation": "Father"
+        },
+        {
+          "name": "Ali ibn Abi Talib",
+          "relation": "Brother"
+        },
+        {
+          "name": "al-Najashi (Negus)",
+          "relation": "Protector in Aksum"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham — Sirah, Abyssinia section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Uthman ibn Affan": {
+      "id": "uthman-ibn-affan",
+      "role": "Senior Companion & Third Caliph",
+      "lifespan": "c. 576–656 CE",
+      "bio": "A wealthy Umayyad merchant and early convert who joined the migration to Abyssinia with his wife Ruqayyah bint Muhammad, served as envoy at Hudaybiyyah, and generously funded the Tabuk expedition. As third Caliph he oversaw the standard written compilation of the Qur'an.",
+      "relations": [
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Companion & father-in-law"
+        },
+        {
+          "name": "Ruqayyah bint Muhammad",
+          "relation": "Wife"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari — Virtues of Uthman & Tabuk narrations (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Ruqayyah bint Muhammad": {
+      "id": "ruqayyah-bint-muhammad",
+      "role": "Daughter of the Prophet ﷺ",
+      "lifespan": "c. 601–624 CE (approximate)",
+      "bio": "Daughter of Prophet Muhammad ﷺ and Khadijah bint Khuwaylid who married Uthman ibn Affan. She participated in both migrations—first to Abyssinia and later to Medina—and passed away from illness in Medina around the time of the Battle of Badr.",
+      "relations": [
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Father"
+        },
+        {
+          "name": "Khadijah bint Khuwaylid",
+          "relation": "Mother"
+        },
+        {
+          "name": "Uthman ibn Affan",
+          "relation": "Husband"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "kind": "Early biography",
+          "name": "Ibn Sa'd — Tabaqat, Women's Volume (verify)",
+          "url": null,
+          "publisher": "Classical manuscript tradition",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "al-Najashi (Negus)": {
+      "id": "al-najashi-negus",
+      "role": "Christian King of Aksum (Abyssinia)",
+      "lifespan": "Early 7th c. CE (Ashamah ibn Abjar in tradition)",
+      "bio": "Ruler of the East African Kingdom of Aksum who granted safe haven to persecuted early Muslims fleeing Mecca around c. 615 CE, refusing Quraysh requests to hand them over after hearing Ja'far's address.",
+      "relations": [
+        {
+          "name": "Ja'far ibn Abi Talib",
+          "relation": "Refugee spokesperson"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham — Sirah, Abyssinia section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Banu Hashim": {
+      "id": "banu-hashim",
+      "role": "Clan of Prophet Muhammad ﷺ within Quraysh",
+      "lifespan": "6th–7th c. CE",
+      "bio": "The Quraysh clan descended from Hashim ibn Abd Manaf. Bound by Arab norms of kinship solidarity under Abu Talib, most of the clan—believers and non-believers alike—endured the multi-year Meccan boycott to protect Muhammad ﷺ.",
+      "relations": [
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Clan member"
+        },
+        {
+          "name": "Abu Talib",
+          "relation": "Clan leader"
+        },
+        {
+          "name": "Quraysh clans",
+          "relation": "Parent tribe"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham — Sirah, Boycott section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Zayd ibn Harithah": {
+      "id": "zayd-ibn-harithah",
+      "role": "Adopted Son & Close Companion",
+      "lifespan": "c. 581–629 CE",
+      "bio": "Freed and adopted by Muhammad ﷺ in Mecca, Zayd was among the earliest Muslims and the only companion explicitly mentioned by name in the Qur'an. He accompanied the Prophet ﷺ on the arduous journey to Ta'if and commanded several Medinan expeditions.",
+      "relations": [
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Close companion & former adoptive father"
+        },
+        {
+          "name": "Umm Ayman",
+          "relation": "Wife"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham — Sirah, Ta'if section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Ansar of Yathrib": {
+      "id": "ansar-of-yathrib",
+      "role": "Medinan Helpers (Aws & Khazraj Tribes)",
+      "lifespan": "7th c. CE",
+      "bio": "The Arab tribes of Aws and Khazraj in Yathrib (Medina) who pledged support at al-Aqabah, welcomed the Meccan emigrants (Muhajirun) into their homes in 622 CE, and formed the backbone of the Medinan community.",
+      "relations": [
+        {
+          "name": "Muhajirun",
+          "relation": "Paired in brotherhood"
+        },
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Invited arbiter & leader"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari — Book of Virtues of the Ansar (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Muhajirun": {
+      "id": "muhajirun",
+      "role": "Early Meccan Emigrants to Medina",
+      "lifespan": "7th c. CE",
+      "bio": "The early Meccan Muslims who left behind homes, property, and clan ties to migrate to Medina in 622 CE, establishing the founding community alongside the Ansar under the Constitution of Medina.",
+      "relations": [
+        {
+          "name": "Ansar of Yathrib",
+          "relation": "Medinan hosts"
+        },
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Leader of the migration"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham — Sirah, Hijrah & Medina Charter (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Medinan Jewish tribes": {
+      "id": "medinan-jewish-tribes",
+      "role": "Jewish Clans of Oasis Yathrib (Medina)",
+      "lifespan": "7th c. CE",
+      "bio": "Several established Jewish tribes—including Banu Qaynuqa', Banu al-Nadir, and Banu Qurayzah, along with smaller client clans—lived in the Yathrib oasis prior to the Hijrah and appear in the clauses of the Constitution of Medina.",
+      "relations": [
+        {
+          "name": "Ansar of Yathrib",
+          "relation": "Pre-Hijrah oasis neighbors & allies"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham — Compact of Medina text (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Umar ibn al-Khattab": {
+      "id": "umar-ibn-al-khattab",
+      "role": "Senior Companion & Second Caliph",
+      "lifespan": "c. 584–644 CE",
+      "bio": "Initially a fierce opponent of early Muslims in Mecca, Umar's conversion strengthened the nascent community. In Medina he served as one of Muhammad's ﷺ closest counselors across Badr, Hudaybiyyah, and the Farewell Pilgrimage, later leading major institutional expansion as the second Caliph.",
+      "relations": [
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Companion & father-in-law"
+        },
+        {
+          "name": "Abu Bakr",
+          "relation": "Close colleague"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari — Book of Virtues of the Companions (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Hamzah ibn Abd al-Muttalib": {
+      "id": "hamzah-ibn-abd-al-muttalib",
+      "role": "Paternal Uncle & Veteran of Badr and Uhud",
+      "lifespan": "c. 568–625 CE (approximate)",
+      "bio": "Uncle and foster-brother of Muhammad ﷺ, renowned for strength and bravery in Mecca. His conversion provided vital protection to early Muslims; he fought heroically at Badr and was killed at the Battle of Uhud.",
+      "relations": [
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Nephew"
+        },
+        {
+          "name": "Abd al-Muttalib",
+          "relation": "Father"
+        },
+        {
+          "name": "Abu Talib",
+          "relation": "Brother"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham — Sirah, Badr & Uhud sections (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Abu Jahl": {
+      "id": "abu-jahl",
+      "role": "Leading Meccan Adversary (Amr ibn Hisham)",
+      "lifespan": "d. 624 CE",
+      "bio": "Influential leader of the Banu Makhzum clan in Mecca and one of the fiercest opponents of Muhammad ﷺ and early Muslims. He insisted on marching to confront Medina at the Battle of Badr, where he was killed in 624 CE.",
+      "relations": [
+        {
+          "name": "Quraysh clans",
+          "relation": "Banu Makhzum leader"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham — Sirah, Battle of Badr section (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Abu Sufyan": {
+      "id": "abu-sufyan",
+      "role": "Quraysh Leader & Later Companion",
+      "lifespan": "c. 565–653 CE",
+      "bio": "Head of the Umayyad clan who led Meccan opposition against Medina at Uhud and the Trench following Badr. Prior to the 630 CE Conquest of Mecca he embraced Islam, received assurances of safety for Meccans who entered his house, and became part of the unified community.",
+      "relations": [
+        {
+          "name": "Khalid ibn al-Walid",
+          "relation": "Former Meccan ally"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham — Sirah, Uhud to Conquest of Mecca (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Khalid ibn al-Walid": {
+      "id": "khalid-ibn-al-walid",
+      "role": "Cavalry Commander",
+      "lifespan": "c. 585–642 CE",
+      "bio": "Brilliant Meccan cavalry tactician whose flanking maneuver turned the tide for Quraysh at Uhud. He embraced Islam around 629 CE after Hudaybiyyah and later led a column during the peaceful entry into Mecca and subsequent campaigns.",
+      "relations": [
+        {
+          "name": "Abu Sufyan",
+          "relation": "Former Quraysh commander"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "al-tabari-tarikh",
+          "kind": "Chronicle",
+          "name": "al-Tabari — Tarikh, Years 3–8 AH (verify)",
+          "url": null,
+          "publisher": "The History of al-Tabari, SUNY Press (Book)",
+          "century": "9th–10th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Salman al-Farisi": {
+      "id": "salman-al-farisi",
+      "role": "Persian Companion & Strategist of the Trench",
+      "lifespan": "d. c. 656 CE",
+      "bio": "A Persian seeker who journeyed across Syria and Arabia before embracing Islam in Medina. During the 627 CE coalition siege, he famously proposed digging a defensive trench—a Persian military tactic unfamiliar to Meccan cavalry.",
+      "relations": [
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Companion"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham — Sirah, Story of Salman & Trench (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Confederate tribes (al-Ahzab)": {
+      "id": "confederate-tribes-al-ahzab",
+      "role": "Coalition Besieging Medina in 627 CE",
+      "lifespan": "627 CE",
+      "bio": "An unprecedented alliance of Meccan Quraysh, Ghatafan, and allied Arabian tribes mobilized to besiege Medina during the Battle of the Trench (al-Khandaq). Stalled by the defensive trench and harsh weather, the coalition splintered and withdrew.",
+      "relations": [
+        {
+          "name": "Abu Sufyan",
+          "relation": "Coalition commander"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "quran",
+          "kind": "Qur'an",
+          "name": "Qur'an, Surah al-Ahzab (verify)",
+          "url": "https://quran.com/33",
+          "publisher": "Primary scriptural text (Quran.com)",
+          "century": "7th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Suhayl ibn Amr": {
+      "id": "suhayl-ibn-amr",
+      "role": "Quraysh Negotiator at Hudaybiyyah",
+      "lifespan": "d. c. 639 CE",
+      "bio": "Renowned Meccan orator who negotiated the ten-year Treaty of Hudaybiyyah on behalf of Quraysh in 628 CE. After embracing Islam following the Conquest of Mecca, he played a stabilizing role in keeping Mecca firm after the Prophet's ﷺ passing.",
+      "relations": [
+        {
+          "name": "Quraysh clans",
+          "relation": "Diplomatic envoy"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari — Book of Conditions, Hudaybiyyah (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Bilal ibn Rabah": {
+      "id": "bilal-ibn-rabah",
+      "role": "First Mu'adhdhin (Caller to Prayer)",
+      "lifespan": "c. 580–640 CE",
+      "bio": "Abyssinian-born former slave in Mecca who endured severe torture for embracing Islam before being freed by Abu Bakr. Appointed the first mu'adhdhin in Medina, he famously ascended the Ka'bah to sound the call to prayer at the Conquest of Mecca in 630 CE.",
+      "relations": [
+        {
+          "name": "Abu Bakr",
+          "relation": "Purchased his freedom"
+        },
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Close companion"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-ishaq-sirah",
+          "kind": "Early biography",
+          "name": "Ibn Ishaq / Ibn Hisham — Sirah, Conquest of Mecca (verify)",
+          "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+          "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
+          "century": "8th–9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Aishah bint Abi Bakr": {
+      "id": "aishah-bint-abi-bakr",
+      "role": "Wife of the Prophet ﷺ & Major Scholar",
+      "lifespan": "c. 613–678 CE (approximate)",
+      "bio": "Daughter of Abu Bakr and wife of Prophet Muhammad ﷺ in Medina, Aishah became one of the foremost transmitters of hadith, legal reasoning, and personal accounts of the Prophet's ﷺ household and final illness.",
+      "relations": [
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Husband"
+        },
+        {
+          "name": "Abu Bakr",
+          "relation": "Father"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari & Sahih Muslim — Narrations of Aishah (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Fatimah bint Muhammad": {
+      "id": "fatimah-bint-muhammad",
+      "role": "Daughter of the Prophet ﷺ",
+      "lifespan": "c. 605–632 CE (approximate)",
+      "bio": "Daughter of Muhammad ﷺ and Khadijah bint Khuwaylid, married to Ali ibn Abi Talib in Medina and mother of Hasan and Husayn. Deeply revered across Islamic traditions for her devotion and closeness to her father, she passed away roughly six months after him.",
+      "relations": [
+        {
+          "name": "Muhammad ﷺ",
+          "relation": "Father"
+        },
+        {
+          "name": "Khadijah bint Khuwaylid",
+          "relation": "Mother"
+        },
+        {
+          "name": "Ali ibn Abi Talib",
+          "relation": "Husband"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "sahih-bukhari",
+          "kind": "Hadith",
+          "name": "Sahih al-Bukhari — Virtues of Fatimah (verify)",
+          "url": "https://sunnah.com/bukhari",
+          "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    }
+  }
+}

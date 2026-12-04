@@ -1,0 +1,39 @@
+{
+  "id": "nasa",
+  "name": "NASA",
+  "lifespan": {
+    "en": "Founded 1958",
+    "id": "Didirikan 1958"
+  },
+  "role": {
+    "en": "U.S. National Aeronautics and Space Administration",
+    "id": "Badan Antariksa Amerika Serikat"
+  },
+  "bio": {
+    "en": "Independent U.S. civil space agency established after Sputnik 1; led the Apollo lunar landings, International Space Station partnership, and James Webb Space Telescope.",
+    "id": "Lembaga antariksa sipil AS yang didirikan pasca Sputnik 1; memimpin pendaratan Apollo, kemitraan ISS, dan Teleskop James Webb."
+  },
+  "relations": [
+    {
+      "personId": "esa",
+      "relation": {
+        "en": "ISS & Webb partner",
+        "id": "ISS & Webb partner"
+      }
+    },
+    {
+      "personId": "csa",
+      "relation": {
+        "en": "ISS & Webb partner",
+        "id": "ISS & Webb partner"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "nasa-archives",
+      "section": "NASA Official Portal",
+      "url": "https://www.nasa.gov/"
+    }
+  ]
+}

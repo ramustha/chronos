@@ -1,0 +1,43 @@
+{
+  "id": "bir",
+  "year": 570,
+  "placeId": "mecca",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "aminah-bint-wahb",
+    "abd-al-muttalib"
+  ],
+  "confidence": 1,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 570 CE (Year of the Elephant, approximate)",
+      "title": "Birth of Prophet Muhammad ﷺ",
+      "summary": "Born in Mecca to Aminah bint Wahb and Abdullah ibn Abd al-Muttalib (who passed away before or shortly after his birth) in the Banu Hashim clan of Quraysh.",
+      "disputed": null,
+      "historiographyNote": "Classical sources generally link the birth to the Year of the Elephant (commonly placed around 570 CE), though some modern historians note uncertainty in synchronizing pre-Islamic Meccan chronology."
+    },
+    "id": {
+      "displayDate": "sek. 570 M (Tahun Gajah, perkiraan)",
+      "title": "Kelahiran Nabi Muhammad ﷺ",
+      "summary": "Lahir di Makkah dari Aminah bint Wahb dan Abdullah ibn Abd al-Muttalib (yang wafat sebelum atau sesaat setelah kelahirannya) di klan Bani Hasyim dari suku Quraisy.",
+      "disputed": null,
+      "historiographyNote": "Sumber klasik umumnya mengaitkan kelahiran ini dengan Tahun Gajah (lazim diperkirakan sekitar 570 M), meski sebagian sejarawan modern mencatat ketidakpastian sinkronisasi kronologi Makkah pra-Islam."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham, Sirah — Birth and Ancestry section (verify)",
+      "reliabilityNote": "Foundational Sirah compilation; chronology of pre-revelation years relies on later oral transmission."
+    },
+    {
+      "sourceId": "ibn-sad-tabaqat",
+      "section": "Ibn Sa'd, Kitab al-Tabaqat al-Kabir — Early Life section (verify)",
+      "reliabilityNote": "Compiles multiple early reports with chains of transmission."
+    }
+  ],
+  "storyFiles": {
+    "en": "01-bir.en.md",
+    "id": "01-bir.id.md"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ruqayyah-bint-muhammad",
+  "name": "Ruqayyah bint Muhammad",
+  "lifespan": {
+    "en": "c. 601–624 CE (approximate)",
+    "id": "sek. 601–624 M (perkiraan)"
+  },
+  "role": {
+    "en": "Daughter of the Prophet ﷺ",
+    "id": "Putri Nabi Muhammad ﷺ"
+  },
+  "bio": {
+    "en": "Daughter of Prophet Muhammad ﷺ and Khadijah bint Khuwaylid who married Uthman ibn Affan. She participated in both migrations—first to Abyssinia and later to Medina—and passed away from illness in Medina around the time of the Battle of Badr.",
+    "id": "Putri Nabi Muhammad ﷺ dan Khadijah bint Khuwaylid yang menikah dengan Utsman ibn Affan. Ia turut dalam dua hijrah—ke Habasyah lalu ke Madinah—dan wafat karena sakit di Madinah bertepatan dengan masa Perang Badar."
+  },
+  "relations": [
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Father",
+        "id": "Ayah"
+      }
+    },
+    {
+      "personId": "khadijah-bint-khuwaylid",
+      "relation": {
+        "en": "Mother",
+        "id": "Ibu"
+      }
+    },
+    {
+      "personId": "uthman-ibn-affan",
+      "relation": {
+        "en": "Husband",
+        "id": "Suami"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-sad-tabaqat",
+      "section": "Ibn Sa'd — Tabaqat, Women's Volume (verify)"
+    }
+  ]
+}

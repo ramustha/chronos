@@ -1,0 +1,44 @@
+{
+  "id": "aby",
+  "year": 615,
+  "placeId": "aksum",
+  "peopleIds": [
+    "ja-far-ibn-abi-talib",
+    "uthman-ibn-affan",
+    "ruqayyah-bint-muhammad",
+    "al-najashi-negus"
+  ],
+  "confidence": 1,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 615 CE (approximate)",
+      "title": "Migration to Abyssinia",
+      "summary": "Facing escalating persecution in Mecca, a group of early Muslims sought refuge across the Red Sea in the Christian Kingdom of Aksum, where the Negus (al-Najashi) granted them protection.",
+      "disputed": null,
+      "historiographyNote": "Classical sources describe two waves of migration; modern scholars note Aksumite-Hijazi maritime ties align with late antique Red Sea history."
+    },
+    "id": {
+      "displayDate": "sek. 615 M (perkiraan)",
+      "title": "Hijrah ke Habasyah (Abyssinia)",
+      "summary": "Menghadapi penganiayaan yang meningkat di Makkah, sekelompok Muslim awal mencari suaka menyeberangi Laut Merah ke Kerajaan Kristen Aksum, tempat Raja Najasyi (Negus) memberi mereka perlindungan.",
+      "disputed": null,
+      "historiographyNote": "Sumber klasik menyebut dua gelombang hijrah; sejarawan modern mencatat hubungan maritim Aksum–Hijaz selaras dengan sejarah Laut Merah akhir zaman kuno."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham, Sirah — Migration to Abyssinia section (verify)",
+      "reliabilityNote": "Detailed account including Ja'far's address before the Negus."
+    },
+    {
+      "sourceId": "musnad-ahmad",
+      "section": "Musnad Ahmad — Account of Umm Salamah on Abyssinia (verify)",
+      "reliabilityNote": "Early narration attributed to a participant."
+    }
+  ],
+  "storyFiles": {
+    "en": "10-aby.en.md",
+    "id": "10-aby.id.md"
+  }
+}

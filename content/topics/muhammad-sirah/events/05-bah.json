@@ -1,0 +1,44 @@
+{
+  "id": "bah",
+  "year": 582,
+  "placeId": "busra",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "abu-talib",
+    "bahira"
+  ],
+  "confidence": 2,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 582 CE (approximate)",
+      "title": "Syria Caravan & Bahira Account",
+      "summary": "Traditional narratives recount that young Muhammad ﷺ accompanied Abu Talib on a trade caravan to Syria, where a Christian monk named Bahira at Busra recognized signs of prophethood.",
+      "disputed": "Historicity and narrative details are debated in both classical hadith criticism and modern academic historiography.",
+      "historiographyNote": "While preserved in Ibn Ishaq, al-Tabari, and al-Tirmidhi, several classical critics scrutinized chains of transmission (e.g., anachronistic mention of certain companions in some versions), and modern historians often view the story as a literary motif of prophetic recognition."
+    },
+    "id": {
+      "displayDate": "sek. 582 M (perkiraan)",
+      "title": "Kafilah Syam & Kisah Bahira",
+      "summary": "Riwayat tradisional mengisahkan Muhammad ﷺ muda menyertai Abu Thalib dalam kafilah dagang ke Syam, di mana seorang rahib Kristen bernama Bahira di Busra mengenali tanda-tanda kenabian.",
+      "disputed": "Historisitas dan rincian kisahnya diperdebatkan baik dalam kritik sanad hadis klasik maupun historiografi akademik modern.",
+      "historiographyNote": "Meski terekam dalam Ibn Ishaq, al-Tabari, dan al-Tirmidhi, beberapa kritikus hadis klasik menyoroti rantai periwayatan dan rincian anakronistik dalam sebagian versi, sementara sejarawan modern sering melihatnya sebagai motif sastra pengenalan kenabian."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham, Sirah — Journey to Syria & Bahira section (verify)",
+      "reliabilityNote": "Primary source for the classical narrative."
+    },
+    {
+      "sourceId": "jami-tirmidhi",
+      "section": "Jami' al-Tirmidhi — Chapters on Virtues (Manaqib) (verify)",
+      "reliabilityNote": "Contains a narration discussed by classical hadith scholars regarding its chain and text."
+    },
+    {
+      "sourceId": "al-tabari-tarikh",
+      "section": "al-Tabari, Tarikh al-Rusul wa'l-Muluk — Pre-prophetic era section (verify)",
+      "reliabilityNote": "Records the narrative from earlier authorities."
+    }
+  ]
+}

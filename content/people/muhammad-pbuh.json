@@ -1,0 +1,70 @@
+{
+  "id": "muhammad-pbuh",
+  "name": "Muhammad ﷺ",
+  "lifespan": {
+    "en": "c. 570–632 CE",
+    "id": "sek. 570–632 M"
+  },
+  "role": {
+    "en": "Prophet & Messenger of Islam",
+    "id": "Nabi & Rasul Terakhir dalam Islam"
+  },
+  "bio": {
+    "en": "Born in Mecca into the Banu Hashim clan of Quraysh, Muhammad ﷺ was known for honesty (al-Amin) before receiving the first Qur'anic revelation around c. 610 CE. After years of Meccan opposition, he migrated to Medina in 622 CE, establishing a united community that reshaped Arabian society and world history.",
+    "id": "Lahir di Makkah dari klan Bani Hasyim suku Quraisy, Muhammad ﷺ dikenal jujur (al-Amin) sebelum menerima wahyu Al-Qur'an pertama sekitar 610 M. Setelah bertahun-tahun menghadapi penentangan di Makkah, beliau hijrah ke Madinah pada 622 M dan membangun masyarakat yang mengubah sejarah Jazirah Arab dan dunia."
+  },
+  "relations": [
+    {
+      "personId": "khadijah-bint-khuwaylid",
+      "relation": {
+        "en": "First wife",
+        "id": "Istri pertama"
+      }
+    },
+    {
+      "personId": "abu-talib",
+      "relation": {
+        "en": "Uncle & guardian",
+        "id": "Paman & pelindung"
+      }
+    },
+    {
+      "personId": "abu-bakr",
+      "relation": {
+        "en": "Closest companion",
+        "id": "Sahabat terdekat"
+      }
+    },
+    {
+      "personId": "ali-ibn-abi-talib",
+      "relation": {
+        "en": "Cousin & son-in-law",
+        "id": "Sepupu & menantu"
+      }
+    },
+    {
+      "personId": "aishah-bint-abi-bakr",
+      "relation": {
+        "en": "Wife",
+        "id": "Istri"
+      }
+    },
+    {
+      "personId": "fatimah-bint-muhammad",
+      "relation": {
+        "en": "Daughter",
+        "id": "Putri"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham — al-Sirah al-Nabawiyyah (trans. A. Guillaume)"
+    },
+    {
+      "sourceId": "martin-lings-muhammad",
+      "section": "Martin Lings — Muhammad: His Life Based on the Earliest Sources"
+    }
+  ]
+}

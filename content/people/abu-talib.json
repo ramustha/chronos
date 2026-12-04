@@ -1,0 +1,52 @@
+{
+  "id": "abu-talib",
+  "name": "Abu Talib",
+  "lifespan": {
+    "en": "c. 535–619 CE (approximate)",
+    "id": "sek. 535–619 M (perkiraan)"
+  },
+  "role": {
+    "en": "Paternal Uncle & Clan Leader of Banu Hashim",
+    "id": "Paman & Pemimpin Klan Bani Hasyim"
+  },
+  "bio": {
+    "en": "Son of Abd al-Muttalib and father of Ali and Ja'far, Abu Talib became Muhammad's ﷺ guardian around c. 578 CE. As head of Banu Hashim, he staunchly protected his nephew throughout Meccan opposition and the clan boycott until his death in c. 619 CE.",
+    "id": "Putra Abd al-Muttalib dan ayah dari Ali serta Ja'far; mengasuh Muhammad ﷺ sejak sek. 578 M. Sebagai pemimpin Bani Hasyim, ia teguh melindungi keponakannya sepanjang penentangan Quraisy dan pemboikotan hingga wafat sekitar 619 M."
+  },
+  "relations": [
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Nephew & ward",
+        "id": "Keponakan & anak asuh"
+      }
+    },
+    {
+      "personId": "abd-al-muttalib",
+      "relation": {
+        "en": "Father",
+        "id": "Ayah"
+      }
+    },
+    {
+      "personId": "ali-ibn-abi-talib",
+      "relation": {
+        "en": "Son",
+        "id": "Putra"
+      }
+    },
+    {
+      "personId": "ja-far-ibn-abi-talib",
+      "relation": {
+        "en": "Son",
+        "id": "Putra"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham — Sirah, Guardianship & Boycott sections (verify)"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "isr",
+  "year": 621,
+  "placeId": "jerusalem",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "abu-bakr"
+  ],
+  "confidence": 2,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 621 CE (date debated; approximate)",
+      "title": "Isra' and Mi'raj (Night Journey & Ascension)",
+      "summary": "Islamic tradition recounts a miraculous night journey (Isra') from Mecca to al-Masjid al-Aqsa in Jerusalem and heavenly ascension (Mi'raj), during which the five daily prayers were instituted.",
+      "disputed": "Exact year, month, and whether the journey was bodily or spiritual are debated even among classical Muslim scholars; modern historians treat it primarily as a foundational religious-theological event.",
+      "historiographyNote": "Classical scholars place the event variously between 1 and 5 years before the Hijrah (with c. 620–621 CE most common). Qur'an Surah al-Isra' opens with the night journey from al-Masjid al-Haram to al-Masjid al-Aqsa."
+    },
+    "id": {
+      "displayDate": "sek. 621 M (tanggal diperdebatkan; perkiraan)",
+      "title": "Isra' dan Mi'raj",
+      "summary": "Tradisi Islam mengisahkan perjalanan malam mukjizat (Isra') dari Makkah ke Masjid al-Aqsa di Yerusalem serta kenaikan ke langit (Mi'raj), tempat kewajiban salat lima waktu ditetapkan.",
+      "disputed": "Tahun dan bulan pasti serta apakah perjalanan berlangsung secara jasmani atau ruhani diperdebatkan bahkan di kalangan ulama klasik; sejarawan modern memandangnya terutama sebagai peristiwa teologis-keagamaan yang fondasional.",
+      "historiographyNote": "Ulama klasik menempatkan peristiwa ini antara 1 hingga 5 tahun sebelum Hijrah (paling umum sek. 620–621 M). Surah al-Isra' dibuka dengan ayat tentang perjalanan malam dari Masjidil Haram ke Masjidil Aqsa."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "quran",
+      "section": "Qur'an, Surah al-Isra' (opening verse) & Surah al-Najm (verify)",
+      "url": "https://quran.com/17",
+      "reliabilityNote": "Primary scriptural basis for the Night Journey."
+    },
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari & Sahih Muslim — Book of Faith / Prayer, Isra' & Mi'raj narrations (verify)",
+      "reliabilityNote": "Multiple canonical narrations with minor variations in sequence and dating."
+    },
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham, Sirah — The Night Journey section (verify)",
+      "reliabilityNote": "Notes differing early opinions on physical vs. visionary experience."
+    }
+  ]
+}

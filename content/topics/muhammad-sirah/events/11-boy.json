@@ -1,0 +1,41 @@
+{
+  "id": "boy",
+  "year": 616,
+  "placeId": "mecca",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "abu-talib",
+    "khadijah-bint-khuwaylid",
+    "banu-hashim",
+    "quraysh-clans"
+  ],
+  "confidence": 1,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 616–619 CE (approximate)",
+      "title": "Boycott of Banu Hashim",
+      "summary": "Rival Quraysh clans imposed a social and commercial boycott on Banu Hashim and Banu al-Muttalib to pressure Abu Talib into withdrawing protection from Muhammad ﷺ, confining them to a Meccan valley for roughly two to three years.",
+      "disputed": null,
+      "historiographyNote": "Reports vary slightly on the exact duration and severity of the embargo."
+    },
+    "id": {
+      "displayDate": "sek. 616–619 M (perkiraan)",
+      "title": "Pemboikotan Bani Hasyim",
+      "summary": "Klan-klan Quraisy yang menentang memberlakukan boikot sosial dan dagang terhadap Bani Hasyim dan Bani al-Muttalib untuk menekan Abu Thalib agar mencabut perlindungan bagi Muhammad ﷺ, mengisolasi mereka di sebuah lembah Makkah selama sekitar dua hingga tiga tahun.",
+      "disputed": null,
+      "historiographyNote": "Laporan klasik sedikit berbeda mengenai durasi tepat dan tingkat ketatnya embargo."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham, Sirah — The Boycott Document section (verify)",
+      "reliabilityNote": "Primary Sirah narrative of the boycott and its cancellation."
+    },
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari — Book of Hajj / Campaigns (reference to the valley of Banu Kinanah; verify)",
+      "reliabilityNote": "References the oath of Quraysh against Banu Hashim."
+    }
+  ]
+}

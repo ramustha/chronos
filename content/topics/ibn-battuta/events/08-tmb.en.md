@@ -1,0 +1,1 @@
+Crossing the Sahara via Sijilmasa and the salt mines of Taghaza, Ibn Battuta spent eight months in the Mali Empire—recording vivid impressions of court ceremonies, public safety, literacy, and gold-salt trade along the Niger bend.

@@ -1,0 +1,110 @@
+{
+  "id": "ibn-battuta",
+  "order": 2,
+  "verificationMode": "classical-historical",
+  "defaultView": {
+    "lat": 24,
+    "lng": 48,
+    "altitude": 2
+  },
+  "title": {
+    "en": "Travels of Ibn Battuta",
+    "id": "Perjalanan Ibnu Batutah"
+  },
+  "subtitle": {
+    "en": "29-year Afro-Eurasian journey documented in the Rihla",
+    "id": "Pengembaraan Afro-Eurasia 29 tahun yang tercatat dalam Rihlah"
+  },
+  "category": {
+    "en": "Historical Travelogue",
+    "id": "Catatan Perjalanan Sejarah"
+  },
+  "eraLabel": {
+    "en": "c. 1325–1354 CE",
+    "id": "sek. 1325–1354 M"
+  },
+  "dateNote": {
+    "en": "Dates are approximate reconstructions based on the Rihla dictated to Ibn Juzayy in 1355 CE.",
+    "id": "Tanggal merupakan rekonstruksi perkiraan berdasarkan kitab Rihlah yang didiktekan kepada Ibn Juzayy pada 1355 M."
+  },
+  "disclaimer": {
+    "en": "Confidence ratings are editorial indicators for prototype exploration, reflecting scholarly consensus and debate on specific legs of the Rihla.",
+    "id": "Tingkat keyakinan ini bersifat editorial untuk eksplorasi purwarupa, mencerminkan konsensus dan perdebatan akademis atas bagian tertentu dari Rihlah."
+  },
+  "chapters": [
+    {
+      "id": "ib-west",
+      "startYear": 1325,
+      "endYear": 1333,
+      "title": {
+        "en": "Departure & Islamic Heartland",
+        "id": "Keberangkatan & Jantung Dunia Islam"
+      },
+      "subtitle": {
+        "en": "Tangier to Mamluk Cairo and the first Hajj in Mecca",
+        "id": "Tangier menuju Kairo Mamluk dan haji pertama di Makkah"
+      }
+    },
+    {
+      "id": "ib-east",
+      "startYear": 1334,
+      "endYear": 1348,
+      "title": {
+        "en": "India, Maldives & Yuan China",
+        "id": "India, Maladewa & Tiongkok Yuan"
+      },
+      "subtitle": {
+        "en": "Serving in the Delhi Sultanate and sailing the Indian Ocean",
+        "id": "Mengabdi di Kesultanan Delhi dan mengarungi Samudra Hindia"
+      }
+    },
+    {
+      "id": "ib-return",
+      "startYear": 1349,
+      "endYear": 1354,
+      "title": {
+        "en": "al-Andalus & Trans-Saharan Mali",
+        "id": "al-Andalus & Ekspedisi Mali"
+      },
+      "subtitle": {
+        "en": "Granada, Timbuktu, and dictating the Rihla",
+        "id": "Granada, Timbuktu, dan penulisan kitab Rihlah"
+      }
+    }
+  ],
+  "confidenceLevels": [
+    {
+      "level": 0,
+      "label": {
+        "en": "Well-attested",
+        "id": "Terkonfirmasi kuat"
+      },
+      "description": {
+        "en": "Consistent chronology corroborated by independent 14th-century political, geographic, or court records.",
+        "id": "Kronologi konsisten dan selaras dengan catatan politik, geografi, atau istana abad ke-14."
+      }
+    },
+    {
+      "level": 1,
+      "label": {
+        "en": "Traditional account",
+        "id": "Riwayat tradisional"
+      },
+      "description": {
+        "en": "Recorded in the Rihla with plausible itinerary, though exact dates or minor episodes cannot be independently verified.",
+        "id": "Terekam dalam Rihlah dengan rute yang masuk akal, meski tanggal pasti atau rincian episode sulit diverifikasi independen."
+      }
+    },
+    {
+      "level": 2,
+      "label": {
+        "en": "Contested",
+        "id": "Diperdebatkan"
+      },
+      "description": {
+        "en": "Modern historians debate whether Ibn Battuta personally visited this location or drew on contemporary reports.",
+        "id": "Sejarawan modern memperdebatkan apakah Ibnu Batutah benar-benar mengunjungi lokasi ini atau menyusun dari laporan sezaman."
+      }
+    }
+  ]
+}

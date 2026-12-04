@@ -1,0 +1,36 @@
+{
+  "id": "tmb",
+  "year": 1353,
+  "placeId": "timbuktu",
+  "peopleIds": [
+    "ibn-battuta",
+    "mansa-sulayman"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 1352–1353 CE (approximate)",
+      "title": "Trans-Saharan Expedition to Mali & Timbuktu",
+      "summary": "Commissioned by the Marinid sultan of Fez, Ibn Battuta crossed the Sahara to the Mali Empire, visited the royal court of Mansa Sulayman, and traveled along the Niger River through Timbuktu before returning to Morocco in 1354.",
+      "disputed": null,
+      "historiographyNote": "Widely praised as one of the most valuable eyewitness accounts of the medieval Mali Empire."
+    },
+    "id": {
+      "displayDate": "sek. 1352–1353 M (perkiraan)",
+      "title": "Ekspedisi Lintas Sahara ke Mali & Timbuktu",
+      "summary": "Atas penugasan sultan Marinid di Fez, Ibnu Batutah melintasi Sahara menuju Kekaisaran Mali, mengunjungi istana Mansa Sulayman, dan menyusuri Sungai Niger melewati Timbuktu sebelum pulang ke Maroko pada 1354.",
+      "disputed": null,
+      "historiographyNote": "Dipuji luas sebagai salah satu catatan saksi mata paling berharga tentang Kekaisaran Mali abad pertengahan."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "ibn-battuta-rihla",
+      "section": "Ibn Battuta, The Rihla — Bilad al-Sudan (Mali) chapter",
+      "reliabilityNote": "Rich, consistent firsthand testimony of trans-Saharan trade and Malian court protocol."
+    }
+  ],
+  "storyFiles": {
+    "en": "08-tmb.en.md"
+  }
+}

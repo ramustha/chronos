@@ -1,0 +1,49 @@
+{
+  "id": "abu-bakr",
+  "name": "Abu Bakr",
+  "lifespan": {
+    "en": "c. 573–634 CE",
+    "id": "sek. 573–634 M"
+  },
+  "role": {
+    "en": "Closest Companion & First Caliph",
+    "id": "Sahabat Terdekat & Khalifah Pertama"
+  },
+  "bio": {
+    "en": "A respected Meccan merchant and genealogist known as al-Siddiq (the Truthful), Abu Bakr was among the earliest believers, freed enslaved converts, and accompanied Muhammad ﷺ during the perilous Hijrah to Medina. He stood beside him across the Medinan campaigns and became the first successor (Caliph) after 632 CE.",
+    "id": "Saudagar Makkah terpandang bergelar al-Siddiq yang termasuk pemeluk Islam paling awal, membebaskan budak Muslim yang disiksa, dan mendampingi Nabi ﷺ dalam perjalanan Hijrah ke Madinah. Ia turut serta di berbagai peristiwa Madinah dan menjadi Khalifah pertama setelah 632 M."
+  },
+  "relations": [
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Closest companion",
+        "id": "Sahabat terdekat"
+      }
+    },
+    {
+      "personId": "aishah-bint-abi-bakr",
+      "relation": {
+        "en": "Daughter",
+        "id": "Putri"
+      }
+    },
+    {
+      "personId": "umar-ibn-al-khattab",
+      "relation": {
+        "en": "Close colleague",
+        "id": "Rekan seperjuangan"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari — Book of Virtues of the Companions (verify)"
+    },
+    {
+      "sourceId": "al-tabari-tarikh",
+      "section": "al-Tabari — Tarikh, Year 11 AH section (verify)"
+    }
+  ]
+}

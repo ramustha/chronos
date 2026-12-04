@@ -1,0 +1,45 @@
+{
+  "id": "aminah-bint-wahb",
+  "name": "Aminah bint Wahb",
+  "lifespan": {
+    "en": "d. c. 576 CE (approximate)",
+    "id": "wafat sek. 576 M (perkiraan)"
+  },
+  "role": {
+    "en": "Mother of Prophet Muhammad ﷺ",
+    "id": "Ibunda Nabi Muhammad ﷺ"
+  },
+  "bio": {
+    "en": "Daughter of Wahb ibn Abd Manaf of the Banu Zuhrah clan of Quraysh and wife of Abdullah ibn Abd al-Muttalib. After Abdullah passed away before or shortly after their son's birth, she raised young Muhammad ﷺ until falling ill and passing away at al-Abwa' on a return trip from Yathrib.",
+    "id": "Putri Wahb ibn Abd Manaf dari klan Bani Zuhrah Quraisy sekaligus istri Abdullah ibn Abd al-Muttalib. Setelah Abdullah wafat sebelum atau sesaat setelah kelahiran putranya, beliau mengasuh Muhammad ﷺ hingga wafat di al-Abwa' sepulang mengunjungi kerabat di Yatsrib."
+  },
+  "relations": [
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Son",
+        "id": "Putra"
+      }
+    },
+    {
+      "personId": "abd-al-muttalib",
+      "relation": {
+        "en": "Father-in-law",
+        "id": "Mertua"
+      }
+    },
+    {
+      "personId": "umm-ayman",
+      "relation": {
+        "en": "Household attendant",
+        "id": "Pengasuh rumah tangga"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-sad-tabaqat",
+      "section": "Ibn Sa'd — Tabaqat, Early Life section (verify)"
+    }
+  ]
+}

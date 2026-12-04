@@ -1,0 +1,38 @@
+{
+  "id": "ch3",
+  "year": 2023,
+  "placeId": "satish-dhawan-space-centre",
+  "peopleIds": [
+    "isro",
+    "s-somanath"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "23 August 2023",
+      "title": "Chandrayaan-3 Lunar South-Pole Region Landing",
+      "summary": "India's Chandrayaan-3 mission achieved a soft landing near the Moon's south polar region with the Vikram lander and Pragyan rover, making India the fourth nation to soft-land on the Moon.",
+      "disputed": null,
+      "historiographyNote": null
+    },
+    "id": {
+      "displayDate": "23 Agustus 2023",
+      "title": "Pendaratan Chandrayaan-3 di Kutub Selatan Bulan",
+      "summary": "Misi Chandrayaan-3 India berhasil mendarat lunak di kawasan kutub selatan Bulan bersama wahana Vikram dan penjelajah Pragyan, menjadikan India negara keempat yang mendarat lunak di Bulan.",
+      "disputed": null,
+      "historiographyNote": null
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "nasa-archives",
+      "section": "ISRO Chandrayaan-3 Mission Documentation",
+      "url": "https://www.isro.gov.in/Chandrayaan3.html",
+      "reliabilityNote": "Corroborated by NASA LRO imagery of the landing site."
+    }
+  ],
+  "storyFiles": {
+    "en": "06-ch3.en.md",
+    "id": "06-ch3.id.md"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": "muhammad-sirah",
+  "order": 1,
+  "verificationMode": "classical-historical",
+  "defaultView": {
+    "lat": 24,
+    "lng": 39.5,
+    "altitude": 1.35
+  },
+  "title": {
+    "en": "Life of Prophet Muhammad ﷺ",
+    "id": "Kehidupan Nabi Muhammad ﷺ"
+  },
+  "subtitle": {
+    "en": "Interactive geographic timeline of the Sirah — Mecca, Medina & Arabia",
+    "id": "Linimasa geografis interaktif Sirah — Makkah, Madinah & Jazirah Arab"
+  },
+  "category": {
+    "en": "Classical Biography",
+    "id": "Biografi Klasik"
+  },
+  "eraLabel": {
+    "en": "c. 570–632 CE",
+    "id": "sek. 570–632 M"
+  },
+  "dateNote": {
+    "en": "Dates are approximate conversions between the Islamic (Hijri) and Common Era calendars.",
+    "id": "Tanggal merupakan perkiraan konversi antara kalender Hijriah dan Masehi."
+  },
+  "disclaimer": {
+    "en": "Confidence ratings are editorial indicators for prototype exploration, not a scholarly verdict. Source citations list works and general sections only and must be reviewed by a qualified scholar before public release.",
+    "id": "Tingkat keyakinan ini bersifat editorial untuk eksplorasi purwarupa, bukan putusan ilmiah atau keagamaan. Rujukan sumber hanya mencantumkan karya dan bagian umumnya serta perlu ditinjau oleh ahli yang berkompeten sebelum dirilis ke publik."
+  },
+  "chapters": [
+    {
+      "id": "ch-early",
+      "startYear": 570,
+      "endYear": 609,
+      "title": {
+        "en": "Early Life in Mecca",
+        "id": "Masa Muda di Makkah"
+      },
+      "subtitle": {
+        "en": "Orphanhood, guardianship, marriage, and standing among Quraysh",
+        "id": "Masa yatim, pengasuhan, pernikahan, dan ketokohan di tengah Quraisy"
+      }
+    },
+    {
+      "id": "ch-revelation",
+      "startYear": 610,
+      "endYear": 621,
+      "title": {
+        "en": "Revelation & Persecution",
+        "id": "Wahyu & Tekanan di Makkah"
+      },
+      "subtitle": {
+        "en": "Cave Hira, public call, refuge in Abyssinia, and the Meccan crisis",
+        "id": "Gua Hira, dakwah terbuka, suaka ke Habasyah, dan Tahun Kesedihan"
+      }
+    },
+    {
+      "id": "ch-medina",
+      "startYear": 622,
+      "endYear": 627,
+      "title": {
+        "en": "Hijrah & Defense of Medina",
+        "id": "Hijrah & Pertahanan Madinah"
+      },
+      "subtitle": {
+        "en": "Founding the Medinan community through Badr, Uhud, and the Trench",
+        "id": "Membangun masyarakat Madinah melewati Badar, Uhud, dan Khandaq"
+      }
+    },
+    {
+      "id": "ch-return",
+      "startYear": 628,
+      "endYear": 632,
+      "title": {
+        "en": "Diplomacy, Return & Farewell",
+        "id": "Diplomasi, Fathu Makkah & Wada'"
+      },
+      "subtitle": {
+        "en": "Hudaybiyyah, peaceful entry to Mecca, Farewell Pilgrimage, and passing",
+        "id": "Hudaibiyah, pembebasan Makkah, Haji Perpisahan, dan wafat di Madinah"
+      }
+    }
+  ],
+  "confidenceLevels": [
+    {
+      "level": 0,
+      "label": {
+        "en": "Well-attested",
+        "id": "Terkonfirmasi kuat"
+      },
+      "description": {
+        "en": "Broadly corroborated across multiple early Islamic sources and widely accepted in historical scholarship.",
+        "id": "Didukung luas lintas berbagai sumber awal Islam dan diterima secara umum dalam kajian sejarah."
+      }
+    },
+    {
+      "level": 1,
+      "label": {
+        "en": "Traditional account",
+        "id": "Riwayat tradisional"
+      },
+      "description": {
+        "en": "Preserved in classical Sirah, Tabaqat, and Hadith traditions; exact dating or narrative details may vary across reports.",
+        "id": "Terekam dalam tradisi Sirah, Tabaqat, dan Hadis klasik; penanggalan pasti atau rincian kisah dapat bervariasi antar riwayat."
+      }
+    },
+    {
+      "level": 2,
+      "label": {
+        "en": "Contested",
+        "id": "Diperdebatkan"
+      },
+      "description": {
+        "en": "Dating, textual unity, or historical details are debated across classical reports or modern academic historiography.",
+        "id": "Penanggalan, kesatuan naskah, atau rincian historisnya diperdebatkan di kalangan ulama klasik maupun historiografi akademik modern."
+      }
+    }
+  ]
+}

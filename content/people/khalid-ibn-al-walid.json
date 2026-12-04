@@ -1,0 +1,31 @@
+{
+  "id": "khalid-ibn-al-walid",
+  "name": "Khalid ibn al-Walid",
+  "lifespan": {
+    "en": "c. 585–642 CE",
+    "id": "sek. 585–642 M"
+  },
+  "role": {
+    "en": "Cavalry Commander",
+    "id": "Panglima Kavaleri"
+  },
+  "bio": {
+    "en": "Brilliant Meccan cavalry tactician whose flanking maneuver turned the tide for Quraysh at Uhud. He embraced Islam around 629 CE after Hudaybiyyah and later led a column during the peaceful entry into Mecca and subsequent campaigns.",
+    "id": "Ahli taktik kavaleri ulung asal Makkah yang manuver lambungnya membalikkan situasi Quraisy di Uhud. Ia memeluk Islam sekitar 629 M seusai Hudaibiyah dan kemudian memimpin salah satu pasukan dalam Pembebasan Makkah."
+  },
+  "relations": [
+    {
+      "personId": "abu-sufyan",
+      "relation": {
+        "en": "Former Quraysh commander",
+        "id": "Mantan panglima Quraisy"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "al-tabari-tarikh",
+      "section": "al-Tabari — Tarikh, Years 3–8 AH (verify)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "bilal-ibn-rabah",
+  "name": "Bilal ibn Rabah",
+  "lifespan": {
+    "en": "c. 580–640 CE",
+    "id": "sek. 580–640 M"
+  },
+  "role": {
+    "en": "First Mu'adhdhin (Caller to Prayer)",
+    "id": "Muadzin Pertama dalam Islam"
+  },
+  "bio": {
+    "en": "Abyssinian-born former slave in Mecca who endured severe torture for embracing Islam before being freed by Abu Bakr. Appointed the first mu'adhdhin in Medina, he famously ascended the Ka'bah to sound the call to prayer at the Conquest of Mecca in 630 CE.",
+    "id": "Mantan budak keturunan Habasyah di Makkah yang tabah disiksa karena imannya sebelum dimerdekakan Abu Bakar. Menjadi muadzin pertama di Madinah dan mengumandangkan azan dari atas Ka'bah saat Pembebasan Makkah 630 M."
+  },
+  "relations": [
+    {
+      "personId": "abu-bakr",
+      "relation": {
+        "en": "Purchased his freedom",
+        "id": "Memerdekakannya di Makkah"
+      }
+    },
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Close companion",
+        "id": "Sahabat dekat"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham — Sirah, Conquest of Mecca (verify)"
+    }
+  ]
+}

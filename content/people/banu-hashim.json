@@ -1,0 +1,45 @@
+{
+  "id": "banu-hashim",
+  "name": "Banu Hashim",
+  "lifespan": {
+    "en": "6th–7th c. CE",
+    "id": "Abad ke-6–7 M"
+  },
+  "role": {
+    "en": "Clan of Prophet Muhammad ﷺ within Quraysh",
+    "id": "Klan Nabi Muhammad ﷺ dalam Suku Quraisy"
+  },
+  "bio": {
+    "en": "The Quraysh clan descended from Hashim ibn Abd Manaf. Bound by Arab norms of kinship solidarity under Abu Talib, most of the clan—believers and non-believers alike—endured the multi-year Meccan boycott to protect Muhammad ﷺ.",
+    "id": "Klan Quraisy keturunan Hasyim ibn Abd Manaf. Terikat solidaritas kekerabatan Arab di bawah Abu Thalib, sebagian besar klan ini bertahan melewati pemboikotan sosial-ekonomi di Makkah demi melindungi Muhammad ﷺ."
+  },
+  "relations": [
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Clan member",
+        "id": "Anggota klan"
+      }
+    },
+    {
+      "personId": "abu-talib",
+      "relation": {
+        "en": "Clan leader",
+        "id": "Pemimpin klan"
+      }
+    },
+    {
+      "personId": "quraysh-clans",
+      "relation": {
+        "en": "Parent tribe",
+        "id": "Suku induk"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham — Sirah, Boycott section (verify)"
+    }
+  ]
+}

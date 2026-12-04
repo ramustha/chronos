@@ -1,0 +1,16 @@
+{
+  "name": "chronos",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Topic-agnostic interactive 2D historical map, timeline, and biography study app backed by Git-as-CMS.",
+  "scripts": {
+    "validate": "node scripts/validate-content.mjs",
+    "build": "node scripts/build-content.mjs",
+    "check": "npm run validate && npm run build && node --check js/schema-normalizer.js && node --check js/i18n.js && node --check js/map-2d-view.js && node --check js/studio.js && node --check js/app.js",
+    "dev": "python3 -m http.server 8765"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

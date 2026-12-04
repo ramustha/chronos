@@ -1,0 +1,50 @@
+[
+  {
+    "from": "del",
+    "to": "qzh",
+    "type": "cause",
+    "label": {
+      "en": "appointed envoy to",
+      "id": "ditunjuk sebagai utusan ke"
+    },
+    "note": null,
+    "sources": [
+      {
+        "sourceId": "ross-dunn-ibn-battuta",
+        "section": "Ross E. Dunn — The Adventures of Ibn Battuta"
+      }
+    ]
+  },
+  {
+    "from": "del",
+    "to": "mld",
+    "type": "cause",
+    "label": {
+      "en": "shipwreck diverted to",
+      "id": "kapal karam mengalihkan ke"
+    },
+    "note": null,
+    "sources": [
+      {
+        "sourceId": "ross-dunn-ibn-battuta",
+        "section": "Ross E. Dunn — The Adventures of Ibn Battuta"
+      }
+    ]
+  },
+  {
+    "from": "grn",
+    "to": "tan",
+    "type": "related",
+    "label": {
+      "en": "later recorded Rihla",
+      "id": "kelak mencatat Rihlah"
+    },
+    "note": null,
+    "sources": [
+      {
+        "sourceId": "ross-dunn-ibn-battuta",
+        "section": "Ross E. Dunn — The Adventures of Ibn Battuta"
+      }
+    ]
+  }
+]

@@ -1,0 +1,252 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const root = path.resolve(import.meta.dirname, "..");
+const contentDir = path.join(root, "content");
+const outDir = path.join(root, "public", "data");
+
+function readJson(filePath) {
+  return JSON.parse(fs.readFileSync(filePath, "utf8"));
+}
+
+function writeJson(rel, obj) {
+  const full = path.join(outDir, rel);
+  fs.mkdirSync(path.dirname(full), { recursive: true });
+  fs.writeFileSync(full, JSON.stringify(obj, null, 2) + "\n", "utf8");
+}
+
+function loadMap(dir) {
+  const map = new Map();
+  if (!fs.existsSync(dir)) return map;
+  for (const f of fs.readdirSync(dir).filter((n) => n.endsWith(".json")).sort()) {
+    const data = readJson(path.join(dir, f));
+    map.set(data.id, data);
+  }
+  return map;
+}
+
+function readMarkdownParagraphs(filePath) {
+  if (!filePath || !fs.existsSync(filePath)) return [];
+  return fs
+    .readFileSync(filePath, "utf8")
+    .split(/\r?\n\s*\r?\n/)
+    .map((p) => p.replace(/\r?\n/g, " ").trim())
+    .filter(Boolean);
+}
+
+function hydrateSource(ref, sourcesMap) {
+  const base = sourcesMap.get(ref.sourceId);
+  return {
+    sourceId: ref.sourceId,
+    kind: base?.kind || "Source",
+    name: ref.section || base?.title || ref.sourceId,
+    url: ref.url !== undefined ? ref.url : (base?.url || null),
+    publisher: base?.publisher || null,
+    century: base?.century || null,
+    reliabilityNote: ref.reliabilityNote || null
+  };
+}
+
+const placesMap = loadMap(path.join(contentDir, "places"));
+const sourcesMap = loadMap(path.join(contentDir, "sources"));
+const peopleMap = loadMap(path.join(contentDir, "people"));
+
+const topicsDir = path.join(contentDir, "topics");
+const topicRecords = fs
+  .readdirSync(topicsDir)
+  .filter((d) => fs.statSync(path.join(topicsDir, d)).isDirectory())
+  .map((id) => ({ id, dir: path.join(topicsDir, id), meta: readJson(path.join(topicsDir, id, "topic.json")) }))
+  .sort((a, b) => (a.meta.order ?? 999) - (b.meta.order ?? 999) || a.id.localeCompare(b.id));
+
+const manifestEntries = [];
+const idBundle = {};
+
+for (const { id: topicId, dir: tDir, meta } of topicRecords) {
+  const eventsDir = path.join(tDir, "events");
+  const eventFiles = fs
+    .readdirSync(eventsDir)
+    .filter((f) => f.endsWith(".json"))
+    .sort();
+
+  const enEvents = [];
+  const idEvents = {};
+  const topicPersonIds = new Set();
+
+  for (const f of eventFiles) {
+    const rawEv = readJson(path.join(eventsDir, f));
+    const place = placesMap.get(rawEv.placeId);
+    const enPeopleNames = (rawEv.peopleIds || []).map((pid) => {
+      topicPersonIds.add(pid);
+      return peopleMap.get(pid)?.name || pid;
+    });
+
+    const enLong = rawEv.storyFiles?.en
+      ? readMarkdownParagraphs(path.join(eventsDir, rawEv.storyFiles.en))
+      : [];
+    const idLong = rawEv.storyFiles?.id
+      ? readMarkdownParagraphs(path.join(eventsDir, rawEv.storyFiles.id))
+      : [];
+
+    const enEv = {
+      id: rawEv.id,
+      year: rawEv.year,
+      placeId: rawEv.placeId,
+      peopleIds: rawEv.peopleIds || [],
+      displayDate: rawEv.i18n.en.displayDate,
+      title: rawEv.i18n.en.title,
+      place: place?.names?.en || rawEv.placeId,
+      lat: place?.lat ?? 0,
+      lng: place?.lng ?? 0,
+      who: enPeopleNames,
+      summary: rawEv.i18n.en.summary,
+      confidence: rawEv.confidence,
+      disputed: rawEv.i18n.en.disputed ?? null,
+      historiographyNote: rawEv.i18n.en.historiographyNote ?? null,
+      sources: (rawEv.sources || []).map((s) => hydrateSource(s, sourcesMap))
+    };
+    if (enLong.length > 0) enEv.longStory = enLong;
+    enEvents.push(enEv);
+
+    const idEv = {
+      displayDate: rawEv.i18n.id.displayDate,
+      title: rawEv.i18n.id.title,
+      place: place?.names?.id || place?.names?.en || rawEv.placeId,
+      summary: rawEv.i18n.id.summary,
+      disputed: rawEv.i18n.id.disputed ?? null,
+      historiographyNote: rawEv.i18n.id.historiographyNote ?? null
+    };
+    if (idLong.length > 0) idEv.longStory = idLong;
+    idEvents[rawEv.id] = idEv;
+  }
+
+  // Hydrate people biographies referenced by this topic
+  const enPeople = {};
+  const idPeople = {};
+  for (const pid of topicPersonIds) {
+    const p = peopleMap.get(pid);
+    if (!p) continue;
+    enPeople[p.name] = {
+      id: p.id,
+      role: p.role?.en || "",
+      lifespan: p.lifespan?.en || "",
+      bio: p.bio?.en || "",
+      relations: (p.relations || []).map((r) => ({
+        name: peopleMap.get(r.personId)?.name || r.personId,
+        relation: r.relation?.en || ""
+      })),
+      references: (p.references || []).map((ref) => hydrateSource(ref, sourcesMap))
+    };
+    idPeople[p.name] = {
+      role: p.role?.id || p.role?.en || "",
+      lifespan: p.lifespan?.id || p.lifespan?.en || "",
+      bio: p.bio?.id || p.bio?.en || "",
+      relations: (p.relations || []).map((r) => ({
+        name: peopleMap.get(r.personId)?.name || r.personId,
+        relation: r.relation?.id || r.relation?.en || ""
+      }))
+    };
+  }
+
+  // Hydrate links
+  const rawLinks = fs.existsSync(path.join(tDir, "links.json"))
+    ? readJson(path.join(tDir, "links.json"))
+    : [];
+  const enLinks = [];
+  const idLinks = {};
+  for (const l of rawLinks) {
+    enLinks.push({
+      from: l.from,
+      to: l.to,
+      type: l.type || "cause",
+      label: l.label?.en || "",
+      note: l.note?.en || null,
+      sources: (l.sources || []).map((s) => hydrateSource(s, sourcesMap))
+    });
+    idLinks[`${l.from}->${l.to}`] = {
+      label: l.label?.id || l.label?.en || "",
+      note: l.note?.id || l.note?.en || null
+    };
+  }
+
+  const compiledTopic = {
+    id: meta.id,
+    title: meta.title.en,
+    subtitle: meta.subtitle.en,
+    category: meta.category.en,
+    eraLabel: meta.eraLabel.en,
+    dateNote: meta.dateNote.en,
+    verificationMode: meta.verificationMode || "classical-historical",
+    disclaimer: meta.disclaimer.en,
+    defaultView: meta.defaultView,
+    chapters: meta.chapters.map((ch) => ({
+      id: ch.id,
+      title: ch.title.en,
+      subtitle: ch.subtitle?.en || "",
+      startYear: ch.startYear,
+      endYear: ch.endYear
+    })),
+    confidenceLevels: meta.confidenceLevels.map((cl) => ({
+      level: cl.level,
+      label: cl.label.en,
+      description: cl.description.en
+    })),
+    events: enEvents,
+    links: enLinks,
+    people: enPeople
+  };
+
+  writeJson(`${topicId}.json`, compiledTopic);
+
+  idBundle[topicId] = {
+    title: meta.title.id,
+    subtitle: meta.subtitle.id,
+    category: meta.category.id,
+    eraLabel: meta.eraLabel.id,
+    dateNote: meta.dateNote.id,
+    disclaimer: meta.disclaimer.id,
+    chapters: meta.chapters.map((ch) => ({
+      id: ch.id,
+      title: ch.title.id,
+      subtitle: ch.subtitle?.id || "",
+      startYear: ch.startYear,
+      endYear: ch.endYear
+    })),
+    confidenceLevels: meta.confidenceLevels.map((cl) => ({
+      level: cl.level,
+      label: cl.label.id,
+      description: cl.description.id
+    })),
+    links: idLinks,
+    events: idEvents,
+    people: idPeople
+  };
+
+  manifestEntries.push({
+    id: meta.id,
+    title: meta.title.en,
+    subtitle: meta.subtitle.en,
+    category: meta.category.en,
+    eraLabel: meta.eraLabel.en,
+    file: `public/data/${topicId}.json`
+  });
+}
+
+// Also export shared registries so the in-app Studio editor can autocomplete existing places/sources/people!
+writeJson("registry.json", {
+  places: [...placesMap.values()],
+  sources: [...sourcesMap.values()],
+  people: [...peopleMap.values()].map((p) => ({
+    id: p.id,
+    name: p.name,
+    role: p.role,
+    lifespan: p.lifespan
+  }))
+});
+
+writeJson("manifest.json", {
+  defaultDatasetId: manifestEntries[0]?.id || "muhammad-sirah",
+  datasets: manifestEntries
+});
+
+writeJson("i18n/id.json", idBundle);
+console.log(`Built ${manifestEntries.length} compiled topic bundles + registry.json + i18n/id.json into public/data/`);

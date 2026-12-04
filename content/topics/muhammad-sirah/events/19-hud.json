@@ -1,0 +1,45 @@
+{
+  "id": "hud",
+  "year": 628,
+  "placeId": "al-hudaybiyyah",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "umar-ibn-al-khattab",
+    "uthman-ibn-affan",
+    "suhayl-ibn-amr"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "c. March 628 CE (Dhu al-Qi'dah 6 AH, approximate)",
+      "title": "Treaty of Hudaybiyyah",
+      "summary": "Blocked from entering Mecca for pilgrimage ('Umrah), Muhammad ﷺ negotiated a ten-year truce with Quraysh envoy Suhayl ibn Amr. Though initially seeming unfavorable to some companions, the truce enabled peaceful diplomacy and rapid expansion across Arabia.",
+      "disputed": null,
+      "historiographyNote": "Widely viewed by both classical and modern historians as a decisive diplomatic turning point."
+    },
+    "id": {
+      "displayDate": "sek. Maret 628 M (Dzulqa'dah 6 H, perkiraan)",
+      "title": "Perjanjian Hudaibiyah",
+      "summary": "Saat terhalang memasuki Makkah untuk umrah, Muhammad ﷺ menyepakati gencatan senjata sepuluh tahun dengan utusan Quraisy Suhayl ibn Amr. Meski awalnya terasa berat bagi sebagian sahabat, perjanjian ini membuka diplomasi damai dan perluasan pesat di Jazirah Arab.",
+      "disputed": null,
+      "historiographyNote": "Dipandang luas oleh sejarawan klasik dan modern sebagai titik balik diplomatik yang menentukan."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "quran",
+      "section": "Qur'an, Surah al-Fath (The Victory; associated with Hudaybiyyah; verify)",
+      "url": "https://quran.com/48",
+      "reliabilityNote": "References the Pledge under the Tree (Bay'at al-Ridwan) and the clear victory."
+    },
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari — Book of Conditions (al-Shurut), Hudaybiyyah treaty (verify)",
+      "reliabilityNote": "Long canonical narration preserving treaty clauses."
+    }
+  ],
+  "storyFiles": {
+    "en": "19-hud.en.md",
+    "id": "19-hud.id.md"
+  }
+}

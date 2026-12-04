@@ -1,0 +1,32 @@
+{
+  "id": "mkk",
+  "year": 1326,
+  "placeId": "mecca",
+  "peopleIds": [
+    "ibn-battuta"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "c. October 1326 CE (Dhu al-Hijjah 726 AH, approximate)",
+      "title": "First Hajj in Mecca",
+      "summary": "Joining the great Syrian pilgrim caravan from Damascus, Ibn Battuta completed his first Hajj in Mecca and decided to continue traveling eastward rather than returning home.",
+      "disputed": null,
+      "historiographyNote": null
+    },
+    "id": {
+      "displayDate": "sek. Oktober 1326 M (Dzulhijjah 726 H, perkiraan)",
+      "title": "Haji Pertama di Makkah",
+      "summary": "Bergabung dengan kafilah haji besar dari Damaskus, Ibnu Batutah menunaikan haji pertamanya di Makkah lalu memutuskan melanjutkan perjalanan ke timur alih-alih pulang.",
+      "disputed": null,
+      "historiographyNote": null
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "ibn-battuta-rihla",
+      "section": "Ibn Battuta, The Rihla — Damascus & Hijaz chapters",
+      "reliabilityNote": "Consistent with 14th-century Hajj caravan schedules."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "mec",
+  "year": 630,
+  "placeId": "mecca",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "abu-sufyan",
+    "khalid-ibn-al-walid",
+    "bilal-ibn-rabah"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "c. January 630 CE (Ramadan 8 AH, approximate)",
+      "title": "Conquest of Mecca (Fath Makkah)",
+      "summary": "After Quraysh allies broke the Hudaybiyyah truce by attacking the Medinan-allied Banu Khuza'ah, Muhammad ﷺ marched on Mecca with a large force. The city surrendered with minimal bloodshed, idols in the Ka'bah were removed, and a general amnesty was declared.",
+      "disputed": null,
+      "historiographyNote": "A major, well-attested turning point in Arabian history."
+    },
+    "id": {
+      "displayDate": "sek. Januari 630 M (Ramadan 8 H, perkiraan)",
+      "title": "Pembebasan Makkah (Fathu Makkah)",
+      "summary": "Setelah sekutu Quraisy melanggar gencatan Hudaibiyah dengan menyerang Bani Khuza'ah yang bersekutu dengan Madinah, Muhammad ﷺ bergerak menuju Makkah dengan pasukan besar. Kota menyerah hampir tanpa pertumpahan darah, berhala di Ka'bah disingkirkan, dan amnesti umum diumumkan.",
+      "disputed": null,
+      "historiographyNote": "Titik balik besar yang terkonfirmasi kuat dalam sejarah Jazirah Arab."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari & Sahih Muslim — Book of Maghazi, Conquest of Mecca (verify)",
+      "reliabilityNote": "Extensively attested across canonical collections."
+    },
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham, Sirah — Conquest of Mecca section (verify)",
+      "reliabilityNote": "Details the breach of truce, march, and general amnesty."
+    },
+    {
+      "sourceId": "al-tabari-tarikh",
+      "section": "al-Tabari, Tarikh — Year 8 AH section (verify)",
+      "reliabilityNote": "Corroborating annalistic account."
+    }
+  ],
+  "storyFiles": {
+    "en": "20-mec.en.md",
+    "id": "20-mec.id.md"
+  }
+}

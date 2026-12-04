@@ -1,0 +1,32 @@
+{
+  "id": "esa",
+  "name": "ESA",
+  "lifespan": {
+    "en": "Founded 1975",
+    "id": "Didirikan 1975"
+  },
+  "role": {
+    "en": "European Space Agency",
+    "id": "Badan Antariksa Eropa"
+  },
+  "bio": {
+    "en": "Intergovernmental space agency of European member states; ISS partner and provider of the Ariane 5 rocket and instruments for the James Webb Space Telescope.",
+    "id": "Lembaga antariksa antarpemerintah Eropa; mitra ISS serta penyedia roket Ariane 5 dan instrumen Teleskop James Webb."
+  },
+  "relations": [
+    {
+      "personId": "nasa",
+      "relation": {
+        "en": "ISS & Webb partner",
+        "id": "ISS & Webb partner"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "nasa-archives",
+      "section": "ESA / NASA Webb Portal",
+      "url": "https://science.nasa.gov/mission/webb/"
+    }
+  ]
+}

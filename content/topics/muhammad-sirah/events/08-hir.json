@@ -1,0 +1,49 @@
+{
+  "id": "hir",
+  "year": 610,
+  "placeId": "jabal-al-nur",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "khadijah-bint-khuwaylid",
+    "waraqah-ibn-nawfal"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 610 CE (Ramadan, approximate)",
+      "title": "First Revelation at Cave Hira",
+      "summary": "During contemplative retreat in Cave Hira on Jabal al-Nur, Muhammad ﷺ received the first Qur'anic revelation (associated in tradition with the opening verses of Surah al-'Alaq), reassured afterward by Khadijah and her cousin Waraqah ibn Nawfal.",
+      "disputed": null,
+      "historiographyNote": "The emergence of the Qur'anic proclamation around 610 CE is foundational in both Islamic tradition and modern historical scholarship."
+    },
+    "id": {
+      "displayDate": "sek. 610 M (Ramadan, perkiraan)",
+      "title": "Wahyu Pertama di Gua Hira",
+      "summary": "Saat berkhalwat di Gua Hira di Jabal al-Nur, Muhammad ﷺ menerima wahyu Al-Qur'an pertama (yang dalam tradisi dikaitkan dengan ayat-ayat awal Surah al-'Alaq), lalu ditenangkan oleh Khadijah dan sepupunya Waraqah ibn Nawfal.",
+      "disputed": null,
+      "historiographyNote": "Kemunculan dakwah Al-Qur'an sekitar 610 M merupakan titik fondasional baik dalam tradisi Islam maupun kajian sejarah modern."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "quran",
+      "section": "Qur'an, Surah al-'Alaq & Surah al-Qadr (verify)",
+      "url": "https://quran.com/96",
+      "reliabilityNote": "Opening verses of Surah al-'Alaq are classically linked to the first revelation."
+    },
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari & Sahih Muslim — Book of Revelation (Bad' al-Wahy) (verify)",
+      "reliabilityNote": "Among the highest-graded narrations in classical hadith scholarship."
+    },
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham, Sirah — Beginning of Revelation section (verify)",
+      "reliabilityNote": "Parallel early biographical witness."
+    }
+  ],
+  "storyFiles": {
+    "en": "08-hir.en.md",
+    "id": "08-hir.id.md"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "aishah-bint-abi-bakr",
+  "name": "Aishah bint Abi Bakr",
+  "lifespan": {
+    "en": "c. 613–678 CE (approximate)",
+    "id": "sek. 613–678 M (perkiraan)"
+  },
+  "role": {
+    "en": "Wife of the Prophet ﷺ & Major Scholar",
+    "id": "Istri Nabi ﷺ & Perawi Utama Hadis"
+  },
+  "bio": {
+    "en": "Daughter of Abu Bakr and wife of Prophet Muhammad ﷺ in Medina, Aishah became one of the foremost transmitters of hadith, legal reasoning, and personal accounts of the Prophet's ﷺ household and final illness.",
+    "id": "Putri Abu Bakar dan istri Nabi Muhammad ﷺ di Madinah; kelak menjadi salah satu cendekiawan dan perawi hadis terpenting yang menjaga ingatan tentang kehidupan rumah tangga Nabi ﷺ serta masa sakit terakhir beliau."
+  },
+  "relations": [
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Husband",
+        "id": "Suami"
+      }
+    },
+    {
+      "personId": "abu-bakr",
+      "relation": {
+        "en": "Father",
+        "id": "Ayah"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari & Sahih Muslim — Narrations of Aishah (verify)"
+    }
+  ]
+}

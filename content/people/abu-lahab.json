@@ -1,0 +1,45 @@
+{
+  "id": "abu-lahab",
+  "name": "Abu Lahab",
+  "lifespan": {
+    "en": "d. c. 624 CE",
+    "id": "wafat sek. 624 M"
+  },
+  "role": {
+    "en": "Paternal Uncle & Prominent Meccan Opponent",
+    "id": "Paman & Penentang Keras di Makkah"
+  },
+  "bio": {
+    "en": "Abd al-Uzza ibn Abd al-Muttalib, an uncle of Muhammad ﷺ who became one of the most vocal opponents of his public preaching in Mecca and briefly withdrew Banu Hashim's clan protection after Abu Talib's death.",
+    "id": "Abd al-Uzza ibn Abd al-Muttalib, paman Nabi ﷺ yang menjadi salah satu penentang paling vokal sejak awal dakwah terbuka di Makkah dan sempat mencabut perlindungan klan Bani Hasyim seusai wafatnya Abu Thalib."
+  },
+  "relations": [
+    {
+      "personId": "abd-al-muttalib",
+      "relation": {
+        "en": "Father",
+        "id": "Ayah"
+      }
+    },
+    {
+      "personId": "abu-talib",
+      "relation": {
+        "en": "Brother",
+        "id": "Saudara"
+      }
+    },
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Nephew",
+        "id": "Keponakan"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari — Book of Tafsir, Mount Safa narration (verify)"
+    }
+  ]
+}

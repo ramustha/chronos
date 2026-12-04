@@ -1,0 +1,38 @@
+{
+  "id": "waraqah-ibn-nawfal",
+  "name": "Waraqah ibn Nawfal",
+  "lifespan": {
+    "en": "d. c. 610–611 CE (approximate)",
+    "id": "wafat sek. 610–611 M (perkiraan)"
+  },
+  "role": {
+    "en": "Meccan Monotheist Scholar & Cousin of Khadijah",
+    "id": "Cendekiawan Tauhid Makkah & Sepupu Khadijah"
+  },
+  "bio": {
+    "en": "An elderly, learned cousin of Khadijah bint Khuwaylid who studied earlier Jewish and Christian scriptures in Mecca. When Khadijah brought Muhammad ﷺ to him after the first revelation at Cave Hira, Waraqah affirmed the experience and foretold Meccan opposition before passing away soon after.",
+    "id": "Sepupu Khadijah bint Khuwaylid yang lanjut usia dan mendalami kitab-kitab suci terdahulu di Makkah. Ketika Khadijah mengajak Nabi ﷺ menemuinya seusai wahyu pertama di Gua Hira, Waraqah menguatkan tanda kenabian tersebut sebelum wafat tak lama kemudian."
+  },
+  "relations": [
+    {
+      "personId": "khadijah-bint-khuwaylid",
+      "relation": {
+        "en": "Cousin",
+        "id": "Sepupu"
+      }
+    },
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Consulted after first revelation",
+        "id": "Ditemui pasca wahyu pertama"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari — Book of Revelation (verify)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "cai",
+  "year": 1326,
+  "placeId": "cairo",
+  "peopleIds": [
+    "ibn-battuta",
+    "al-nasir-muhammad"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "c. April 1326 CE (approximate)",
+      "title": "Arrival in Mamluk Cairo",
+      "summary": "Crossing North Africa, Ibn Battuta spent roughly a month in Cairo—then one of the largest metropolises in the world under Mamluk Sultan al-Nasir Muhammad—describing its madrasas, hospitals, and bustling Nile trade.",
+      "disputed": null,
+      "historiographyNote": "Descriptions of Mamluk architecture and officials align closely with independent Egyptian chronicles."
+    },
+    "id": {
+      "displayDate": "sek. April 1326 M (perkiraan)",
+      "title": "Tiba di Kairo Mamluk",
+      "summary": "Menyeberangi Afrika Utara, Ibnu Batutah tinggal sekitar sebulan di Kairo—salah satu metropolis terbesar dunia di bawah Sultan Mamluk al-Nasir Muhammad—menggambarkan madrasah, rumah sakit, dan ramainya niaga Sungai Nil.",
+      "disputed": null,
+      "historiographyNote": "Deskripsi arsitektur dan pejabat Mamluk selaras erat dengan kronik Mesir independen."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "ibn-battuta-rihla",
+      "section": "Ibn Battuta, The Rihla — Egypt & Cairo chapters",
+      "reliabilityNote": "Corroborated by Mamluk architectural and biographical records."
+    }
+  ]
+}

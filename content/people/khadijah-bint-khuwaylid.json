@@ -1,0 +1,56 @@
+{
+  "id": "khadijah-bint-khuwaylid",
+  "name": "Khadijah bint Khuwaylid",
+  "lifespan": {
+    "en": "c. 555–619 CE (approximate)",
+    "id": "sek. 555–619 M (perkiraan)"
+  },
+  "role": {
+    "en": "First Wife & First Believer",
+    "id": "Istri Pertama & Muslimah Pertama"
+  },
+  "bio": {
+    "en": "A prominent and independent Meccan merchant who employed Muhammad ﷺ to lead her trade caravans before marrying him around c. 595 CE. She stood by him at the moment of the first revelation, comforted him, and sustained the early community with her wealth and counsel until her passing in the Year of Sorrow.",
+    "id": "Saudagar terpandang dan mandiri di Makkah yang memercayakan kafilah dagangnya kepada Muhammad ﷺ sebelum menikahinya sekitar 595 M. Beliau menjadi pendukung pertama saat wahyu turun, menenangkan Nabi ﷺ, dan menopang komunitas awal hingga wafatnya pada Tahun Kesedihan."
+  },
+  "relations": [
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Husband",
+        "id": "Suami"
+      }
+    },
+    {
+      "personId": "waraqah-ibn-nawfal",
+      "relation": {
+        "en": "Cousin",
+        "id": "Sepupu"
+      }
+    },
+    {
+      "personId": "fatimah-bint-muhammad",
+      "relation": {
+        "en": "Daughter",
+        "id": "Putri"
+      }
+    },
+    {
+      "personId": "ruqayyah-bint-muhammad",
+      "relation": {
+        "en": "Daughter",
+        "id": "Putri"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-sad-tabaqat",
+      "section": "Ibn Sa'd — Kitab al-Tabaqat al-Kabir (Women's Volume; verify)"
+    },
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari — Book of Virtues of the Companions (verify)"
+    }
+  ]
+}

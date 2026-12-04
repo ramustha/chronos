@@ -1,0 +1,31 @@
+{
+  "id": "medinan-jewish-tribes",
+  "name": "Medinan Jewish tribes",
+  "lifespan": {
+    "en": "7th c. CE",
+    "id": "Abad ke-7 M"
+  },
+  "role": {
+    "en": "Jewish Clans of Oasis Yathrib (Medina)",
+    "id": "Suku-Suku Yahudi di Oasis Yatsrib (Madinah)"
+  },
+  "bio": {
+    "en": "Several established Jewish tribes—including Banu Qaynuqa', Banu al-Nadir, and Banu Qurayzah, along with smaller client clans—lived in the Yathrib oasis prior to the Hijrah and appear in the clauses of the Constitution of Medina.",
+    "id": "Beberapa suku Yahudi yang menetap di oasis Yatsrib sebelum Hijrah—termasuk Bani Qaynuqa', Bani Nadir, dan Bani Qurayzah beserta klan sekutunya—yang tercantum dalam pasal-pasal Piagam Madinah."
+  },
+  "relations": [
+    {
+      "personId": "ansar-of-yathrib",
+      "relation": {
+        "en": "Pre-Hijrah oasis neighbors & allies",
+        "id": "Tetangga & sekutu oasis pra-Hijrah"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham — Compact of Medina text (verify)"
+    }
+  ]
+}

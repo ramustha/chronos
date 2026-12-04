@@ -1,0 +1,38 @@
+{
+  "id": "muhajirun",
+  "name": "Muhajirun",
+  "lifespan": {
+    "en": "7th c. CE",
+    "id": "Abad ke-7 M"
+  },
+  "role": {
+    "en": "Early Meccan Emigrants to Medina",
+    "id": "Kaum Muslim Makkah yang Berhijrah ke Madinah"
+  },
+  "bio": {
+    "en": "The early Meccan Muslims who left behind homes, property, and clan ties to migrate to Medina in 622 CE, establishing the founding community alongside the Ansar under the Constitution of Medina.",
+    "id": "Para pengikut awal dari Makkah yang meninggalkan rumah, harta, dan klan demi berhijrah ke Madinah pada 622 M, membangun komunitas baru bersama kaum Anshar di bawah Piagam Madinah."
+  },
+  "relations": [
+    {
+      "personId": "ansar-of-yathrib",
+      "relation": {
+        "en": "Medinan hosts",
+        "id": "Tuan rumah di Madinah"
+      }
+    },
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Leader of the migration",
+        "id": "Pemimpin hijrah"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham — Sirah, Hijrah & Medina Charter (verify)"
+    }
+  ]
+}

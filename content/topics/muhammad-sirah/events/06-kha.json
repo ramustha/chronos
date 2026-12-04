@@ -1,0 +1,38 @@
+{
+  "id": "kha",
+  "year": 595,
+  "placeId": "mecca",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "khadijah-bint-khuwaylid"
+  ],
+  "confidence": 1,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 595 CE (approximate)",
+      "title": "Marriage to Khadijah",
+      "summary": "After managing trade caravans for the respected Meccan merchant Khadijah bint Khuwaylid, Muhammad ﷺ married her. She became his closest confidante and first supporter.",
+      "disputed": null,
+      "historiographyNote": "The marriage itself is universally attested in traditional sources, though reports on Khadijah's exact age at marriage vary across classical texts."
+    },
+    "id": {
+      "displayDate": "sek. 595 M (perkiraan)",
+      "title": "Pernikahan dengan Khadijah",
+      "summary": "Setelah mengelola kafilah dagang milik saudagar terpandang Makkah Khadijah bint Khuwaylid, Muhammad ﷺ menikahinya. Khadijah menjadi pendamping terdekat sekaligus pendukung pertamanya.",
+      "disputed": null,
+      "historiographyNote": "Pernikahan ini disepakati luas dalam sumber tradisional, meskipun laporan mengenai usia pasti Khadijah saat menikah bervariasi dalam teks klasik."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham, Sirah — Marriage to Khadijah section (verify)",
+      "reliabilityNote": "Widely attested across Sirah and Tabaqat sources."
+    },
+    {
+      "sourceId": "ibn-sad-tabaqat",
+      "section": "Ibn Sa'd, Tabaqat — Biography of Khadijah section (verify)",
+      "reliabilityNote": "Provides additional biographical reports."
+    }
+  ]
+}

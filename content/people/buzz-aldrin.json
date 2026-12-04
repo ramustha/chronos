@@ -1,0 +1,39 @@
+{
+  "id": "buzz-aldrin",
+  "name": "Buzz Aldrin",
+  "lifespan": {
+    "en": "b. 1930",
+    "id": "lahir 1930"
+  },
+  "role": {
+    "en": "Apollo 11 Lunar Module Pilot",
+    "id": "Pilot Modul Bulan Apollo 11"
+  },
+  "bio": {
+    "en": "MIT-trained orbital rendezvous specialist and NASA astronaut who landed aboard Eagle with Neil Armstrong and became the second person to walk on the Moon.",
+    "id": "Spesialis manuver orbit dan astronaut NASA yang mendarat bersama Neil Armstrong dan menjadi manusia kedua yang berjalan di Bulan."
+  },
+  "relations": [
+    {
+      "personId": "neil-armstrong",
+      "relation": {
+        "en": "Apollo 11 Commander",
+        "id": "Apollo 11 Commander"
+      }
+    },
+    {
+      "personId": "michael-collins",
+      "relation": {
+        "en": "Crewmate",
+        "id": "Crewmate"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "nasa-archives",
+      "section": "NASA Apollo 11 Mission Overview",
+      "url": "https://www.nasa.gov/mission/apollo-11/"
+    }
+  ]
+}

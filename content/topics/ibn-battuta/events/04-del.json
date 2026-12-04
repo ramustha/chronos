@@ -1,0 +1,42 @@
+{
+  "id": "del",
+  "year": 1334,
+  "placeId": "delhi",
+  "peopleIds": [
+    "ibn-battuta",
+    "muhammad-bin-tughluq"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 1334–1341 CE (approximate)",
+      "title": "Qadi in the Delhi Sultanate",
+      "summary": "After traveling through East Africa, Anatolia, and Central Asia, Ibn Battuta reached India and served for several years as a Maliki judge (qadi) under Sultan Muhammad bin Tughluq before being appointed envoy to Yuan China.",
+      "disputed": null,
+      "historiographyNote": "One of the richest contemporary outsider accounts of the Tughluq court."
+    },
+    "id": {
+      "displayDate": "sek. 1334–1341 M (perkiraan)",
+      "title": "Qadi di Kesultanan Delhi",
+      "summary": "Setelah melintasi Afrika Timur, Anatolia, dan Asia Tengah, Ibnu Batutah tiba di India dan mengabdi bertahun-tahun sebagai hakim (qadi) Mazhab Maliki di bawah Sultan Muhammad bin Tughluq sebelum diutus ke Tiongkok Dinasti Yuan.",
+      "disputed": null,
+      "historiographyNote": "Salah satu catatan luar terkaya tentang istana Tughluq pada masanya."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "ibn-battuta-rihla",
+      "section": "Ibn Battuta, The Rihla — India & Delhi Sultanate volumes",
+      "reliabilityNote": "Broadly corroborated by Indo-Persian chronicles such as Barani."
+    },
+    {
+      "sourceId": "ross-dunn-ibn-battuta",
+      "section": "Ross E. Dunn, The Adventures of Ibn Battuta",
+      "reliabilityNote": "Standard modern academic synthesis."
+    }
+  ],
+  "storyFiles": {
+    "en": "04-del.en.md",
+    "id": "04-del.id.md"
+  }
+}

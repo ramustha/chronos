@@ -1,0 +1,52 @@
+{
+  "id": "bad",
+  "year": 624,
+  "placeId": "badr",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "abu-bakr",
+    "umar-ibn-al-khattab",
+    "ali-ibn-abi-talib",
+    "hamzah-ibn-abd-al-muttalib",
+    "abu-jahl"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "c. March 624 CE (Ramadan 2 AH, approximate)",
+      "title": "Battle of Badr",
+      "summary": "The first major armed confrontation between the Medinan community and a much larger Meccan Quraysh force at the wells of Badr, resulting in a decisive Medinan victory.",
+      "disputed": null,
+      "historiographyNote": "Directly named in the Qur'an and universally corroborated across all early historical layers."
+    },
+    "id": {
+      "displayDate": "sek. Maret 624 M (Ramadan 2 H, perkiraan)",
+      "title": "Perang Badar",
+      "summary": "Konfrontasi bersenjata besar pertama antara komunitas Madinah dan pasukan Quraisy Makkah yang jauh lebih besar di sumur-sumur Badar, berakhir dengan kemenangan telak pihak Madinah.",
+      "disputed": null,
+      "historiographyNote": "Disebutkan langsung dalam Al-Qur'an dan didukung luas lintas seluruh lapisan sumber sejarah awal."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "quran",
+      "section": "Qur'an, Surah Al 'Imran & Surah al-Anfal (explicit mention of Badr; verify)",
+      "url": "https://quran.com/8",
+      "reliabilityNote": "Explicit contemporary reference to Badr."
+    },
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari & Sahih Muslim — Book of Maghazi (Military Expeditions), Badr (verify)",
+      "reliabilityNote": "Extensive eyewitness-attributed narrations."
+    },
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham, Sirah — Battle of Badr section (verify)",
+      "reliabilityNote": "Includes lists of participants and narrative details."
+    }
+  ],
+  "storyFiles": {
+    "en": "16-bad.en.md",
+    "id": "16-bad.id.md"
+  }
+}

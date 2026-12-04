@@ -1,0 +1,1368 @@
+{
+  "muhammad-sirah": {
+    "title": "Kehidupan Nabi Muhammad ﷺ",
+    "subtitle": "Linimasa geografis interaktif Sirah — Makkah, Madinah & Jazirah Arab",
+    "category": "Biografi Klasik",
+    "eraLabel": "sek. 570–632 M",
+    "dateNote": "Tanggal merupakan perkiraan konversi antara kalender Hijriah dan Masehi.",
+    "disclaimer": "Tingkat keyakinan ini bersifat editorial untuk eksplorasi purwarupa, bukan putusan ilmiah atau keagamaan. Rujukan sumber hanya mencantumkan karya dan bagian umumnya serta perlu ditinjau oleh ahli yang berkompeten sebelum dirilis ke publik.",
+    "chapters": [
+      {
+        "id": "ch-early",
+        "title": "Masa Muda di Makkah",
+        "subtitle": "Masa yatim, pengasuhan, pernikahan, dan ketokohan di tengah Quraisy",
+        "startYear": 570,
+        "endYear": 609
+      },
+      {
+        "id": "ch-revelation",
+        "title": "Wahyu & Tekanan di Makkah",
+        "subtitle": "Gua Hira, dakwah terbuka, suaka ke Habasyah, dan Tahun Kesedihan",
+        "startYear": 610,
+        "endYear": 621
+      },
+      {
+        "id": "ch-medina",
+        "title": "Hijrah & Pertahanan Madinah",
+        "subtitle": "Membangun masyarakat Madinah melewati Badar, Uhud, dan Khandaq",
+        "startYear": 622,
+        "endYear": 627
+      },
+      {
+        "id": "ch-return",
+        "title": "Diplomasi, Fathu Makkah & Wada'",
+        "subtitle": "Hudaibiyah, pembebasan Makkah, Haji Perpisahan, dan wafat di Madinah",
+        "startYear": 628,
+        "endYear": 632
+      }
+    ],
+    "confidenceLevels": [
+      {
+        "level": 0,
+        "label": "Terkonfirmasi kuat",
+        "description": "Didukung luas lintas berbagai sumber awal Islam dan diterima secara umum dalam kajian sejarah."
+      },
+      {
+        "level": 1,
+        "label": "Riwayat tradisional",
+        "description": "Terekam dalam tradisi Sirah, Tabaqat, dan Hadis klasik; penanggalan pasti atau rincian kisah dapat bervariasi antar riwayat."
+      },
+      {
+        "level": 2,
+        "label": "Diperdebatkan",
+        "description": "Penanggalan, kesatuan naskah, atau rincian historisnya diperdebatkan di kalangan ulama klasik maupun historiografi akademik modern."
+      }
+    ],
+    "links": {
+      "pre->hir": {
+        "label": "berlandaskan pada",
+        "note": "Dakwah terbuka di Makkah berakar langsung dari wahyu-wahyu awal yang dimulai di Gua Hira."
+      },
+      "sor->hij": {
+        "label": "tekanan memicu",
+        "note": "Wafatnya Khadijah dan Abu Thalib serta penolakan di Ta'if mendorong pencarian dukungan ke Yatsrib hingga terjadinya Hijrah."
+      },
+      "bad->uhu": {
+        "label": "balasan atas",
+        "note": "Quraisy melancarkan kampanye Uhud secara langsung untuk membalas kekalahan dan jatuhnya tokoh mereka di Badar."
+      },
+      "hud->mec": {
+        "label": "gencatan dilanggar, memicu",
+        "note": "Pelanggaran gencatan Hudaibiyah terhadap Bani Khuza'ah memicu pergerakan pasukan Madinah menuju Pembebasan Makkah."
+      }
+    },
+    "events": {
+      "bir": {
+        "displayDate": "sek. 570 M (Tahun Gajah, perkiraan)",
+        "title": "Kelahiran Nabi Muhammad ﷺ",
+        "place": "Makkah",
+        "summary": "Lahir di Makkah dari Aminah bint Wahb dan Abdullah ibn Abd al-Muttalib (yang wafat sebelum atau sesaat setelah kelahirannya) di klan Bani Hasyim dari suku Quraisy.",
+        "disputed": null,
+        "historiographyNote": "Sumber klasik umumnya mengaitkan kelahiran ini dengan Tahun Gajah (lazim diperkirakan sekitar 570 M), meski sebagian sejarawan modern mencatat ketidakpastian sinkronisasi kronologi Makkah pra-Islam.",
+        "longStory": [
+          "Pada akhir abad ke-6 M, Makkah merupakan kota suci yang berpusat di Ka'bah sekaligus simpul jalur kafilah dagang antara Yaman dan Syam. Nabi Muhammad ﷺ lahir dalam keluarga Bani Hasyim, klan terhormat dari suku Quraisy.",
+          "Karena ayahandanya Abdullah wafat sebelum atau tak lama setelah kelahiran, kakeknya Abd al-Muttalib mengambil peran penting dalam menamai dan menjaga beliau bersama ibunda Aminah."
+        ]
+      },
+      "inf": {
+        "displayDate": "sek. 571–575 M (perkiraan)",
+        "title": "Masa Kecil Bersama Bani Sa'd",
+        "place": "Wilayah Bani Sa'd (dekat Ta'if)",
+        "summary": "Mengikuti tradisi keluarga Makkah bagi bayi, Muhammad ﷺ kecil diasuh oleh ibu susu Halimah al-Sa'diyyah di dataran tinggi pedalaman Bani Sa'd.",
+        "disputed": null,
+        "historiographyNote": "Koordinat menunjukkan perkiraan wilayah tenggara Makkah yang dikaitkan dengan Bani Sa'd, bukan satu situs arkeologi tunggal."
+      },
+      "abw": {
+        "displayDate": "sek. 576 M (perkiraan)",
+        "title": "Wafatnya Ibunda Aminah",
+        "place": "al-Abwa'",
+        "summary": "Dalam perjalanan pulang setelah mengunjungi kerabat di Yatsrib (kelak Madinah), Aminah bint Wahb jatuh sakit dan wafat di al-Abwa', meninggalkan Muhammad ﷺ yatim piatu pada usia sekitar enam tahun.",
+        "disputed": null,
+        "historiographyNote": null
+      },
+      "abd": {
+        "displayDate": "sek. 578 M (perkiraan)",
+        "title": "Kakek Wafat; Dalam Asuhan Abu Thalib",
+        "place": "Makkah",
+        "summary": "Setelah kakeknya Abd al-Muttalib wafat, pengasuhan beralih kepada pamannya Abu Thalib, pemimpin Bani Hasyim, yang membesarkan dan melindunginya.",
+        "disputed": null,
+        "historiographyNote": null
+      },
+      "bah": {
+        "displayDate": "sek. 582 M (perkiraan)",
+        "title": "Kafilah Syam & Kisah Bahira",
+        "place": "Busra (Suriah)",
+        "summary": "Riwayat tradisional mengisahkan Muhammad ﷺ muda menyertai Abu Thalib dalam kafilah dagang ke Syam, di mana seorang rahib Kristen bernama Bahira di Busra mengenali tanda-tanda kenabian.",
+        "disputed": "Historisitas dan rincian kisahnya diperdebatkan baik dalam kritik sanad hadis klasik maupun historiografi akademik modern.",
+        "historiographyNote": "Meski terekam dalam Ibn Ishaq, al-Tabari, dan al-Tirmidhi, beberapa kritikus hadis klasik menyoroti rantai periwayatan dan rincian anakronistik dalam sebagian versi, sementara sejarawan modern sering melihatnya sebagai motif sastra pengenalan kenabian."
+      },
+      "kha": {
+        "displayDate": "sek. 595 M (perkiraan)",
+        "title": "Pernikahan dengan Khadijah",
+        "place": "Makkah",
+        "summary": "Setelah mengelola kafilah dagang milik saudagar terpandang Makkah Khadijah bint Khuwaylid, Muhammad ﷺ menikahinya. Khadijah menjadi pendamping terdekat sekaligus pendukung pertamanya.",
+        "disputed": null,
+        "historiographyNote": "Pernikahan ini disepakati luas dalam sumber tradisional, meskipun laporan mengenai usia pasti Khadijah saat menikah bervariasi dalam teks klasik."
+      },
+      "bla": {
+        "displayDate": "sek. 605 M (perkiraan)",
+        "title": "Pemugaran Ka'bah & Peletakan Hajar Aswad",
+        "place": "Makkah",
+        "summary": "Ketika Quraisy memugar Ka'bah dan berselisih soal klan mana yang berhak meletakkan Hajar Aswad, Muhammad ﷺ—yang dikenal sebagai al-Amin (Terpercaya)—mengusulkan meletakkannya di atas sehelai kain yang diangkat bersama oleh wakil tiap klan.",
+        "disputed": null,
+        "historiographyNote": null
+      },
+      "hir": {
+        "displayDate": "sek. 610 M (Ramadan, perkiraan)",
+        "title": "Wahyu Pertama di Gua Hira",
+        "place": "Jabal al-Nur (Gua Hira), Makkah",
+        "summary": "Saat berkhalwat di Gua Hira di Jabal al-Nur, Muhammad ﷺ menerima wahyu Al-Qur'an pertama (yang dalam tradisi dikaitkan dengan ayat-ayat awal Surah al-'Alaq), lalu ditenangkan oleh Khadijah dan sepupunya Waraqah ibn Nawfal.",
+        "disputed": null,
+        "historiographyNote": "Kemunculan dakwah Al-Qur'an sekitar 610 M merupakan titik fondasional baik dalam tradisi Islam maupun kajian sejarah modern.",
+        "longStory": [
+          "Pada tahun-tahun menjelang sek. 610 M, Muhammad ﷺ kerap menyepi dari hiruk-pikuk niaga Makkah untuk berkhalwat di Gua Hira di puncak Jabal al-Nur, merenungkan keadaan moral masyarakat dan ketauhidan.",
+          "Riwayat tradisional menggambarkan rasa gentar beliau saat menerima wahyu pertama lalu pulang kepada Khadijah, yang menenangkannya dan mengajaknya menemui sepupunya Waraqah ibn Nawfal—seorang cendekiawan yang mengenal kitab-kitab terdahulu—yang menguatkan tanda kenabian tersebut."
+        ]
+      },
+      "pre": {
+        "displayDate": "sek. 613 M (perkiraan)",
+        "title": "Awal Dakwah Terang-terangan",
+        "place": "Makkah",
+        "summary": "Setelah masa dakwah terbatas di kalangan keluarga dan sahabat dekat, Muhammad ﷺ mulai menyampaikan seruan tauhid dan tanggung jawab sosial secara terbuka di Makkah, memicu penentangan dari para pemuka Quraisy.",
+        "disputed": null,
+        "historiographyNote": "Tahun pasti peralihan dari fase sembunyi-sembunyi ke terbuka (umumnya tiga tahun setelah 610 M) bersifat perkiraan.",
+        "longStory": [
+          "Selama sekitar tiga tahun awal, dakwah disampaikan secara terbatas kepada keluarga dan sahabat terdekat—termasuk Khadijah, Ali, Zayd ibn Harithah, dan Abu Bakar. Dakwah terbuka kemudian menggugah tatanan ekonomi berhala dan hierarki klan di Makkah.",
+          "Perlindungan klan di bawah Abu Thalib menjaga keselamatan pribadi Nabi ﷺ, sementara para pengikut lemah tanpa pelindung suku menghadapi tekanan sosial dan fisik yang berat."
+        ]
+      },
+      "aby": {
+        "displayDate": "sek. 615 M (perkiraan)",
+        "title": "Hijrah ke Habasyah (Abyssinia)",
+        "place": "Aksum (Habasyah)",
+        "summary": "Menghadapi penganiayaan yang meningkat di Makkah, sekelompok Muslim awal mencari suaka menyeberangi Laut Merah ke Kerajaan Kristen Aksum, tempat Raja Najasyi (Negus) memberi mereka perlindungan.",
+        "disputed": null,
+        "historiographyNote": "Sumber klasik menyebut dua gelombang hijrah; sejarawan modern mencatat hubungan maritim Aksum–Hijaz selaras dengan sejarah Laut Merah akhir zaman kuno.",
+        "longStory": [
+          "Melihat tekanan yang kian keras, Nabi ﷺ menganjurkan sebagian pengikutnya menyeberangi Laut Merah menuju Kerajaan Aksum (Habasyah), seraya menyebut rajanya (Najasyi) sebagai penguasa adil yang tidak menzalimi siapa pun.",
+          "Ketika utusan Quraisy meminta mereka dipulangkan, Ja'far ibn Abi Thalib menjelaskan ajaran Islam dan membacakan bagian dari Surah Maryam di hadapan istana, sehingga mereka tetap memperoleh suaka."
+        ]
+      },
+      "boy": {
+        "displayDate": "sek. 616–619 M (perkiraan)",
+        "title": "Pemboikotan Bani Hasyim",
+        "place": "Makkah",
+        "summary": "Klan-klan Quraisy yang menentang memberlakukan boikot sosial dan dagang terhadap Bani Hasyim dan Bani al-Muttalib untuk menekan Abu Thalib agar mencabut perlindungan bagi Muhammad ﷺ, mengisolasi mereka di sebuah lembah Makkah selama sekitar dua hingga tiga tahun.",
+        "disputed": null,
+        "historiographyNote": "Laporan klasik sedikit berbeda mengenai durasi tepat dan tingkat ketatnya embargo."
+      },
+      "sor": {
+        "displayDate": "sek. 619 M (perkiraan)",
+        "title": "Tahun Kesedihan & Perjalanan ke Ta'if",
+        "place": "Ta'if",
+        "summary": "Menyusul wafatnya Khadijah dan Abu Thalib, hilangnya perlindungan klan membuat situasi di Makkah kian berbahaya. Muhammad ﷺ pergi ke Ta'if mencari sekutu dan perlindungan, namun ditolak para pemuka setempat.",
+        "disputed": null,
+        "historiographyNote": "Menandai krisis penting yang mendorong upaya menjalin dukungan suku-suku di luar Makkah, termasuk para peziarah dari Yatsrib.",
+        "longStory": [
+          "Dalam rentang waktu yang berdekatan sekitar 619 M, Nabi ﷺ kehilangan Khadijah—pendukung emosional dan material terdekatnya—serta Abu Thalib, pemimpin klan yang selama ini membentenginya dari serangan langsung pemuka Quraisy.",
+          "Perjalanan ke Ta'if untuk mencari perlindungan baru berakhir dengan penolakan keras. Sekembalinya ke Makkah di bawah jaminan sementara al-Mut'im ibn Adi, beliau mulai menemui para peziarah dari luar Makkah yang kelak membuka jalan menuju Yatsrib."
+        ]
+      },
+      "isr": {
+        "displayDate": "sek. 621 M (tanggal diperdebatkan; perkiraan)",
+        "title": "Isra' dan Mi'raj",
+        "place": "Yerusalem",
+        "summary": "Tradisi Islam mengisahkan perjalanan malam mukjizat (Isra') dari Makkah ke Masjid al-Aqsa di Yerusalem serta kenaikan ke langit (Mi'raj), tempat kewajiban salat lima waktu ditetapkan.",
+        "disputed": "Tahun dan bulan pasti serta apakah perjalanan berlangsung secara jasmani atau ruhani diperdebatkan bahkan di kalangan ulama klasik; sejarawan modern memandangnya terutama sebagai peristiwa teologis-keagamaan yang fondasional.",
+        "historiographyNote": "Ulama klasik menempatkan peristiwa ini antara 1 hingga 5 tahun sebelum Hijrah (paling umum sek. 620–621 M). Surah al-Isra' dibuka dengan ayat tentang perjalanan malam dari Masjidil Haram ke Masjidil Aqsa."
+      },
+      "hij": {
+        "displayDate": "sek. September 622 M (1 H, perkiraan)",
+        "title": "Hijrah ke Madinah",
+        "place": "Madinah (Yatsrib)",
+        "summary": "Atas undangan suku Aus dan Khazraj di Yatsrib setelah Baiat al-Aqabah, Muhammad ﷺ dan Abu Bakar berhijrah dari Makkah ke Yatsrib (kemudian Madinah), menandai Tahun 1 kalender Hijriah.",
+        "disputed": null,
+        "historiographyNote": "Diterima secara universal sebagai patokan kronologis yang kokoh dalam historiografi Islam maupun sekuler.",
+        "longStory": [
+          "Menyusul dua perjanjian di al-Aqabah bersama delegasi suku Aus dan Khazraj dari Yatsrib—yang membutuhkan penengah adil untuk mengakhiri konflik antarsuku—kaum Muslim berangsur hijrah ke utara dalam kelompok-kelompok kecil.",
+          "Nabi ﷺ dan Abu Bakar berangkat paling akhir, sempat berlindung di Gua Tsur sebelum menyusuri jalur pesisir menuju Quba' dan Madinah. Hijrah mengubah komunitas kecil yang teraniaya menjadi masyarakat sipil terorganisasi dan menjadi Tahun 1 kalender Hijriah."
+        ]
+      },
+      "con": {
+        "displayDate": "sek. 622–623 M (1–2 H, perkiraan)",
+        "title": "Piagam Madinah (Sahifat al-Madinah)",
+        "place": "Madinah (Yatsrib)",
+        "summary": "Kesepakatan yang menetapkan pertahanan bersama, arbitrase hukum, serta hak dan kewajiban komunal antara kaum Muhajirin, Anshar, dan suku-suku sekutu di Madinah sebagai satu komunitas politik (ummah).",
+        "disputed": "Meski diakui luas oleh sejarawan modern sebagai dokumen awal yang otentik, para peneliti memperdebatkan tanggal pastinya dan apakah teks yang tersisa disusun sekaligus atau gabungan beberapa perjanjian bertahap.",
+        "historiographyNote": "Menonjol dalam historiografi modern karena bahkan sejarawan kritis (seperti Wellhausen, Watt, Serjeant, dan Lecker) umumnya memandang gaya bahasanya yang arkais benar-benar berasal dari masa Nabi ﷺ, meski berbeda pendapat soal kesatuan dokumennya.",
+        "longStory": [
+          "Setibanya di Madinah, Nabi ﷺ mempersaudarakan kaum Muhajirin dan Anshar serta merumuskan aturan pertahanan bersama dan kewajiban hukum di antara beragam klan di kota tersebut.",
+          "Naskah yang tersimpan memuat prinsip pembelaan kota secara kolektif, solidaritas diyat, kebebasan beragama bagi komunitas sekutu, dan rujukan penyelesaian sengketa kepada arbitrase Nabi ﷺ."
+        ]
+      },
+      "bad": {
+        "displayDate": "sek. Maret 624 M (Ramadan 2 H, perkiraan)",
+        "title": "Perang Badar",
+        "place": "Badar",
+        "summary": "Konfrontasi bersenjata besar pertama antara komunitas Madinah dan pasukan Quraisy Makkah yang jauh lebih besar di sumur-sumur Badar, berakhir dengan kemenangan telak pihak Madinah.",
+        "disputed": null,
+        "historiographyNote": "Disebutkan langsung dalam Al-Qur'an dan didukung luas lintas seluruh lapisan sumber sejarah awal.",
+        "longStory": [
+          "Saat mencegat kafilah dagang besar Makkah pimpinan Abu Sufyan guna menuntut ganti rugi harta Muhajirin yang disita, sekitar 300 pasukan Madinah berhadapan langsung dengan bala bantuan sekitar 1.000 pasukan Quraisy di sumur-sumur Badar.",
+          "Meski kalah jumlah, penempatan posisi strategis di sekitar sumber air dan disiplin tinggi menghasilkan kemenangan telak bagi Madinah yang mengubah peta politik Jazirah Arab."
+        ]
+      },
+      "uhu": {
+        "displayDate": "sek. Maret 625 M (Syawal 3 H, perkiraan)",
+        "title": "Perang Uhud",
+        "place": "Gunung Uhud, Madinah",
+        "summary": "Pasukan Makkah bergerak ke utara membalas kekalahan Badar. Setelah keunggulan awal Madinah, pasukan pemanah meninggalkan bukit sehingga kavaleri Makkah menyerang dari belakang; Hamzah gugur dan Nabi ﷺ terluka, namun Makkah gagal merebut Madinah.",
+        "disputed": null,
+        "historiographyNote": "Direfleksikan langsung dalam Surah Ali 'Imran dan diperkuat oleh biografi awal serta hadis.",
+        "longStory": [
+          "Setahun setelah Badar, Quraisy mengerahkan sekitar 3.000 pasukan ke Gunung Uhud di utara Madinah. Nabi ﷺ menempatkan pasukan pemanah di sebuah bukit strategis untuk melindungi sisi belakang barisan.",
+          "Ketika kemenangan tampak di depan mata, sebagian besar pemanah turun meninggalkan posisi sehingga kavaleri Khalid ibn al-Walid menyerang dari belakang; Hamzah gugur dan banyak sahabat terluka. Meski terpukul berat, pasukan Quraisy mundur tanpa memasuki Madinah."
+        ]
+      },
+      "tre": {
+        "displayDate": "sek. April 627 M (Syawal 5 H, perkiraan)",
+        "title": "Perang Khandaq (Parit / al-Ahzab)",
+        "place": "Madinah (Yatsrib)",
+        "summary": "Ketika koalisi Quraisy dan suku-suku sekutu mengepung Madinah, kaum Muslim menggali parit pertahanan di sisi utara—dalam tradisi atas usul Salman al-Farisi—yang melumpuhkan kavaleri musuh hingga pengepungan bubar.",
+        "disputed": null,
+        "historiographyNote": "Pengepungan pasukan bersekutu (al-Ahzab) dirujuk langsung dalam Al-Qur'an.",
+        "longStory": [
+          "Quraisy membentuk koalisi luas lintas suku (al-Ahzab) berjumlah sekitar 10.000 orang untuk mengakhiri kekuatan Madinah. Memanfaatkan medan lava vulkanik di tiga sisi kota, penduduk Madinah menggali parit lebar di dataran terbuka sebelah utara.",
+          "Kavaleri koalisi yang tak terbiasa menghadapi parit tertahan berminggu-minggu di tengah angin kencang dan menipisnya perbekalan hingga koalisi bubar—menandai serangan ofensif terakhir Quraisy terhadap Madinah."
+        ]
+      },
+      "hud": {
+        "displayDate": "sek. Maret 628 M (Dzulqa'dah 6 H, perkiraan)",
+        "title": "Perjanjian Hudaibiyah",
+        "place": "al-Hudaibiyah",
+        "summary": "Saat terhalang memasuki Makkah untuk umrah, Muhammad ﷺ menyepakati gencatan senjata sepuluh tahun dengan utusan Quraisy Suhayl ibn Amr. Meski awalnya terasa berat bagi sebagian sahabat, perjanjian ini membuka diplomasi damai dan perluasan pesat di Jazirah Arab.",
+        "disputed": null,
+        "historiographyNote": "Dipandang luas oleh sejarawan klasik dan modern sebagai titik balik diplomatik yang menentukan.",
+        "longStory": [
+          "Memimpin sekitar 1.400 jamaah tanpa senjata menuju Makkah untuk umrah, Nabi ﷺ berhenti di al-Hudaibiyah saat kavaleri Quraisy menghadang. Setelah perundingan alot dan Bai'at al-Ridwan di bawah pohon, disepakati gencatan senjata sepuluh tahun.",
+          "Walau syarat awalnya tampak berat—termasuk menunda umrah setahun—perjanjian ini secara resmi mengakui kedudukan politik Madinah secara setara dan membuka ruang dakwah serta aliansi damai di seluruh Jazirah Arab."
+        ]
+      },
+      "mec": {
+        "displayDate": "sek. Januari 630 M (Ramadan 8 H, perkiraan)",
+        "title": "Pembebasan Makkah (Fathu Makkah)",
+        "place": "Makkah",
+        "summary": "Setelah sekutu Quraisy melanggar gencatan Hudaibiyah dengan menyerang Bani Khuza'ah yang bersekutu dengan Madinah, Muhammad ﷺ bergerak menuju Makkah dengan pasukan besar. Kota menyerah hampir tanpa pertumpahan darah, berhala di Ka'bah disingkirkan, dan amnesti umum diumumkan.",
+        "disputed": null,
+        "historiographyNote": "Titik balik besar yang terkonfirmasi kuat dalam sejarah Jazirah Arab.",
+        "longStory": [
+          "Kurang dari dua tahun setelah Hudaibiyah, Bani Bakr yang bersekutu dengan Quraisy menyerang Bani Khuza'ah sekutu Madinah dengan dukungan sebagian tokoh Makkah, sehingga gencatan batal. Nabi ﷺ bergerak dengan sekitar 10.000 pasukan dan memasuki Makkah dari empat penjuru.",
+          "Perlawanan sangat minim; setelah membersihkan berhala di Ka'bah, Nabi ﷺ mengumumkan amnesti umum bagi penduduk Makkah—langkah rekonsiliasi besar yang mempercepat penyatuan suku-suku Arab dengan Madinah."
+        ]
+      },
+      "tab": {
+        "displayDate": "sek. Oktober–Desember 630 M (Rajab–Ramadan 9 H, perkiraan)",
+        "title": "Ekspedisi Tabuk",
+        "place": "Tabuk",
+        "summary": "Mendengar kabar mobilisasi pasukan sekutu Bizantium di perbatasan Syam, Muhammad ﷺ memimpin ekspedisi terbesarnya ke utara menuju Tabuk di tengah terik musim panas. Tidak terjadi pertempuran, dan sejumlah kota utara menjalin perjanjian dengan Madinah.",
+        "disputed": null,
+        "historiographyNote": "Dirujuk dalam Surah al-Tawbah dan menandai jangkauan kekuasaan Madinah ke utara."
+      },
+      "far": {
+        "displayDate": "sek. Maret 632 M (Dzulhijjah 10 H, perkiraan)",
+        "title": "Haji Wada' (Haji Perpisahan)",
+        "place": "Padang Arafah, dekat Makkah",
+        "summary": "Muhammad ﷺ menunaikan satu-satunya ibadah haji lengkap setelah Hijrah bersama puluhan ribu jamaah, menyampaikan Khutbah Wada' di Arafah yang menegaskan kesucian jiwa dan harta, kesetaraan manusia, serta kewajiban sosial.",
+        "disputed": null,
+        "historiographyNote": "Redaksi rinci Khutbah Wada' sedikit bervariasi antar riwayat awal, meski latar dan tema utamanya terkonfirmasi luas.",
+        "longStory": [
+          "Pada 10 H (sek. 632 M), Nabi ﷺ menunaikan satu-satunya ibadah haji lengkap pasca-Hijrah, mengajarkan manasik secara langsung di hadapan puluhan ribu jamaah di Padang Arafah.",
+          "Khutbah Wada' menegaskan kesucian jiwa dan harta, penghapusan dendam darah dan riba jahiliah, hak timbal balik suami-istri, serta kesetaraan manusia melampaui suku maupun keturunan."
+        ]
+      },
+      "dea": {
+        "displayDate": "sek. Juni 632 M (Rabi'ul Awwal 11 H, perkiraan)",
+        "title": "Wafatnya Nabi Muhammad ﷺ di Madinah",
+        "place": "Madinah (Yatsrib)",
+        "summary": "Setelah sakit singkat di Madinah, Nabi Muhammad ﷺ wafat di kamar Aisyah bint Abi Bakr dan dimakamkan di tempat tersebut, di dalam kawasan Masjid Nabawi.",
+        "disputed": null,
+        "historiographyNote": "Tercatat kokoh dalam sumber Islam maupun kronik eksternal abad ke-7 yang hampir sezaman.",
+        "longStory": [
+          "Sekitar tiga bulan seusai Haji Wada', Nabi ﷺ jatuh sakit di Madinah dan meminta dirawat di kamar Aisyah yang berdampingan dengan masjid, sembari menunjuk Abu Bakar mengimami salat berjamaah.",
+          "Saat beliau wafat pada Rabi'ul Awwal 11 H (sek. Juni 632 M), Abu Bakar menenangkan kaum Muslim yang terpukul dengan mengingatkan prinsip Al-Qur'an tentang kefanaan manusia dan keteguhan iman."
+        ]
+      }
+    },
+    "people": {
+      "Muhammad ﷺ": {
+        "role": "Nabi & Rasul Terakhir dalam Islam",
+        "lifespan": "sek. 570–632 M",
+        "bio": "Lahir di Makkah dari klan Bani Hasyim suku Quraisy, Muhammad ﷺ dikenal jujur (al-Amin) sebelum menerima wahyu Al-Qur'an pertama sekitar 610 M. Setelah bertahun-tahun menghadapi penentangan di Makkah, beliau hijrah ke Madinah pada 622 M dan membangun masyarakat yang mengubah sejarah Jazirah Arab dan dunia.",
+        "relations": [
+          {
+            "name": "Khadijah bint Khuwaylid",
+            "relation": "Istri pertama"
+          },
+          {
+            "name": "Abu Talib",
+            "relation": "Paman & pelindung"
+          },
+          {
+            "name": "Abu Bakr",
+            "relation": "Sahabat terdekat"
+          },
+          {
+            "name": "Ali ibn Abi Talib",
+            "relation": "Sepupu & menantu"
+          },
+          {
+            "name": "Aishah bint Abi Bakr",
+            "relation": "Istri"
+          },
+          {
+            "name": "Fatimah bint Muhammad",
+            "relation": "Putri"
+          }
+        ]
+      },
+      "Aminah bint Wahb": {
+        "role": "Ibunda Nabi Muhammad ﷺ",
+        "lifespan": "wafat sek. 576 M (perkiraan)",
+        "bio": "Putri Wahb ibn Abd Manaf dari klan Bani Zuhrah Quraisy sekaligus istri Abdullah ibn Abd al-Muttalib. Setelah Abdullah wafat sebelum atau sesaat setelah kelahiran putranya, beliau mengasuh Muhammad ﷺ hingga wafat di al-Abwa' sepulang mengunjungi kerabat di Yatsrib.",
+        "relations": [
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Putra"
+          },
+          {
+            "name": "Abd al-Muttalib",
+            "relation": "Mertua"
+          },
+          {
+            "name": "Umm Ayman",
+            "relation": "Pengasuh rumah tangga"
+          }
+        ]
+      },
+      "Abd al-Muttalib": {
+        "role": "Kakek Nabi ﷺ & Tetua Quraisy",
+        "lifespan": "sek. 497–578 M (perkiraan)",
+        "bio": "Pemimpin terpandang Bani Hasyim dan pemelihara sumur Zamzam di Makkah. Menyusul wafatnya Abdullah dan Aminah, ia merawat cucunya Muhammad ﷺ dengan penuh kasih hingga wafat sekitar 578 M lalu menitipkannya kepada Abu Thalib.",
+        "relations": [
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Cucu"
+          },
+          {
+            "name": "Abu Talib",
+            "relation": "Putra"
+          },
+          {
+            "name": "Hamzah ibn Abd al-Muttalib",
+            "relation": "Putra"
+          },
+          {
+            "name": "Abu Lahab",
+            "relation": "Putra"
+          }
+        ]
+      },
+      "Halimah al-Sa'diyyah": {
+        "role": "Ibu Susu dari Bani Sa'd",
+        "lifespan": "Abad ke-6–7 M",
+        "bio": "Perempuan dari suku Bani Sa'd di dataran tinggi yang menyusui dan membesarkan Muhammad ﷺ pada masa kanak-kanak awalnya. Biografi klasik mencatat penghormatan mendalam yang terus ditunjukkan Nabi ﷺ kepada beliau dan keluarganya.",
+        "relations": [
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Anak susuan"
+          },
+          {
+            "name": "Aminah bint Wahb",
+            "relation": "Ibu kandung anak susuan"
+          }
+        ]
+      },
+      "Umm Ayman": {
+        "role": "Pengasuh Masa Kecil & Sahabat Awal (Barakah)",
+        "lifespan": "wafat sek. 645 M (perkiraan)",
+        "bio": "Pengasuh asal Habasyah bernama Barakah yang mendampingi keluarga Abdullah dan Aminah, membawa pulang Muhammad ﷺ kecil dari al-Abwa' ke Makkah, dan dihormati bak ibu kedua sepanjang hidup Nabi ﷺ. Kelak menikah dengan Zayd ibn Harithah.",
+        "relations": [
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Pengasuh sejak kecil"
+          },
+          {
+            "name": "Aminah bint Wahb",
+            "relation": "Pendamping keluarga"
+          },
+          {
+            "name": "Zayd ibn Harithah",
+            "relation": "Suami"
+          }
+        ]
+      },
+      "Abu Talib": {
+        "role": "Paman & Pemimpin Klan Bani Hasyim",
+        "lifespan": "sek. 535–619 M (perkiraan)",
+        "bio": "Putra Abd al-Muttalib dan ayah dari Ali serta Ja'far; mengasuh Muhammad ﷺ sejak sek. 578 M. Sebagai pemimpin Bani Hasyim, ia teguh melindungi keponakannya sepanjang penentangan Quraisy dan pemboikotan hingga wafat sekitar 619 M.",
+        "relations": [
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Keponakan & anak asuh"
+          },
+          {
+            "name": "Abd al-Muttalib",
+            "relation": "Ayah"
+          },
+          {
+            "name": "Ali ibn Abi Talib",
+            "relation": "Putra"
+          },
+          {
+            "name": "Ja'far ibn Abi Talib",
+            "relation": "Putra"
+          }
+        ]
+      },
+      "Bahira": {
+        "role": "Rahib Kristen di Busra (Riwayat Tradisional)",
+        "lifespan": "Akhir abad ke-6 M (diperdebatkan)",
+        "bio": "Dalam riwayat Sirah dan kronik klasik, seorang rahib Kristen dekat Busra di Syam yang menjamu kafilah Abu Thalib dan mengenali tanda kenabian pada Muhammad ﷺ muda. Historisitas serta rincian kisah ini diperdebatkan dalam kritik hadis klasik maupun historiografi modern.",
+        "relations": [
+          {
+            "name": "Abu Talib",
+            "relation": "Pemimpin kafilah dalam kisah"
+          },
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Musafir muda dalam kisah"
+          }
+        ]
+      },
+      "Khadijah bint Khuwaylid": {
+        "role": "Istri Pertama & Muslimah Pertama",
+        "lifespan": "sek. 555–619 M (perkiraan)",
+        "bio": "Saudagar terpandang dan mandiri di Makkah yang memercayakan kafilah dagangnya kepada Muhammad ﷺ sebelum menikahinya sekitar 595 M. Beliau menjadi pendukung pertama saat wahyu turun, menenangkan Nabi ﷺ, dan menopang komunitas awal hingga wafatnya pada Tahun Kesedihan.",
+        "relations": [
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Suami"
+          },
+          {
+            "name": "Waraqah ibn Nawfal",
+            "relation": "Sepupu"
+          },
+          {
+            "name": "Fatimah bint Muhammad",
+            "relation": "Putri"
+          },
+          {
+            "name": "Ruqayyah bint Muhammad",
+            "relation": "Putri"
+          }
+        ]
+      },
+      "Quraysh clans": {
+        "role": "Konfederasi Suku Penguasa Makkah",
+        "lifespan": "Abad ke-6–7 M",
+        "bio": "Suku dagang dominan di Makkah dan pemegang urusan Ka'bah, terdiri dari berbagai klan seperti Bani Hasyim, Bani Umayyah, dan Bani Makhzum. Para pemuka mereka semula menentang dakwah tauhid sebelum berdamai saat Pembebasan Makkah 630 M.",
+        "relations": [
+          {
+            "name": "Banu Hashim",
+            "relation": "Salah satu klan"
+          },
+          {
+            "name": "Abu Sufyan",
+            "relation": "Pemuka Quraisy"
+          },
+          {
+            "name": "Abu Jahl",
+            "relation": "Penentang di Makkah"
+          }
+        ]
+      },
+      "Waraqah ibn Nawfal": {
+        "role": "Cendekiawan Tauhid Makkah & Sepupu Khadijah",
+        "lifespan": "wafat sek. 610–611 M (perkiraan)",
+        "bio": "Sepupu Khadijah bint Khuwaylid yang lanjut usia dan mendalami kitab-kitab suci terdahulu di Makkah. Ketika Khadijah mengajak Nabi ﷺ menemuinya seusai wahyu pertama di Gua Hira, Waraqah menguatkan tanda kenabian tersebut sebelum wafat tak lama kemudian.",
+        "relations": [
+          {
+            "name": "Khadijah bint Khuwaylid",
+            "relation": "Sepupu"
+          },
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Ditemui pasca wahyu pertama"
+          }
+        ]
+      },
+      "Abu Bakr": {
+        "role": "Sahabat Terdekat & Khalifah Pertama",
+        "lifespan": "sek. 573–634 M",
+        "bio": "Saudagar Makkah terpandang bergelar al-Siddiq yang termasuk pemeluk Islam paling awal, membebaskan budak Muslim yang disiksa, dan mendampingi Nabi ﷺ dalam perjalanan Hijrah ke Madinah. Ia turut serta di berbagai peristiwa Madinah dan menjadi Khalifah pertama setelah 632 M.",
+        "relations": [
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Sahabat terdekat"
+          },
+          {
+            "name": "Aishah bint Abi Bakr",
+            "relation": "Putri"
+          },
+          {
+            "name": "Umar ibn al-Khattab",
+            "relation": "Rekan seperjuangan"
+          }
+        ]
+      },
+      "Ali ibn Abi Talib": {
+        "role": "Sepupu, Menantu & Khalifah Keempat",
+        "lifespan": "sek. 600–661 M",
+        "bio": "Tumbuh besar di rumah tangga Nabi ﷺ sejak kecil dan menjadi salah satu pemuda pertama yang beriman. Dikenal karena keberanian dan keilmuannya, ia tetap di Makkah pada malam Hijrah untuk mengembalikan barang titipan, berperan besar di Badar, menikahi Fatimah, dan kelak menjadi Khalifah keempat.",
+        "relations": [
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Sepupu & mertua"
+          },
+          {
+            "name": "Abu Talib",
+            "relation": "Ayah"
+          },
+          {
+            "name": "Ja'far ibn Abi Talib",
+            "relation": "Saudara"
+          },
+          {
+            "name": "Fatimah bint Muhammad",
+            "relation": "Istri"
+          }
+        ]
+      },
+      "Abu Lahab": {
+        "role": "Paman & Penentang Keras di Makkah",
+        "lifespan": "wafat sek. 624 M",
+        "bio": "Abd al-Uzza ibn Abd al-Muttalib, paman Nabi ﷺ yang menjadi salah satu penentang paling vokal sejak awal dakwah terbuka di Makkah dan sempat mencabut perlindungan klan Bani Hasyim seusai wafatnya Abu Thalib.",
+        "relations": [
+          {
+            "name": "Abd al-Muttalib",
+            "relation": "Ayah"
+          },
+          {
+            "name": "Abu Talib",
+            "relation": "Saudara"
+          },
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Keponakan"
+          }
+        ]
+      },
+      "Ja'far ibn Abi Talib": {
+        "role": "Sepupu & Juru Bicara di Habasyah",
+        "lifespan": "sek. 589–629 M",
+        "bio": "Kakak Ali dan putra Abu Thalib yang dikenal fasih berbicara serta penyayang fakir miskin. Ia memimpin rombongan pengungsi Muslim di Aksum (Habasyah) dan menjelaskan ajaran Islam di hadapan Raja Najasyi sebelum gugur di Perang Mu'tah.",
+        "relations": [
+          {
+            "name": "Abu Talib",
+            "relation": "Ayah"
+          },
+          {
+            "name": "Ali ibn Abi Talib",
+            "relation": "Adik"
+          },
+          {
+            "name": "al-Najashi (Negus)",
+            "relation": "Raja pelindung di Aksum"
+          }
+        ]
+      },
+      "Uthman ibn Affan": {
+        "role": "Sahabat Utama & Khalifah Ketiga",
+        "lifespan": "sek. 576–656 M",
+        "bio": "Saudagar Bani Umayyah dermawan dan pemeluk awal yang ikut hijrah ke Habasyah bersama istrinya Ruqayyah bint Muhammad, menjadi utusan di Hudaibiyah, dan menopang perbekalan Ekspedisi Tabuk. Sebagai Khalifah ketiga ia memimpin pembukuan mushaf standar Al-Qur'an.",
+        "relations": [
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Sahabat & mertua"
+          },
+          {
+            "name": "Ruqayyah bint Muhammad",
+            "relation": "Istri"
+          }
+        ]
+      },
+      "Ruqayyah bint Muhammad": {
+        "role": "Putri Nabi Muhammad ﷺ",
+        "lifespan": "sek. 601–624 M (perkiraan)",
+        "bio": "Putri Nabi Muhammad ﷺ dan Khadijah bint Khuwaylid yang menikah dengan Utsman ibn Affan. Ia turut dalam dua hijrah—ke Habasyah lalu ke Madinah—dan wafat karena sakit di Madinah bertepatan dengan masa Perang Badar.",
+        "relations": [
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Ayah"
+          },
+          {
+            "name": "Khadijah bint Khuwaylid",
+            "relation": "Ibu"
+          },
+          {
+            "name": "Uthman ibn Affan",
+            "relation": "Suami"
+          }
+        ]
+      },
+      "al-Najashi (Negus)": {
+        "role": "Raja Kristen Kerajaan Aksum (Habasyah)",
+        "lifespan": "Awal abad ke-7 M",
+        "bio": "Penguasa Kerajaan Aksum di Afrika Timur yang memberi suaka aman bagi kaum Muslim awal yang menghindari tekanan Makkah sekitar 615 M dan menolak permintaan ekstradisi utusan Quraisy.",
+        "relations": [
+          {
+            "name": "Ja'far ibn Abi Talib",
+            "relation": "Juru bicara pengungsi"
+          }
+        ]
+      },
+      "Banu Hashim": {
+        "role": "Klan Nabi Muhammad ﷺ dalam Suku Quraisy",
+        "lifespan": "Abad ke-6–7 M",
+        "bio": "Klan Quraisy keturunan Hasyim ibn Abd Manaf. Terikat solidaritas kekerabatan Arab di bawah Abu Thalib, sebagian besar klan ini bertahan melewati pemboikotan sosial-ekonomi di Makkah demi melindungi Muhammad ﷺ.",
+        "relations": [
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Anggota klan"
+          },
+          {
+            "name": "Abu Talib",
+            "relation": "Pemimpin klan"
+          },
+          {
+            "name": "Quraysh clans",
+            "relation": "Suku induk"
+          }
+        ]
+      },
+      "Zayd ibn Harithah": {
+        "role": "Anak Angkat & Sahabat Dekat",
+        "lifespan": "sek. 581–629 M",
+        "bio": "Sahabat yang dimerdekakan dan diangkat anak oleh Nabi ﷺ di Makkah, termasuk pemeluk Islam paling awal sekaligus satu-satunya sahabat yang disebut namanya secara eksplisit dalam Al-Qur'an. Ia menemani Nabi ﷺ dalam perjalanan berat ke Ta'if.",
+        "relations": [
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Sahabat dekat"
+          },
+          {
+            "name": "Umm Ayman",
+            "relation": "Istri"
+          }
+        ]
+      },
+      "Ansar of Yathrib": {
+        "role": "Kaum Penolong Madinah (Suku Aus & Khazraj)",
+        "lifespan": "Abad ke-7 M",
+        "bio": "Penduduk suku Aus dan Khazraj di Yatsrib (Madinah) yang berbaiat di al-Aqabah, menyambut kaum Muhajirin pada 622 M, dan menjadi tulang punggung masyarakat Madinah.",
+        "relations": [
+          {
+            "name": "Muhajirun",
+            "relation": "Dipersaudarakan di Madinah"
+          },
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Pemimpin & penengah"
+          }
+        ]
+      },
+      "Muhajirun": {
+        "role": "Kaum Muslim Makkah yang Berhijrah ke Madinah",
+        "lifespan": "Abad ke-7 M",
+        "bio": "Para pengikut awal dari Makkah yang meninggalkan rumah, harta, dan klan demi berhijrah ke Madinah pada 622 M, membangun komunitas baru bersama kaum Anshar di bawah Piagam Madinah.",
+        "relations": [
+          {
+            "name": "Ansar of Yathrib",
+            "relation": "Tuan rumah di Madinah"
+          },
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Pemimpin hijrah"
+          }
+        ]
+      },
+      "Medinan Jewish tribes": {
+        "role": "Suku-Suku Yahudi di Oasis Yatsrib (Madinah)",
+        "lifespan": "Abad ke-7 M",
+        "bio": "Beberapa suku Yahudi yang menetap di oasis Yatsrib sebelum Hijrah—termasuk Bani Qaynuqa', Bani Nadir, dan Bani Qurayzah beserta klan sekutunya—yang tercantum dalam pasal-pasal Piagam Madinah.",
+        "relations": [
+          {
+            "name": "Ansar of Yathrib",
+            "relation": "Tetangga & sekutu oasis pra-Hijrah"
+          }
+        ]
+      },
+      "Umar ibn al-Khattab": {
+        "role": "Sahabat Utama & Khalifah Kedua",
+        "lifespan": "sek. 584–644 M",
+        "bio": "Semula penentang keras di Makkah sebelum keislamannya memperkuat barisan kaum Muslim. Di Madinah ia menjadi salah satu penasihat terdekat Nabi ﷺ sejak Badar hingga Haji Wada', lalu memimpin perluasan dan penataan lembaga sebagai Khalifah kedua.",
+        "relations": [
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Sahabat & mertua"
+          },
+          {
+            "name": "Abu Bakr",
+            "relation": "Rekan seperjuangan"
+          }
+        ]
+      },
+      "Hamzah ibn Abd al-Muttalib": {
+        "role": "Paman Nabi ﷺ & Pahlawan Badar–Uhud",
+        "lifespan": "sek. 568–625 M (perkiraan)",
+        "bio": "Paman sekaligus saudara sesusuan Nabi ﷺ yang disegani di Makkah. Keislamannya memberi perlindungan penting bagi kaum Muslim awal; ia berjuang gagah berani di Badar dan gugur syahid dalam Perang Uhud.",
+        "relations": [
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Keponakan"
+          },
+          {
+            "name": "Abd al-Muttalib",
+            "relation": "Ayah"
+          },
+          {
+            "name": "Abu Talib",
+            "relation": "Saudara"
+          }
+        ]
+      },
+      "Abu Jahl": {
+        "role": "Penentang Utama dari Makkah (Amr ibn Hisham)",
+        "lifespan": "wafat 624 M",
+        "bio": "Pemuka berpengaruh dari klan Bani Makhzum di Makkah dan salah satu penentang paling keras terhadap dakwah Nabi ﷺ. Ia bersikeras memimpin pasukan Quraisy menghadapi Madinah di Perang Badar hingga tewas pada 624 M.",
+        "relations": [
+          {
+            "name": "Quraysh clans",
+            "relation": "Pemuka Bani Makhzum"
+          }
+        ]
+      },
+      "Abu Sufyan": {
+        "role": "Pemuka Quraisy & Sahabat Pasca-Fathu Makkah",
+        "lifespan": "sek. 565–653 M",
+        "bio": "Pemimpin klan Umayyah yang memimpin perlawanan Makkah pada Perang Uhud dan Khandaq setelah Badar. Menjelang Pembebasan Makkah 630 M ia memeluk Islam, menerima jaminan keamanan bagi warga Makkah, dan bergabung dalam komunitas Muslim.",
+        "relations": [
+          {
+            "name": "Khalid ibn al-Walid",
+            "relation": "Mantan sekutu Quraisy"
+          }
+        ]
+      },
+      "Khalid ibn al-Walid": {
+        "role": "Panglima Kavaleri",
+        "lifespan": "sek. 585–642 M",
+        "bio": "Ahli taktik kavaleri ulung asal Makkah yang manuver lambungnya membalikkan situasi Quraisy di Uhud. Ia memeluk Islam sekitar 629 M seusai Hudaibiyah dan kemudian memimpin salah satu pasukan dalam Pembebasan Makkah.",
+        "relations": [
+          {
+            "name": "Abu Sufyan",
+            "relation": "Mantan panglima Quraisy"
+          }
+        ]
+      },
+      "Salman al-Farisi": {
+        "role": "Sahabat Asal Persia & Penggagas Parit",
+        "lifespan": "wafat sek. 656 M",
+        "bio": "Pencari kebenaran asal Persia yang menempuh perjalanan panjang melewati Syam hingga Madinah. Saat pengepungan koalisi 627 M, ia mengusulkan penggalian parit pertahanan—strategi militer Persia yang belum dikenal kavaleri Quraisy.",
+        "relations": [
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Sahabat"
+          }
+        ]
+      },
+      "Confederate tribes (al-Ahzab)": {
+        "role": "Koalisi Pengepung Madinah 627 M",
+        "lifespan": "627 M",
+        "bio": "Aliansi besar Quraisy, Ghatafan, dan suku-suku sekutu yang mengepung Madinah dalam Perang Khandaq (627 M). Tertahan oleh parit pertahanan dan badai dingin, koalisi akhirnya retak dan mundur.",
+        "relations": [
+          {
+            "name": "Abu Sufyan",
+            "relation": "Panglima koalisi"
+          }
+        ]
+      },
+      "Suhayl ibn Amr": {
+        "role": "Utusan Quraisy di Perjanjian Hudaibiyah",
+        "lifespan": "wafat sek. 639 M",
+        "bio": "Orator ulung Quraisy yang merundingkan gencatan senjata sepuluh tahun di Hudaibiyah pada 628 M. Setelah memeluk Islam pasca Pembebasan Makkah, ia berperan menjaga ketenangan Makkah saat wafatnya Nabi ﷺ.",
+        "relations": [
+          {
+            "name": "Quraysh clans",
+            "relation": "Utusan diplomatik"
+          }
+        ]
+      },
+      "Bilal ibn Rabah": {
+        "role": "Muadzin Pertama dalam Islam",
+        "lifespan": "sek. 580–640 M",
+        "bio": "Mantan budak keturunan Habasyah di Makkah yang tabah disiksa karena imannya sebelum dimerdekakan Abu Bakar. Menjadi muadzin pertama di Madinah dan mengumandangkan azan dari atas Ka'bah saat Pembebasan Makkah 630 M.",
+        "relations": [
+          {
+            "name": "Abu Bakr",
+            "relation": "Memerdekakannya di Makkah"
+          },
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Sahabat dekat"
+          }
+        ]
+      },
+      "Aishah bint Abi Bakr": {
+        "role": "Istri Nabi ﷺ & Perawi Utama Hadis",
+        "lifespan": "sek. 613–678 M (perkiraan)",
+        "bio": "Putri Abu Bakar dan istri Nabi Muhammad ﷺ di Madinah; kelak menjadi salah satu cendekiawan dan perawi hadis terpenting yang menjaga ingatan tentang kehidupan rumah tangga Nabi ﷺ serta masa sakit terakhir beliau.",
+        "relations": [
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Suami"
+          },
+          {
+            "name": "Abu Bakr",
+            "relation": "Ayah"
+          }
+        ]
+      },
+      "Fatimah bint Muhammad": {
+        "role": "Putri Nabi Muhammad ﷺ",
+        "lifespan": "sek. 605–632 M (perkiraan)",
+        "bio": "Putri Nabi Muhammad ﷺ dan Khadijah bint Khuwaylid, istri Ali ibn Abi Talib di Madinah sekaligus ibunda Hasan dan Husayn. Sangat dimuliakan dalam tradisi Islam karena ketulusan dan kedekatannya dengan sang ayah, dan wafat sekitar enam bulan setelah beliau.",
+        "relations": [
+          {
+            "name": "Muhammad ﷺ",
+            "relation": "Ayah"
+          },
+          {
+            "name": "Khadijah bint Khuwaylid",
+            "relation": "Ibu"
+          },
+          {
+            "name": "Ali ibn Abi Talib",
+            "relation": "Suami"
+          }
+        ]
+      }
+    }
+  },
+  "ibn-battuta": {
+    "title": "Perjalanan Ibnu Batutah",
+    "subtitle": "Pengembaraan Afro-Eurasia 29 tahun yang tercatat dalam Rihlah",
+    "category": "Catatan Perjalanan Sejarah",
+    "eraLabel": "sek. 1325–1354 M",
+    "dateNote": "Tanggal merupakan rekonstruksi perkiraan berdasarkan kitab Rihlah yang didiktekan kepada Ibn Juzayy pada 1355 M.",
+    "disclaimer": "Tingkat keyakinan ini bersifat editorial untuk eksplorasi purwarupa, mencerminkan konsensus dan perdebatan akademis atas bagian tertentu dari Rihlah.",
+    "chapters": [
+      {
+        "id": "ib-west",
+        "title": "Keberangkatan & Jantung Dunia Islam",
+        "subtitle": "Tangier menuju Kairo Mamluk dan haji pertama di Makkah",
+        "startYear": 1325,
+        "endYear": 1333
+      },
+      {
+        "id": "ib-east",
+        "title": "India, Maladewa & Tiongkok Yuan",
+        "subtitle": "Mengabdi di Kesultanan Delhi dan mengarungi Samudra Hindia",
+        "startYear": 1334,
+        "endYear": 1348
+      },
+      {
+        "id": "ib-return",
+        "title": "al-Andalus & Ekspedisi Mali",
+        "subtitle": "Granada, Timbuktu, dan penulisan kitab Rihlah",
+        "startYear": 1349,
+        "endYear": 1354
+      }
+    ],
+    "confidenceLevels": [
+      {
+        "level": 0,
+        "label": "Terkonfirmasi kuat",
+        "description": "Kronologi konsisten dan selaras dengan catatan politik, geografi, atau istana abad ke-14."
+      },
+      {
+        "level": 1,
+        "label": "Riwayat tradisional",
+        "description": "Terekam dalam Rihlah dengan rute yang masuk akal, meski tanggal pasti atau rincian episode sulit diverifikasi independen."
+      },
+      {
+        "level": 2,
+        "label": "Diperdebatkan",
+        "description": "Sejarawan modern memperdebatkan apakah Ibnu Batutah benar-benar mengunjungi lokasi ini atau menyusun dari laporan sezaman."
+      }
+    ],
+    "links": {
+      "del->qzh": {
+        "label": "ditunjuk sebagai utusan ke",
+        "note": null
+      },
+      "del->mld": {
+        "label": "kapal karam mengalihkan ke",
+        "note": null
+      },
+      "grn->tan": {
+        "label": "kelak mencatat Rihlah",
+        "note": null
+      }
+    },
+    "events": {
+      "tan": {
+        "displayDate": "sek. Juni 1325 M (Rajab 725 H, perkiraan)",
+        "title": "Berangkat dari Tangier",
+        "place": "Tangier, Maroko",
+        "summary": "Pada usia 21 tahun, ahli hukum Maroko Muhammad ibn Battuta meninggalkan kota asalnya Tangier dengan niat menunaikan haji ke Makkah dan menuntut ilmu fikih.",
+        "disputed": null,
+        "historiographyNote": null,
+        "longStory": [
+          "Berangkat seorang diri menunggang keledai dari Tangier pada Juni 1325, Ibnu Batutah semula hanya berniat menunaikan haji dan belajar fikih di madrasah Kairo.",
+          "Di sepanjang Afrika Utara ia bergabung dengan kafilah haji demi keamanan, lalu menyadari bahwa jaringan ulama, pengadilan, dan persinggahan dunia Islam terbentang lintas tiga benua."
+        ]
+      },
+      "cai": {
+        "displayDate": "sek. April 1326 M (perkiraan)",
+        "title": "Tiba di Kairo Mamluk",
+        "place": "Kairo, Mesir",
+        "summary": "Menyeberangi Afrika Utara, Ibnu Batutah tinggal sekitar sebulan di Kairo—salah satu metropolis terbesar dunia di bawah Sultan Mamluk al-Nasir Muhammad—menggambarkan madrasah, rumah sakit, dan ramainya niaga Sungai Nil.",
+        "disputed": null,
+        "historiographyNote": "Deskripsi arsitektur dan pejabat Mamluk selaras erat dengan kronik Mesir independen."
+      },
+      "mkk": {
+        "displayDate": "sek. Oktober 1326 M (Dzulhijjah 726 H, perkiraan)",
+        "title": "Haji Pertama di Makkah",
+        "place": "Makkah",
+        "summary": "Bergabung dengan kafilah haji besar dari Damaskus, Ibnu Batutah menunaikan haji pertamanya di Makkah lalu memutuskan melanjutkan perjalanan ke timur alih-alih pulang.",
+        "disputed": null,
+        "historiographyNote": null
+      },
+      "del": {
+        "displayDate": "sek. 1334–1341 M (perkiraan)",
+        "title": "Qadi di Kesultanan Delhi",
+        "place": "Delhi, India",
+        "summary": "Setelah melintasi Afrika Timur, Anatolia, dan Asia Tengah, Ibnu Batutah tiba di India dan mengabdi bertahun-tahun sebagai hakim (qadi) Mazhab Maliki di bawah Sultan Muhammad bin Tughluq sebelum diutus ke Tiongkok Dinasti Yuan.",
+        "disputed": null,
+        "historiographyNote": "Salah satu catatan luar terkaya tentang istana Tughluq pada masanya.",
+        "longStory": [
+          "Sultan Muhammad bin Tughluq giat merekrut ahli hukum asing untuk administrasi Kesultanan Delhi, memberi Ibnu Batutah tunjangan besar serta jabatan hakim.",
+          "Namun watak sultan yang sulit ditebak membuat kehidupan istana penuh risiko; ketika mendapat tugas memimpin utusan diplomatik ke Kaisar Yuan di Tiongkok pada 1341, ia segera menerimanya."
+        ]
+      },
+      "mld": {
+        "displayDate": "sek. 1343–1344 M (perkiraan)",
+        "title": "Hakim Agung di Maladewa",
+        "place": "Malé, Maladewa",
+        "summary": "Setelah kapal diplomatiknya ke Tiongkok karam di dekat Calicut, Ibnu Batutah berlayar ke Maladewa dan menetap sekitar sembilan bulan sebagai qadi agung sambil mencatat tata pemerintahan pulau dan perdagangan kulit kerang cowrie.",
+        "disputed": null,
+        "historiographyNote": "Menjadi kesaksian langka abad ke-14 mengenai Maladewa, meski anekdot pribadi mencerminkan sudut pandangnya sendiri."
+      },
+      "qzh": {
+        "displayDate": "sek. 1345–1346 M (perkiraan)",
+        "title": "Pelayaran ke Quanzhou (Zaytun), Tiongkok Yuan",
+        "place": "Quanzhou, Tiongkok",
+        "summary": "Kitab Rihlah mengisahkan Ibnu Batutah tiba di pelabuhan maritim besar Zaytun (Quanzhou), mengagumi porselen, sutra, uang kertas, serta permukiman pedagang Muslim, lalu melanjut ke Hangzhou dan Khanbaliq (Beijing).",
+        "disputed": "Sejarawan aktif memperdebatkan seberapa jauh ke utara Tiongkok Ibnu Batutah benar-benar berkunjung, atau apakah sebagian kisah Tiongkok disusun dari cerita lisan dan geografer Arab sebelumnya.",
+        "historiographyNote": "Peneliti seperti Ross Dunn menerima kunjungannya ke pelabuhan selatan seperti Quanzhou sembari meragukan rute utara ke Beijing; sementara Ralf Elger berargumen bagian Tiongkok mungkin banyak berupa kompilasi sastra.",
+        "longStory": [
+          "Rihlah menggambarkan Quanzhou (Zaytun) sebagai salah satu pelabuhan tersibuk di dunia dengan kapal jung besar, pasar porselen, serta perkampungan pedagang Muslim yang memiliki qadi sendiri.",
+          "Karena sebagian nama tempat dan rentang waktu perjalanan tampak terkompresi, sejarawan masih memperdebatkan apakah ia benar-benar mencapai Beijing atau berhenti di pelabuhan selatan."
+        ]
+      },
+      "grn": {
+        "displayDate": "sek. 1350 M (perkiraan)",
+        "title": "Perjalanan ke al-Andalus & Granada",
+        "place": "Granada, Spanyol",
+        "summary": "Setelah kembali ke Maroko pada masa Wabah Hitam, Ibnu Batutah menyeberangi Selat Gibraltar mengunjungi Granada Dinasti Nasrid, tempat ia bertemu sastrawan muda Ibn Juzayy yang kelak menuliskan Rihlah-nya.",
+        "disputed": null,
+        "historiographyNote": null
+      },
+      "tmb": {
+        "displayDate": "sek. 1352–1353 M (perkiraan)",
+        "title": "Ekspedisi Lintas Sahara ke Mali & Timbuktu",
+        "place": "Timbuktu, Mali",
+        "summary": "Atas penugasan sultan Marinid di Fez, Ibnu Batutah melintasi Sahara menuju Kekaisaran Mali, mengunjungi istana Mansa Sulayman, dan menyusuri Sungai Niger melewati Timbuktu sebelum pulang ke Maroko pada 1354.",
+        "disputed": null,
+        "historiographyNote": "Dipuji luas sebagai salah satu catatan saksi mata paling berharga tentang Kekaisaran Mali abad pertengahan."
+      }
+    },
+    "people": {
+      "Ibn Battuta": {
+        "role": "Ahli Hukum & Penjelajah Dunia asal Maroko",
+        "lifespan": "1304–sek. 1369 M",
+        "bio": "Lahir di Tangier dari keluarga ahli hukum Mazhab Maliki, Ibnu Batutah menempuh perjalanan sekitar 117.000 km melintasi Afrika, Timur Tengah, Asia Tengah, India, Asia Tenggara, dan Tiongkok selama 29 tahun sebelum mendiktekan Rihlah di Fez.",
+        "relations": [
+          {
+            "name": "Ibn Juzayy",
+            "relation": "Penulis & penyunting Rihlah"
+          },
+          {
+            "name": "Muhammad bin Tughluq",
+            "relation": "Pelindung di Delhi"
+          },
+          {
+            "name": "Mansa Sulayman",
+            "relation": "Penguasa tuan rumah di Mali"
+          }
+        ]
+      },
+      "al-Nasir Muhammad": {
+        "role": "Sultan Mamluk Mesir & Syam",
+        "lifespan": "1285–1341 M",
+        "bio": "Sultan Mamluk Bahri yang masa pemerintahannya menandai puncak kejayaan arsitektur dan niaga Kairo saat dikunjungi Ibnu Batutah pada 1326 M.",
+        "relations": [
+          {
+            "name": "Ibn Battuta",
+            "relation": "Penguasa saat kunjungan ke Kairo"
+          }
+        ]
+      },
+      "Muhammad bin Tughluq": {
+        "role": "Sultan Delhi",
+        "lifespan": "sek. 1290–1351 M",
+        "bio": "Penguasa Kesultanan Delhi (1325–1351 M) yang dikenal gemar mengundang cendekiawan asing sekaligus mengambil kebijakan politik kontroversial.",
+        "relations": [
+          {
+            "name": "Ibn Battuta",
+            "relation": "Menunjuk sebagai qadi & utusan"
+          }
+        ]
+      },
+      "Sultana Khadijah of Maldives": {
+        "role": "Ratu (Sultana) Maladewa",
+        "lifespan": "memerintah abad ke-14 M",
+        "bio": "Penguasa perempuan Kesultanan Maladewa yang pemerintahan dan kehidupan istananya direkam secara hidup oleh Ibnu Batutah selama menjabat hakim agung.",
+        "relations": [
+          {
+            "name": "Ibn Battuta",
+            "relation": "Hakim agung di Maladewa"
+          }
+        ]
+      },
+      "Ibn Juzayy": {
+        "role": "Sastrawan Andalusia & Penyusun Rihlah",
+        "lifespan": "1321–1357 M",
+        "bio": "Cendekiawan muda Granada yang bertemu Ibnu Batutah di al-Andalus dan kelak menyusun naskah Rihlah di Fez pada 1355 M.",
+        "relations": [
+          {
+            "name": "Ibn Battuta",
+            "relation": "Narasumber Rihlah"
+          }
+        ]
+      },
+      "Mansa Sulayman": {
+        "role": "Mansa (Kaisar) Mali",
+        "lifespan": "memerintah 1341–1360 M",
+        "bio": "Saudara Mansa Musa yang memimpin Kekaisaran Mali saat kunjungan lintas Sahara Ibnu Batutah pada 1352–1353 M.",
+        "relations": [
+          {
+            "name": "Ibn Battuta",
+            "relation": "Tamu & ahli hukum"
+          }
+        ]
+      }
+    }
+  },
+  "spaceflight-milestones": {
+    "title": "Tonggak Eksplorasi Antariksa",
+    "subtitle": "Dari satelit buatan pertama hingga pendaratan kutub selatan Bulan",
+    "category": "Sains & Sejarah Modern",
+    "eraLabel": "1957–2023 M",
+    "dateNote": "Tanggal dicatat menurut Waktu Universal Terkoordinasi (UTC) / kalender Gregorian.",
+    "disclaimer": "Tingkat keyakinan ini merupakan indikator editorial verifikasi dokumenter multi-sumber. Integrasi API pemeriksa fakta berita modern akan ditambahkan pada Fase 2.",
+    "chapters": [
+      {
+        "id": "sp-race",
+        "title": "Perlombaan Antariksa & Bulan",
+        "subtitle": "Dari Sputnik 1 dan Vostok 1 hingga pendaratan Apollo 11 di Bulan",
+        "startYear": 1957,
+        "endYear": 1975
+      },
+      {
+        "id": "sp-global",
+        "title": "Kolaborasi Global & Antariksa Jauh",
+        "subtitle": "ISS, Teleskop James Webb, dan Chandrayaan-3",
+        "startYear": 1976,
+        "endYear": 2025
+      }
+    ],
+    "confidenceLevels": [
+      {
+        "level": 0,
+        "label": "Terkonfirmasi kuat",
+        "description": "Terverifikasi independen melalui telemetri internasional, arsip resmi badan antariksa, dan liputan global."
+      },
+      {
+        "level": 1,
+        "label": "Lembaga tunggal / sekunder",
+        "description": "Dilaporkan oleh operator misi utama dengan telemetri pihak ketiga yang terbatas."
+      },
+      {
+        "level": 2,
+        "label": "Diperdebatkan",
+        "description": "Rincian, klaim, atau atribusinya masih diperdebatkan para analis atau lembaga."
+      }
+    ],
+    "links": {
+      "spu->vos": {
+        "label": "mempercepat penerbangan berawak",
+        "note": null
+      },
+      "vos->a11": {
+        "label": "memicu perlombaan ke Bulan",
+        "note": null
+      }
+    },
+    "events": {
+      "spu": {
+        "displayDate": "4 Oktober 1957",
+        "title": "Peluncuran Sputnik 1",
+        "place": "Kosmodrom Baikonur, Kazakhstan",
+        "summary": "Uni Soviet meluncurkan satelit buatan pertama Bumi, Sputnik 1, yang sinyal radionya dipantau ilmuwan dan operator radio amatir di seluruh dunia, menandai lahirnya Era Antariksa.",
+        "disputed": null,
+        "historiographyNote": null,
+        "longStory": [
+          "Dengan berat hanya 83,6 kg dan empat antena radio, Sputnik 1 mengorbit Bumi setiap 96 menit sambil memancarkan sinyal radio yang dapat ditangkap di seluruh dunia.",
+          "Peluncurannya membuktikan kemampuan roket antarbenua sekaligus memicu berdirinya NASA pada 1958 dan percepatan riset antariksa."
+        ]
+      },
+      "vos": {
+        "displayDate": "12 April 1961",
+        "title": "Penerbangan Antariksa Manusia Pertama (Vostok 1)",
+        "place": "Kosmodrom Baikonur, Kazakhstan",
+        "summary": "Kosmonaut Yuri Gagarin menyelesaikan satu orbit penuh mengelilingi Bumi di dalam Vostok 1 selama 108 menit, menjadi manusia pertama yang menjelajah luar angkasa.",
+        "disputed": null,
+        "historiographyNote": "Uni Soviet awalnya tidak mengumumkan bahwa Gagarin melontarkan diri dan mendarat terpisah dengan parasut—rincian yang baru dikonfirmasi publik bertahun-tahun kemudian."
+      },
+      "a11": {
+        "displayDate": "16–20 Juli 1969",
+        "title": "Pendaratan Manusia di Bulan Apollo 11",
+        "place": "Kennedy Space Center, Florida (Peluncuran)",
+        "summary": "Meluncur dengan roket Saturn V dari Florida, Apollo 11 mendaratkan Neil Armstrong dan Buzz Aldrin di Laut Ketenangan Bulan dan membawa pulang 21,5 kg sampel batuan bulan ke Bumi.",
+        "disputed": null,
+        "historiographyNote": "Terverifikasi independen lewat retroreflektor laser di Bulan, sampel batuan, dan citra orbit wahana Jepang, India, serta AS.",
+        "longStory": [
+          "Setelah tiga hari perjalanan menuju orbit Bulan, modul Eagle turun menuju Laut Ketenangan dengan sisa bahan bakar kurang dari 30 detik sebelum Neil Armstrong mengendalikannya secara manual menghindari medan berbatu.",
+          "Sekitar 650 juta pemirsa menyaksikan siaran langsung saat Armstrong dan Aldrin memasang instrumen ilmiah termasuk retroreflektor laser."
+        ]
+      },
+      "iss": {
+        "displayDate": "20 November 1998",
+        "title": "Modul Pertama Stasiun Luar Angkasa Internasional (ISS)",
+        "place": "Kosmodrom Baikonur, Kazakhstan",
+        "summary": "Peluncuran modul Zarya memulai perakitan orbit Stasiun Luar Angkasa Internasional, yang terus dihuni manusia tanpa henti di orbit rendah Bumi sejak November 2000.",
+        "disputed": null,
+        "historiographyNote": null
+      },
+      "jwt": {
+        "displayDate": "25 Desember 2021",
+        "title": "Peluncuran Teleskop Antariksa James Webb",
+        "place": "Pusat Antariksa Guyana, Kourou",
+        "summary": "Diluncurkan dengan roket Ariane 5 dari Guyana Prancis, Teleskop Antariksa James Webb membentangkan cermin berlapis emas 6,5 meter di titik L2 Matahari–Bumi untuk mengamati alam semesta awal dalam inframerah.",
+        "disputed": null,
+        "historiographyNote": null
+      },
+      "ch3": {
+        "displayDate": "23 Agustus 2023",
+        "title": "Pendaratan Chandrayaan-3 di Kutub Selatan Bulan",
+        "place": "Satish Dhawan Space Centre, Sriharikota, India",
+        "summary": "Misi Chandrayaan-3 India berhasil mendarat lunak di kawasan kutub selatan Bulan bersama wahana Vikram dan penjelajah Pragyan, menjadikan India negara keempat yang mendarat lunak di Bulan.",
+        "disputed": null,
+        "historiographyNote": null,
+        "longStory": [
+          "Belajar dari pendaratan keras Chandrayaan-2 pada 2019, ISRO merancang ulang Chandrayaan-3 dengan kaki pendarat yang diperkuat, sensor penghindar rintangan lebih luas, dan perangkat lunak kendali tahan gangguan.",
+          "Pendaratan lunaknya di dekat lintang 69° LS membuka pengukuran langsung suhu tanah dan komposisi unsur di kawasan kutub selatan Bulan."
+        ]
+      }
+    },
+    "people": {
+      "Sergei Korolev": {
+        "role": "Kepala Perancang Program Antariksa Soviet",
+        "lifespan": "1907–1966",
+        "bio": "Insinyur dirgantara yang identitasnya dirahasiakan semasa hidup; memimpin pengembangan keluarga roket R-7 yang meluncurkan Sputnik 1 dan Yuri Gagarin.",
+        "relations": [
+          {
+            "name": "Yuri Gagarin",
+            "relation": "Kosmonaut pertama yang diluncurkan"
+          }
+        ]
+      },
+      "Soviet Space Program": {
+        "role": "Program Antariksa Uni Soviet",
+        "lifespan": "1955–1991",
+        "bio": "Mencapai satelit buatan pertama (Sputnik 1), penerbangan manusia pertama ke orbit (Vostok 1), serta stasiun luar angkasa pertama di dunia.",
+        "relations": [
+          {
+            "name": "Sergei Korolev",
+            "relation": "Chief Designer"
+          },
+          {
+            "name": "Yuri Gagarin",
+            "relation": "First Cosmonaut"
+          }
+        ]
+      },
+      "Yuri Gagarin": {
+        "role": "Manusia Pertama di Luar Angkasa",
+        "lifespan": "1934–1968",
+        "bio": "Pilot Angkatan Udara Soviet yang terbang dalam Vostok 1 pada 12 April 1961 menyelesaikan satu orbit Bumi dan menjadi simbol global penjelajahan antariksa.",
+        "relations": [
+          {
+            "name": "Sergei Korolev",
+            "relation": "Kepala perancang misi"
+          }
+        ]
+      },
+      "Neil Armstrong": {
+        "role": "Komandan Misi Apollo 11",
+        "lifespan": "1930–2012",
+        "bio": "Pilot uji dan astronaut NASA yang memimpin Apollo 11 serta menjadi manusia pertama yang menjejakkan kaki di Bulan pada 20 Juli 1969.",
+        "relations": [
+          {
+            "name": "Buzz Aldrin",
+            "relation": "Pilot Modul Bulan"
+          },
+          {
+            "name": "Michael Collins",
+            "relation": "Pilot Modul Komando"
+          }
+        ]
+      },
+      "Buzz Aldrin": {
+        "role": "Pilot Modul Bulan Apollo 11",
+        "lifespan": "lahir 1930",
+        "bio": "Spesialis manuver orbit dan astronaut NASA yang mendarat bersama Neil Armstrong dan menjadi manusia kedua yang berjalan di Bulan.",
+        "relations": [
+          {
+            "name": "Neil Armstrong",
+            "relation": "Apollo 11 Commander"
+          },
+          {
+            "name": "Michael Collins",
+            "relation": "Crewmate"
+          }
+        ]
+      },
+      "Michael Collins": {
+        "role": "Pilot Modul Komando Apollo 11",
+        "lifespan": "1930–2021",
+        "bio": "Mengemudikan Modul Komando Columbia sendirian di orbit Bulan sembari Armstrong dan Aldrin mendarat, lalu menuntun kepulangan kru ke Bumi.",
+        "relations": [
+          {
+            "name": "Neil Armstrong",
+            "relation": "Crewmate"
+          },
+          {
+            "name": "Buzz Aldrin",
+            "relation": "Crewmate"
+          }
+        ]
+      },
+      "NASA": {
+        "role": "Badan Antariksa Amerika Serikat",
+        "lifespan": "Didirikan 1958",
+        "bio": "Lembaga antariksa sipil AS yang didirikan pasca Sputnik 1; memimpin pendaratan Apollo, kemitraan ISS, dan Teleskop James Webb.",
+        "relations": [
+          {
+            "name": "ESA",
+            "relation": "ISS & Webb partner"
+          },
+          {
+            "name": "CSA",
+            "relation": "ISS & Webb partner"
+          }
+        ]
+      },
+      "Roscosmos": {
+        "role": "Badan Antariksa Rusia",
+        "lifespan": "Didirikan 1992",
+        "bio": "Penerus infrastruktur antariksa Soviet yang meluncurkan modul pertama ISS (Zarya) dan mengoperasikan wahana berawak Soyuz.",
+        "relations": [
+          {
+            "name": "NASA",
+            "relation": "ISS founding partner"
+          }
+        ]
+      },
+      "ESA": {
+        "role": "Badan Antariksa Eropa",
+        "lifespan": "Didirikan 1975",
+        "bio": "Lembaga antariksa antarpemerintah Eropa; mitra ISS serta penyedia roket Ariane 5 dan instrumen Teleskop James Webb.",
+        "relations": [
+          {
+            "name": "NASA",
+            "relation": "ISS & Webb partner"
+          }
+        ]
+      },
+      "JAXA": {
+        "role": "Badan Antariksa Jepang",
+        "lifespan": "Didirikan 2003",
+        "bio": "Lembaga antariksa nasional Jepang; mengoperasikan laboratorium Kibo di ISS serta misi pengambilan sampel asteroid dan Bulan.",
+        "relations": [
+          {
+            "name": "NASA",
+            "relation": "ISS partner"
+          }
+        ]
+      },
+      "CSA": {
+        "role": "Badan Antariksa Kanada",
+        "lifespan": "Didirikan 1989",
+        "bio": "Lembaga antariksa Kanada; merancang lengan robotik Canadarm2 di ISS serta instrumen pemandu Teleskop James Webb.",
+        "relations": [
+          {
+            "name": "NASA",
+            "relation": "ISS & Webb partner"
+          },
+          {
+            "name": "ESA",
+            "relation": "Webb partner"
+          }
+        ]
+      },
+      "ISRO": {
+        "role": "Organisasi Riset Antariksa India",
+        "lifespan": "Didirikan 1969",
+        "bio": "Lembaga antariksa India yang terkenal akan misi efisien seperti Mars Orbiter dan pendaratan lunak bersejarah Chandrayaan-3 di kawasan kutub selatan Bulan.",
+        "relations": [
+          {
+            "name": "S. Somanath",
+            "relation": "Chairman during Chandrayaan-3"
+          }
+        ]
+      },
+      "S. Somanath": {
+        "role": "Insinyur Dirgantara & Ketua ISRO (2022–2025)",
+        "lifespan": "lahir 1963",
+        "bio": "Ahli roket peluncur yang memimpin ISRO melewati perancangan ulang hingga keberhasilan pendaratan lunak Chandrayaan-3 pada Agustus 2023.",
+        "relations": [
+          {
+            "name": "ISRO",
+            "relation": "Chairman"
+          }
+        ]
+      }
+    }
+  }
+}

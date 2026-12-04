@@ -1,0 +1,38 @@
+{
+  "id": "bla",
+  "year": 605,
+  "placeId": "mecca",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "quraysh-clans"
+  ],
+  "confidence": 1,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 605 CE (approximate)",
+      "title": "Rebuilding the Ka'bah & Black Stone Arbitration",
+      "summary": "When Quraysh rebuilt the Ka'bah and disputed which clan should set the Black Stone in place, Muhammad ﷺ—known as al-Amin (the Trustworthy)—proposed placing it on a cloak lifted together by representatives of the clans.",
+      "disputed": null,
+      "historiographyNote": null
+    },
+    "id": {
+      "displayDate": "sek. 605 M (perkiraan)",
+      "title": "Pemugaran Ka'bah & Peletakan Hajar Aswad",
+      "summary": "Ketika Quraisy memugar Ka'bah dan berselisih soal klan mana yang berhak meletakkan Hajar Aswad, Muhammad ﷺ—yang dikenal sebagai al-Amin (Terpercaya)—mengusulkan meletakkannya di atas sehelai kain yang diangkat bersama oleh wakil tiap klan.",
+      "disputed": null,
+      "historiographyNote": null
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham, Sirah — Rebuilding of the Ka'bah section (verify)",
+      "reliabilityNote": "Classical account illustrating pre-prophetic standing in Mecca."
+    },
+    {
+      "sourceId": "musnad-ahmad",
+      "section": "Musnad Ahmad — Reports on rebuilding the Ka'bah (verify)",
+      "reliabilityNote": "Contains supporting early narrations."
+    }
+  ]
+}

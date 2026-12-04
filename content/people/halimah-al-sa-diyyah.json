@@ -1,0 +1,38 @@
+{
+  "id": "halimah-al-sa-diyyah",
+  "name": "Halimah al-Sa'diyyah",
+  "lifespan": {
+    "en": "6th–7th c. CE",
+    "id": "Abad ke-6–7 M"
+  },
+  "role": {
+    "en": "Foster Mother (Wet-Nurse) from Banu Sa'd",
+    "id": "Ibu Susu dari Bani Sa'd"
+  },
+  "bio": {
+    "en": "A woman of the highland Banu Sa'd tribe who nursed and raised young Muhammad ﷺ in the clear desert air during his early childhood years. Classical biographies record lifelong affection and respect shown to her and her family by the Prophet ﷺ.",
+    "id": "Perempuan dari suku Bani Sa'd di dataran tinggi yang menyusui dan membesarkan Muhammad ﷺ pada masa kanak-kanak awalnya. Biografi klasik mencatat penghormatan mendalam yang terus ditunjukkan Nabi ﷺ kepada beliau dan keluarganya."
+  },
+  "relations": [
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Foster son",
+        "id": "Anak susuan"
+      }
+    },
+    {
+      "personId": "aminah-bint-wahb",
+      "relation": {
+        "en": "Mother of foster son",
+        "id": "Ibu kandung anak susuan"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham — Sirah, Fosterage section (verify)"
+    }
+  ]
+}

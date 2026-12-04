@@ -1,0 +1,39 @@
+{
+  "id": "abw",
+  "year": 576,
+  "placeId": "al-abwa",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "aminah-bint-wahb",
+    "umm-ayman"
+  ],
+  "confidence": 1,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 576 CE (approximate)",
+      "title": "Death of Mother Aminah",
+      "summary": "On a return journey from visiting relatives in Yathrib (later Medina), Aminah bint Wahb fell ill and passed away at al-Abwa', leaving Muhammad ﷺ orphaned at around age six.",
+      "disputed": null,
+      "historiographyNote": null
+    },
+    "id": {
+      "displayDate": "sek. 576 M (perkiraan)",
+      "title": "Wafatnya Ibunda Aminah",
+      "summary": "Dalam perjalanan pulang setelah mengunjungi kerabat di Yatsrib (kelak Madinah), Aminah bint Wahb jatuh sakit dan wafat di al-Abwa', meninggalkan Muhammad ﷺ yatim piatu pada usia sekitar enam tahun.",
+      "disputed": null,
+      "historiographyNote": null
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham, Sirah — Death of Aminah section (verify)",
+      "reliabilityNote": "Widely transmitted in early Sirah literature."
+    },
+    {
+      "sourceId": "ibn-sad-tabaqat",
+      "section": "Ibn Sa'd, Tabaqat — Orphanhood section (verify)",
+      "reliabilityNote": "Corroborates location at al-Abwa'."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "inf",
+  "year": 571,
+  "placeId": "territory-of-banu-sa-d",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "halimah-al-sa-diyyah",
+    "aminah-bint-wahb"
+  ],
+  "confidence": 1,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 571–575 CE (approximate)",
+      "title": "Childhood with Banu Sa'd",
+      "summary": "Following a Meccan custom for infants, young Muhammad ﷺ was entrusted to the wet-nurse Halimah al-Sa'diyyah in the desert highlands of Banu Sa'd.",
+      "disputed": null,
+      "historiographyNote": "Coordinates represent the approximate region southeast of Mecca associated with Banu Sa'd rather than a single excavated site."
+    },
+    "id": {
+      "displayDate": "sek. 571–575 M (perkiraan)",
+      "title": "Masa Kecil Bersama Bani Sa'd",
+      "summary": "Mengikuti tradisi keluarga Makkah bagi bayi, Muhammad ﷺ kecil diasuh oleh ibu susu Halimah al-Sa'diyyah di dataran tinggi pedalaman Bani Sa'd.",
+      "disputed": null,
+      "historiographyNote": "Koordinat menunjukkan perkiraan wilayah tenggara Makkah yang dikaitkan dengan Bani Sa'd, bukan satu situs arkeologi tunggal."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham, Sirah — Fosterage with Halimah section (verify)",
+      "reliabilityNote": "Preserved as part of early biographical narrative."
+    },
+    {
+      "sourceId": "ibn-sad-tabaqat",
+      "section": "Ibn Sa'd, Tabaqat — Infancy section (verify)",
+      "reliabilityNote": "Parallel traditional account."
+    }
+  ]
+}

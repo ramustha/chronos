@@ -1,0 +1,51 @@
+{
+  "id": "dea",
+  "year": 632,
+  "placeId": "medina",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "aishah-bint-abi-bakr",
+    "fatimah-bint-muhammad",
+    "abu-bakr",
+    "umar-ibn-al-khattab",
+    "ali-ibn-abi-talib"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "c. June 632 CE (Rabi' al-Awwal 11 AH, approximate)",
+      "title": "Passing of Prophet Muhammad ﷺ in Medina",
+      "summary": "After a brief illness in Medina, Prophet Muhammad ﷺ passed away in the apartment of Aishah bint Abi Bakr and was buried there, within the site of al-Masjid al-Nabawi.",
+      "disputed": null,
+      "historiographyNote": "Firmly anchored in both Islamic sources and near-contemporary external 7th-century chronicles; subsequent leadership succession became a defining historical chapter."
+    },
+    "id": {
+      "displayDate": "sek. Juni 632 M (Rabi'ul Awwal 11 H, perkiraan)",
+      "title": "Wafatnya Nabi Muhammad ﷺ di Madinah",
+      "summary": "Setelah sakit singkat di Madinah, Nabi Muhammad ﷺ wafat di kamar Aisyah bint Abi Bakr dan dimakamkan di tempat tersebut, di dalam kawasan Masjid Nabawi.",
+      "disputed": null,
+      "historiographyNote": "Tercatat kokoh dalam sumber Islam maupun kronik eksternal abad ke-7 yang hampir sezaman."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari & Sahih Muslim — Book of Maghazi / Final Illness & Passing (verify)",
+      "reliabilityNote": "Canonical accounts of the final days and Abu Bakr's address."
+    },
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham, Sirah — Illness and Passing section (verify)",
+      "reliabilityNote": "Foundational biographical record."
+    },
+    {
+      "sourceId": "al-tabari-tarikh",
+      "section": "al-Tabari, Tarikh — Year 11 AH section (verify)",
+      "reliabilityNote": "Compiles multiple early reports on the passing and Saqifah."
+    }
+  ],
+  "storyFiles": {
+    "en": "23-dea.en.md",
+    "id": "23-dea.id.md"
+  }
+}

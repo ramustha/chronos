@@ -1,0 +1,31 @@
+{
+  "id": "abu-sufyan",
+  "name": "Abu Sufyan",
+  "lifespan": {
+    "en": "c. 565–653 CE",
+    "id": "sek. 565–653 M"
+  },
+  "role": {
+    "en": "Quraysh Leader & Later Companion",
+    "id": "Pemuka Quraisy & Sahabat Pasca-Fathu Makkah"
+  },
+  "bio": {
+    "en": "Head of the Umayyad clan who led Meccan opposition against Medina at Uhud and the Trench following Badr. Prior to the 630 CE Conquest of Mecca he embraced Islam, received assurances of safety for Meccans who entered his house, and became part of the unified community.",
+    "id": "Pemimpin klan Umayyah yang memimpin perlawanan Makkah pada Perang Uhud dan Khandaq setelah Badar. Menjelang Pembebasan Makkah 630 M ia memeluk Islam, menerima jaminan keamanan bagi warga Makkah, dan bergabung dalam komunitas Muslim."
+  },
+  "relations": [
+    {
+      "personId": "khalid-ibn-al-walid",
+      "relation": {
+        "en": "Former Meccan ally",
+        "id": "Mantan sekutu Quraisy"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham — Sirah, Uhud to Conquest of Mecca (verify)"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "ali-ibn-abi-talib",
+  "name": "Ali ibn Abi Talib",
+  "lifespan": {
+    "en": "c. 600–661 CE",
+    "id": "sek. 600–661 M"
+  },
+  "role": {
+    "en": "Cousin, Son-in-Law & Fourth Caliph",
+    "id": "Sepupu, Menantu & Khalifah Keempat"
+  },
+  "bio": {
+    "en": "Raised in Muhammad's ﷺ household from childhood, Ali was among the earliest youths to embrace Islam. Known for courage and learning, he stayed in Mecca during the Hijrah night to return entrusted goods, fought prominently at Badr and subsequent campaigns, married Fatimah, and later served as the fourth Caliph.",
+    "id": "Tumbuh besar di rumah tangga Nabi ﷺ sejak kecil dan menjadi salah satu pemuda pertama yang beriman. Dikenal karena keberanian dan keilmuannya, ia tetap di Makkah pada malam Hijrah untuk mengembalikan barang titipan, berperan besar di Badar, menikahi Fatimah, dan kelak menjadi Khalifah keempat."
+  },
+  "relations": [
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Cousin & father-in-law",
+        "id": "Sepupu & mertua"
+      }
+    },
+    {
+      "personId": "abu-talib",
+      "relation": {
+        "en": "Father",
+        "id": "Ayah"
+      }
+    },
+    {
+      "personId": "ja-far-ibn-abi-talib",
+      "relation": {
+        "en": "Brother",
+        "id": "Saudara"
+      }
+    },
+    {
+      "personId": "fatimah-bint-muhammad",
+      "relation": {
+        "en": "Wife",
+        "id": "Istri"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham — Sirah (verify)"
+    },
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari & Sahih Muslim — Virtues of Ali (verify)",
+      "url": "https://sunnah.com/muslim"
+    }
+  ]
+}

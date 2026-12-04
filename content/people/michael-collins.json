@@ -1,0 +1,39 @@
+{
+  "id": "michael-collins",
+  "name": "Michael Collins",
+  "lifespan": {
+    "en": "1930–2021",
+    "id": "1930–2021"
+  },
+  "role": {
+    "en": "Apollo 11 Command Module Pilot",
+    "id": "Pilot Modul Komando Apollo 11"
+  },
+  "bio": {
+    "en": "Piloted Command Module Columbia alone in lunar orbit while Armstrong and Aldrin descended to the surface, executing the critical rendezvous for their safe return to Earth.",
+    "id": "Mengemudikan Modul Komando Columbia sendirian di orbit Bulan sembari Armstrong dan Aldrin mendarat, lalu menuntun kepulangan kru ke Bumi."
+  },
+  "relations": [
+    {
+      "personId": "neil-armstrong",
+      "relation": {
+        "en": "Crewmate",
+        "id": "Crewmate"
+      }
+    },
+    {
+      "personId": "buzz-aldrin",
+      "relation": {
+        "en": "Crewmate",
+        "id": "Crewmate"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "nasa-archives",
+      "section": "NASA Apollo 11 Mission Overview",
+      "url": "https://www.nasa.gov/mission/apollo-11/"
+    }
+  ]
+}

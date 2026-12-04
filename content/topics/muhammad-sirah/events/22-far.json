@@ -1,0 +1,51 @@
+{
+  "id": "far",
+  "year": 632,
+  "placeId": "plain-of-arafat",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "abu-bakr",
+    "umar-ibn-al-khattab",
+    "aishah-bint-abi-bakr",
+    "fatimah-bint-muhammad"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "c. March 632 CE (Dhu al-Hijjah 10 AH, approximate)",
+      "title": "Farewell Pilgrimage (Hajjat al-Wada')",
+      "summary": "Muhammad ﷺ performed his sole complete Hajj after the Hijrah alongside tens of thousands of pilgrims, delivering the Farewell Sermon at Arafat affirming the sanctity of life and property, human equality, and mutual obligations.",
+      "disputed": null,
+      "historiographyNote": "Exact wording of the Farewell Sermon varies slightly across early transmissions, though its setting and core themes are widely corroborated."
+    },
+    "id": {
+      "displayDate": "sek. Maret 632 M (Dzulhijjah 10 H, perkiraan)",
+      "title": "Haji Wada' (Haji Perpisahan)",
+      "summary": "Muhammad ﷺ menunaikan satu-satunya ibadah haji lengkap setelah Hijrah bersama puluhan ribu jamaah, menyampaikan Khutbah Wada' di Arafah yang menegaskan kesucian jiwa dan harta, kesetaraan manusia, serta kewajiban sosial.",
+      "disputed": null,
+      "historiographyNote": "Redaksi rinci Khutbah Wada' sedikit bervariasi antar riwayat awal, meski latar dan tema utamanya terkonfirmasi luas."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "quran",
+      "section": "Qur'an, Surah al-Ma'idah (perfection of religion verse associated with Arafat; verify)",
+      "url": "https://quran.com/5",
+      "reliabilityNote": "Classically linked to the day of Arafat during the Farewell Pilgrimage."
+    },
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih Muslim — Book of Pilgrimage (Jabir's narration of the Hajj); Sahih al-Bukhari (verify)",
+      "reliabilityNote": "Detailed eyewitness descriptions of the rites and sermon."
+    },
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham, Sirah — The Farewell Pilgrimage section (verify)",
+      "reliabilityNote": "Preserves a widely cited version of the sermon."
+    }
+  ],
+  "storyFiles": {
+    "en": "22-far.en.md",
+    "id": "22-far.id.md"
+  }
+}

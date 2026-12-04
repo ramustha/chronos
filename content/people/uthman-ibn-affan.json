@@ -1,0 +1,38 @@
+{
+  "id": "uthman-ibn-affan",
+  "name": "Uthman ibn Affan",
+  "lifespan": {
+    "en": "c. 576–656 CE",
+    "id": "sek. 576–656 M"
+  },
+  "role": {
+    "en": "Senior Companion & Third Caliph",
+    "id": "Sahabat Utama & Khalifah Ketiga"
+  },
+  "bio": {
+    "en": "A wealthy Umayyad merchant and early convert who joined the migration to Abyssinia with his wife Ruqayyah bint Muhammad, served as envoy at Hudaybiyyah, and generously funded the Tabuk expedition. As third Caliph he oversaw the standard written compilation of the Qur'an.",
+    "id": "Saudagar Bani Umayyah dermawan dan pemeluk awal yang ikut hijrah ke Habasyah bersama istrinya Ruqayyah bint Muhammad, menjadi utusan di Hudaibiyah, dan menopang perbekalan Ekspedisi Tabuk. Sebagai Khalifah ketiga ia memimpin pembukuan mushaf standar Al-Qur'an."
+  },
+  "relations": [
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Companion & father-in-law",
+        "id": "Sahabat & mertua"
+      }
+    },
+    {
+      "personId": "ruqayyah-bint-muhammad",
+      "relation": {
+        "en": "Wife",
+        "id": "Istri"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari — Virtues of Uthman & Tabuk narrations (verify)"
+    }
+  ]
+}

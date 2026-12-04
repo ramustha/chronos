@@ -1,0 +1,38 @@
+{
+  "id": "spu",
+  "year": 1957,
+  "placeId": "baikonur-cosmodrome",
+  "peopleIds": [
+    "sergei-korolev",
+    "soviet-space-program"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "4 October 1957",
+      "title": "Launch of Sputnik 1",
+      "summary": "The Soviet Union launched the first artificial Earth satellite, Sputnik 1, whose radio beacons were tracked by scientists and amateur radio operators worldwide, ushering in the Space Age.",
+      "disputed": null,
+      "historiographyNote": null
+    },
+    "id": {
+      "displayDate": "4 Oktober 1957",
+      "title": "Peluncuran Sputnik 1",
+      "summary": "Uni Soviet meluncurkan satelit buatan pertama Bumi, Sputnik 1, yang sinyal radionya dipantau ilmuwan dan operator radio amatir di seluruh dunia, menandai lahirnya Era Antariksa.",
+      "disputed": null,
+      "historiographyNote": null
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "nasa-archives",
+      "section": "NASA History — Sputnik and the Dawn of the Space Age",
+      "url": "https://www.nasa.gov/history/sputnik/",
+      "reliabilityNote": "Official space-agency historical archive corroborated by worldwide radio tracking."
+    }
+  ],
+  "storyFiles": {
+    "en": "01-spu.en.md",
+    "id": "01-spu.id.md"
+  }
+}

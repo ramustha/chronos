@@ -1,0 +1,215 @@
+import fs from "node:fs";
+import path from "node:path";
+import { UI_STRINGS } from "../js/i18n.js";
+
+const root = path.resolve(import.meta.dirname, "..");
+const contentDir = path.join(root, "content");
+const SLUG_RE = /^[a-z0-9-]+$/;
+
+const errors = [];
+function fail(file, msg) {
+  errors.push(`${path.relative(root, file)}: ${msg}`);
+}
+
+function readJsonStrict(filePath) {
+  try {
+    return JSON.parse(fs.readFileSync(filePath, "utf8"));
+  } catch (err) {
+    fail(filePath, `Invalid JSON: ${err.message}`);
+    return null;
+  }
+}
+
+function listJson(dir) {
+  if (!fs.existsSync(dir)) return [];
+  return fs
+    .readdirSync(dir)
+    .filter((f) => f.endsWith(".json"))
+    .sort()
+    .map((f) => path.join(dir, f));
+}
+
+function assertLangObj(file, obj, label) {
+  if (!obj || typeof obj !== "object") {
+    fail(file, `${label} must be an { en, id } object`);
+    return;
+  }
+  if (!obj.en || typeof obj.en !== "string") fail(file, `${label}.en is required`);
+  if (!obj.id || typeof obj.id !== "string") fail(file, `${label}.id is required`);
+}
+
+// 1. Validate Places
+const places = new Map();
+for (const file of listJson(path.join(contentDir, "places"))) {
+  const p = readJsonStrict(file);
+  if (!p) continue;
+  const expectedId = path.basename(file, ".json");
+  if (p.id !== expectedId) fail(file, `id "${p.id}" must match filename "${expectedId}"`);
+  if (!SLUG_RE.test(p.id || "")) fail(file, `id "${p.id}" must be kebab-case`);
+  if (typeof p.lat !== "number" || p.lat < -90 || p.lat > 90) fail(file, `invalid lat ${p.lat}`);
+  if (typeof p.lng !== "number" || p.lng < -180 || p.lng > 180) fail(file, `invalid lng ${p.lng}`);
+  assertLangObj(file, p.names, "names");
+  places.set(p.id, p);
+}
+
+// 2. Validate Sources
+const sources = new Map();
+for (const file of listJson(path.join(contentDir, "sources"))) {
+  const s = readJsonStrict(file);
+  if (!s) continue;
+  const expectedId = path.basename(file, ".json");
+  if (s.id !== expectedId) fail(file, `id "${s.id}" must match filename "${expectedId}"`);
+  if (!SLUG_RE.test(s.id || "")) fail(file, `id "${s.id}" must be kebab-case`);
+  if (!s.kind || typeof s.kind !== "string") fail(file, "kind is required");
+  if (!s.title || typeof s.title !== "string") fail(file, "title is required");
+  sources.set(s.id, s);
+}
+
+// 3. Validate People (two-pass for relation integrity)
+const people = new Map();
+const personFiles = listJson(path.join(contentDir, "people"));
+for (const file of personFiles) {
+  const p = readJsonStrict(file);
+  if (!p) continue;
+  const expectedId = path.basename(file, ".json");
+  if (p.id !== expectedId) fail(file, `id "${p.id}" must match filename "${expectedId}"`);
+  if (!SLUG_RE.test(p.id || "")) fail(file, `id "${p.id}" must be kebab-case`);
+  if (!p.name || typeof p.name !== "string") fail(file, "name is required");
+  assertLangObj(file, p.role, "role");
+  assertLangObj(file, p.bio, "bio");
+  people.set(p.id, { file, data: p });
+}
+
+for (const { file, data: p } of people.values()) {
+  for (const rel of p.relations || []) {
+    if (!people.has(rel.personId)) {
+      fail(file, `relation references unknown personId "${rel.personId}"`);
+    }
+    assertLangObj(file, rel.relation, `relation(${rel.personId})`);
+  }
+  for (const ref of p.references || []) {
+    if (!sources.has(ref.sourceId)) {
+      fail(file, `reference points to unknown sourceId "${ref.sourceId}"`);
+    }
+    if (!ref.section) fail(file, `reference(${ref.sourceId}) missing section`);
+  }
+}
+
+// 4. Validate Topics, Events, Markdown Stories & Links
+const topicsDir = path.join(contentDir, "topics");
+const topicIds = fs.existsSync(topicsDir)
+  ? fs
+      .readdirSync(topicsDir)
+      .filter((d) => fs.statSync(path.join(topicsDir, d)).isDirectory())
+      .sort()
+  : [];
+
+if (topicIds.length === 0) fail(topicsDir, "At least one topic directory is required");
+
+let totalEvents = 0;
+let totalLinks = 0;
+
+for (const topicId of topicIds) {
+  const tDir = path.join(topicsDir, topicId);
+  const topicFile = path.join(tDir, "topic.json");
+  const topic = readJsonStrict(topicFile);
+  if (!topic) continue;
+
+  if (topic.id !== topicId) fail(topicFile, `id "${topic.id}" must match folder "${topicId}"`);
+  assertLangObj(topicFile, topic.title, "title");
+  assertLangObj(topicFile, topic.subtitle, "subtitle");
+  assertLangObj(topicFile, topic.disclaimer, "disclaimer");
+  if (!Array.isArray(topic.chapters) || topic.chapters.length === 0) {
+    fail(topicFile, "chapters must be a non-empty array");
+  }
+  if (!Array.isArray(topic.confidenceLevels) || topic.confidenceLevels.length !== 3) {
+    fail(topicFile, "confidenceLevels must have exactly 3 levels (0, 1, 2)");
+  }
+
+  const eventsDir = path.join(tDir, "events");
+  const eventIds = new Set();
+  for (const evFile of listJson(eventsDir)) {
+    const ev = readJsonStrict(evFile);
+    if (!ev) continue;
+    totalEvents += 1;
+
+    if (!SLUG_RE.test(ev.id || "")) fail(evFile, `invalid event id "${ev.id}"`);
+    if (eventIds.has(ev.id)) fail(evFile, `duplicate event id "${ev.id}" in topic "${topicId}"`);
+    eventIds.add(ev.id);
+
+    if (typeof ev.year !== "number" || Number.isNaN(ev.year)) fail(evFile, "year must be a number");
+    if (!places.has(ev.placeId)) fail(evFile, `unknown placeId "${ev.placeId}"`);
+    if (![0, 1, 2].includes(ev.confidence)) fail(evFile, `confidence must be 0, 1, or 2`);
+
+    for (const pid of ev.peopleIds || []) {
+      if (!people.has(pid)) fail(evFile, `unknown personId "${pid}"`);
+    }
+
+    for (const lang of ["en", "id"]) {
+      const loc = ev.i18n?.[lang];
+      if (!loc) {
+        fail(evFile, `missing i18n.${lang}`);
+        continue;
+      }
+      if (!loc.displayDate) fail(evFile, `missing i18n.${lang}.displayDate`);
+      if (!loc.title) fail(evFile, `missing i18n.${lang}.title`);
+      if (!loc.summary) fail(evFile, `missing i18n.${lang}.summary`);
+      if (ev.confidence === 2 && !loc.disputed) {
+        fail(evFile, `contested event (confidence 2) must explain why in i18n.${lang}.disputed`);
+      }
+    }
+
+    if (ev.storyFiles) {
+      for (const [lang, relMd] of Object.entries(ev.storyFiles)) {
+        const mdPath = path.join(eventsDir, relMd);
+        if (!fs.existsSync(mdPath)) {
+          fail(evFile, `storyFiles.${lang} references missing file "${relMd}"`);
+        } else if (fs.readFileSync(mdPath, "utf8").trim().length === 0) {
+          fail(evFile, `storyFiles.${lang} "${relMd}" is empty`);
+        }
+      }
+    }
+
+    if (!Array.isArray(ev.sources) || ev.sources.length === 0) {
+      fail(evFile, "every event must cite at least one source");
+    } else {
+      for (const sRef of ev.sources) {
+        if (!sources.has(sRef.sourceId)) fail(evFile, `unknown sourceId "${sRef.sourceId}"`);
+        if (!sRef.section) fail(evFile, `source(${sRef.sourceId}) missing section`);
+      }
+    }
+  }
+
+  const linksFile = path.join(tDir, "links.json");
+  if (fs.existsSync(linksFile)) {
+    const links = readJsonStrict(linksFile);
+    if (Array.isArray(links)) {
+      for (const l of links) {
+        totalLinks += 1;
+        if (!eventIds.has(l.from)) fail(linksFile, `link.from "${l.from}" not found in events`);
+        if (!eventIds.has(l.to)) fail(linksFile, `link.to "${l.to}" not found in events`);
+        assertLangObj(linksFile, l.label, `link(${l.from}->${l.to}).label`);
+        for (const sRef of l.sources || []) {
+          if (!sources.has(sRef.sourceId)) fail(linksFile, `link source unknown sourceId "${sRef.sourceId}"`);
+        }
+      }
+    }
+  }
+}
+
+// 5. Validate EN/ID UI String Parity
+const enKeys = Object.keys(UI_STRINGS.en).sort();
+const idKeys = Object.keys(UI_STRINGS.id).sort();
+if (JSON.stringify(enKeys) !== JSON.stringify(idKeys)) {
+  fail(path.join(root, "js/i18n.js"), "UI_STRINGS.en and UI_STRINGS.id keys do not match");
+}
+
+if (errors.length > 0) {
+  console.error(`Validation failed with ${errors.length} error(s):`);
+  for (const e of errors) console.error(`  - ${e}`);
+  process.exit(1);
+}
+
+console.log(
+  `OK content valid: ${topicIds.length} topics, ${totalEvents} events, ${totalLinks} links, ${people.size} people, ${places.size} places, ${sources.size} sources.`
+);

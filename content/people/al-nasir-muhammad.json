@@ -1,0 +1,31 @@
+{
+  "id": "al-nasir-muhammad",
+  "name": "al-Nasir Muhammad",
+  "lifespan": {
+    "en": "1285–1341 CE",
+    "id": "1285–1341 M"
+  },
+  "role": {
+    "en": "Mamluk Sultan of Egypt & Syria",
+    "id": "Sultan Mamluk Mesir & Syam"
+  },
+  "bio": {
+    "en": "Long-reigning Bahri Mamluk Sultan whose third reign (1310–1341) marked the architectural and commercial golden age of Cairo visited by Ibn Battuta in 1326 CE.",
+    "id": "Sultan Mamluk Bahri yang masa pemerintahannya menandai puncak kejayaan arsitektur dan niaga Kairo saat dikunjungi Ibnu Batutah pada 1326 M."
+  },
+  "relations": [
+    {
+      "personId": "ibn-battuta",
+      "relation": {
+        "en": "Ruler during Cairo visit",
+        "id": "Penguasa saat kunjungan ke Kairo"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-battuta-rihla",
+      "section": "Ibn Battuta — The Rihla, Egypt chapter"
+    }
+  ]
+}

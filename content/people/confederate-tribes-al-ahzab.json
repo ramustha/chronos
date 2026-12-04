@@ -1,0 +1,32 @@
+{
+  "id": "confederate-tribes-al-ahzab",
+  "name": "Confederate tribes (al-Ahzab)",
+  "lifespan": {
+    "en": "627 CE",
+    "id": "627 M"
+  },
+  "role": {
+    "en": "Coalition Besieging Medina in 627 CE",
+    "id": "Koalisi Pengepung Madinah 627 M"
+  },
+  "bio": {
+    "en": "An unprecedented alliance of Meccan Quraysh, Ghatafan, and allied Arabian tribes mobilized to besiege Medina during the Battle of the Trench (al-Khandaq). Stalled by the defensive trench and harsh weather, the coalition splintered and withdrew.",
+    "id": "Aliansi besar Quraisy, Ghatafan, dan suku-suku sekutu yang mengepung Madinah dalam Perang Khandaq (627 M). Tertahan oleh parit pertahanan dan badai dingin, koalisi akhirnya retak dan mundur."
+  },
+  "relations": [
+    {
+      "personId": "abu-sufyan",
+      "relation": {
+        "en": "Coalition commander",
+        "id": "Panglima koalisi"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "quran",
+      "section": "Qur'an, Surah al-Ahzab (verify)",
+      "url": "https://quran.com/33"
+    }
+  ]
+}

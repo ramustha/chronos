@@ -1,0 +1,97 @@
+{
+  "id": "spaceflight-milestones",
+  "order": 3,
+  "verificationMode": "modern-news",
+  "defaultView": {
+    "lat": 28,
+    "lng": 45,
+    "altitude": 2.2
+  },
+  "title": {
+    "en": "Milestones of Space Exploration",
+    "id": "Tonggak Eksplorasi Antariksa"
+  },
+  "subtitle": {
+    "en": "From the first artificial satellite to lunar south-pole landings",
+    "id": "Dari satelit buatan pertama hingga pendaratan kutub selatan Bulan"
+  },
+  "category": {
+    "en": "Modern Science & History",
+    "id": "Sains & Sejarah Modern"
+  },
+  "eraLabel": {
+    "en": "1957–2023 CE",
+    "id": "1957–2023 M"
+  },
+  "dateNote": {
+    "en": "Dates are recorded in Coordinated Universal Time (UTC) / Gregorian calendar.",
+    "id": "Tanggal dicatat menurut Waktu Universal Terkoordinasi (UTC) / kalender Gregorian."
+  },
+  "disclaimer": {
+    "en": "Confidence ratings are editorial indicators showing multi-source documentary verification. Modern news-verification APIs (Fact Check / MBFC / NewsGuard) will hook into this schema in Phase 2.",
+    "id": "Tingkat keyakinan ini merupakan indikator editorial verifikasi dokumenter multi-sumber. Integrasi API pemeriksa fakta berita modern akan ditambahkan pada Fase 2."
+  },
+  "chapters": [
+    {
+      "id": "sp-race",
+      "startYear": 1957,
+      "endYear": 1975,
+      "title": {
+        "en": "The Space Race & Lunar Firsts",
+        "id": "Perlombaan Antariksa & Bulan"
+      },
+      "subtitle": {
+        "en": "From Sputnik 1 and Vostok 1 to Apollo 11 on the Moon",
+        "id": "Dari Sputnik 1 dan Vostok 1 hingga pendaratan Apollo 11 di Bulan"
+      }
+    },
+    {
+      "id": "sp-global",
+      "startYear": 1976,
+      "endYear": 2025,
+      "title": {
+        "en": "Global Cooperation & Deep Space",
+        "id": "Kolaborasi Global & Antariksa Jauh"
+      },
+      "subtitle": {
+        "en": "International Space Station, James Webb, and Chandrayaan-3",
+        "id": "ISS, Teleskop James Webb, dan Chandrayaan-3"
+      }
+    }
+  ],
+  "confidenceLevels": [
+    {
+      "level": 0,
+      "label": {
+        "en": "Well-attested",
+        "id": "Terkonfirmasi kuat"
+      },
+      "description": {
+        "en": "Independently verified by international telemetry, official agency archives, and global reporting.",
+        "id": "Terverifikasi independen melalui telemetri internasional, arsip resmi badan antariksa, dan liputan global."
+      }
+    },
+    {
+      "level": 1,
+      "label": {
+        "en": "Single-agency / secondary",
+        "id": "Lembaga tunggal / sekunder"
+      },
+      "description": {
+        "en": "Reported by a primary mission operator with limited independent third-party telemetry.",
+        "id": "Dilaporkan oleh operator misi utama dengan telemetri pihak ketiga yang terbatas."
+      }
+    },
+    {
+      "level": 2,
+      "label": {
+        "en": "Contested",
+        "id": "Diperdebatkan"
+      },
+      "description": {
+        "en": "Details, claims, or attribution remain disputed among analysts or agencies.",
+        "id": "Rincian, klaim, atau atribusinya masih diperdebatkan para analis atau lembaga."
+      }
+    }
+  ]
+}

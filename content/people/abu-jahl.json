@@ -1,0 +1,31 @@
+{
+  "id": "abu-jahl",
+  "name": "Abu Jahl",
+  "lifespan": {
+    "en": "d. 624 CE",
+    "id": "wafat 624 M"
+  },
+  "role": {
+    "en": "Leading Meccan Adversary (Amr ibn Hisham)",
+    "id": "Penentang Utama dari Makkah (Amr ibn Hisham)"
+  },
+  "bio": {
+    "en": "Influential leader of the Banu Makhzum clan in Mecca and one of the fiercest opponents of Muhammad ﷺ and early Muslims. He insisted on marching to confront Medina at the Battle of Badr, where he was killed in 624 CE.",
+    "id": "Pemuka berpengaruh dari klan Bani Makhzum di Makkah dan salah satu penentang paling keras terhadap dakwah Nabi ﷺ. Ia bersikeras memimpin pasukan Quraisy menghadapi Madinah di Perang Badar hingga tewas pada 624 M."
+  },
+  "relations": [
+    {
+      "personId": "quraysh-clans",
+      "relation": {
+        "en": "Banu Makhzum leader",
+        "id": "Pemuka Bani Makhzum"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham — Sirah, Battle of Badr section (verify)"
+    }
+  ]
+}

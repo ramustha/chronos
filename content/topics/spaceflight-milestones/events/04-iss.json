@@ -1,0 +1,36 @@
+{
+  "id": "iss",
+  "year": 1998,
+  "placeId": "baikonur-cosmodrome",
+  "peopleIds": [
+    "nasa",
+    "roscosmos",
+    "esa",
+    "jaxa",
+    "csa"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "20 November 1998",
+      "title": "First Module of the International Space Station",
+      "summary": "The launch of the Zarya functional cargo block began orbital assembly of the International Space Station, which has hosted continuous human presence in low Earth orbit since November 2000.",
+      "disputed": null,
+      "historiographyNote": null
+    },
+    "id": {
+      "displayDate": "20 November 1998",
+      "title": "Modul Pertama Stasiun Luar Angkasa Internasional (ISS)",
+      "summary": "Peluncuran modul Zarya memulai perakitan orbit Stasiun Luar Angkasa Internasional, yang terus dihuni manusia tanpa henti di orbit rendah Bumi sejak November 2000.",
+      "disputed": null,
+      "historiographyNote": null
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "international-space-station-assembly-tim",
+      "section": "International Space Station Assembly Timeline",
+      "reliabilityNote": "Joint five-agency operational record."
+    }
+  ]
+}

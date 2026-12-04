@@ -1,0 +1,31 @@
+{
+  "id": "isro",
+  "name": "ISRO",
+  "lifespan": {
+    "en": "Founded 1969",
+    "id": "Didirikan 1969"
+  },
+  "role": {
+    "en": "Indian Space Research Organisation",
+    "id": "Organisasi Riset Antariksa India"
+  },
+  "bio": {
+    "en": "India's national space agency, renowned for cost-effective planetary missions including Mars Orbiter Mission and Chandrayaan-3's historic soft landing near the lunar south pole.",
+    "id": "Lembaga antariksa India yang terkenal akan misi efisien seperti Mars Orbiter dan pendaratan lunak bersejarah Chandrayaan-3 di kawasan kutub selatan Bulan."
+  },
+  "relations": [
+    {
+      "personId": "s-somanath",
+      "relation": {
+        "en": "Chairman during Chandrayaan-3",
+        "id": "Chairman during Chandrayaan-3"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "isro-archives",
+      "section": "ISRO Chandrayaan-3 Documentation"
+    }
+  ]
+}

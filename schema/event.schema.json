@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Chronos Event",
+  "type": "object",
+  "required": ["id", "year", "placeId", "confidence", "i18n", "sources"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "year": { "type": "number" },
+    "placeId": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "peopleIds": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }
+    },
+    "confidence": { "type": "integer", "enum": [0, 1, 2] },
+    "i18n": {
+      "type": "object",
+      "required": ["en", "id"],
+      "properties": {
+        "en": {
+          "type": "object",
+          "required": ["displayDate", "title", "summary"],
+          "properties": {
+            "displayDate": { "type": "string", "minLength": 1 },
+            "title": { "type": "string", "minLength": 1 },
+            "summary": { "type": "string", "minLength": 1 },
+            "disputed": { "type": ["string", "null"] },
+            "historiographyNote": { "type": ["string", "null"] }
+          }
+        },
+        "id": {
+          "type": "object",
+          "required": ["displayDate", "title", "summary"],
+          "properties": {
+            "displayDate": { "type": "string", "minLength": 1 },
+            "title": { "type": "string", "minLength": 1 },
+            "summary": { "type": "string", "minLength": 1 },
+            "disputed": { "type": ["string", "null"] },
+            "historiographyNote": { "type": ["string", "null"] }
+          }
+        }
+      }
+    },
+    "storyFiles": {
+      "type": "object",
+      "properties": {
+        "en": { "type": "string" },
+        "id": { "type": "string" }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["sourceId", "section"],
+        "properties": {
+          "sourceId": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "section": { "type": "string", "minLength": 1 },
+          "url": { "type": ["string", "null"] },
+          "reliabilityNote": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}

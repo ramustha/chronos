@@ -1,0 +1,45 @@
+{
+  "id": "tre",
+  "year": 627,
+  "placeId": "medina",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "salman-al-farisi",
+    "abu-sufyan",
+    "confederate-tribes-al-ahzab"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "c. April 627 CE (Shawwal 5 AH, approximate)",
+      "title": "Battle of the Trench (al-Khandaq / al-Ahzab)",
+      "summary": "When a coalition of Quraysh and allied tribes besieged Medina, the defenders dug a defensive trench on the northern approaches—attributed in tradition to Salman al-Farisi's advice—neutralizing the cavalry until the siege collapsed.",
+      "disputed": null,
+      "historiographyNote": "The siege of the Confederates (al-Ahzab) is directly referenced in the Qur'an."
+    },
+    "id": {
+      "displayDate": "sek. April 627 M (Syawal 5 H, perkiraan)",
+      "title": "Perang Khandaq (Parit / al-Ahzab)",
+      "summary": "Ketika koalisi Quraisy dan suku-suku sekutu mengepung Madinah, kaum Muslim menggali parit pertahanan di sisi utara—dalam tradisi atas usul Salman al-Farisi—yang melumpuhkan kavaleri musuh hingga pengepungan bubar.",
+      "disputed": null,
+      "historiographyNote": "Pengepungan pasukan bersekutu (al-Ahzab) dirujuk langsung dalam Al-Qur'an."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "quran",
+      "section": "Qur'an, Surah al-Ahzab (The Confederates; verify)",
+      "url": "https://quran.com/33",
+      "reliabilityNote": "Contemporary scriptural account of the coalition siege."
+    },
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari & Sahih Muslim — Book of Maghazi, Battle of the Trench (verify)",
+      "reliabilityNote": "Multiple early eyewitness narrations."
+    }
+  ],
+  "storyFiles": {
+    "en": "18-tre.en.md",
+    "id": "18-tre.id.md"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "s-somanath",
+  "name": "S. Somanath",
+  "lifespan": {
+    "en": "b. 1963",
+    "id": "lahir 1963"
+  },
+  "role": {
+    "en": "Aerospace Engineer & ISRO Chairman (2022–2025)",
+    "id": "Insinyur Dirgantara & Ketua ISRO (2022–2025)"
+  },
+  "bio": {
+    "en": "Launch-vehicle specialist who led ISRO through the redesign and historic lunar south-pole region touchdown of Chandrayaan-3 in August 2023.",
+    "id": "Ahli roket peluncur yang memimpin ISRO melewati perancangan ulang hingga keberhasilan pendaratan lunak Chandrayaan-3 pada Agustus 2023."
+  },
+  "relations": [
+    {
+      "personId": "isro",
+      "relation": {
+        "en": "Chairman",
+        "id": "Chairman"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "isro-archives",
+      "section": "ISRO Chandrayaan-3 Documentation"
+    }
+  ]
+}

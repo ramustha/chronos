@@ -1,0 +1,45 @@
+{
+  "id": "fatimah-bint-muhammad",
+  "name": "Fatimah bint Muhammad",
+  "lifespan": {
+    "en": "c. 605–632 CE (approximate)",
+    "id": "sek. 605–632 M (perkiraan)"
+  },
+  "role": {
+    "en": "Daughter of the Prophet ﷺ",
+    "id": "Putri Nabi Muhammad ﷺ"
+  },
+  "bio": {
+    "en": "Daughter of Muhammad ﷺ and Khadijah bint Khuwaylid, married to Ali ibn Abi Talib in Medina and mother of Hasan and Husayn. Deeply revered across Islamic traditions for her devotion and closeness to her father, she passed away roughly six months after him.",
+    "id": "Putri Nabi Muhammad ﷺ dan Khadijah bint Khuwaylid, istri Ali ibn Abi Talib di Madinah sekaligus ibunda Hasan dan Husayn. Sangat dimuliakan dalam tradisi Islam karena ketulusan dan kedekatannya dengan sang ayah, dan wafat sekitar enam bulan setelah beliau."
+  },
+  "relations": [
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Father",
+        "id": "Ayah"
+      }
+    },
+    {
+      "personId": "khadijah-bint-khuwaylid",
+      "relation": {
+        "en": "Mother",
+        "id": "Ibu"
+      }
+    },
+    {
+      "personId": "ali-ibn-abi-talib",
+      "relation": {
+        "en": "Husband",
+        "id": "Suami"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari — Virtues of Fatimah (verify)"
+    }
+  ]
+}

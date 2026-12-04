@@ -1,0 +1,41 @@
+{
+  "id": "qzh",
+  "year": 1346,
+  "placeId": "quanzhou",
+  "peopleIds": [
+    "ibn-battuta"
+  ],
+  "confidence": 2,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 1345–1346 CE (approximate)",
+      "title": "Voyage to Quanzhou (Zaytun), Yuan China",
+      "summary": "The Rihla describes Ibn Battuta arriving at the great maritime port of Zaytun (Quanzhou), marveling at Chinese porcelain, silk, paper currency, and Muslim merchant quarters, and traveling onward to Hangzhou and Khanbaliq (Beijing).",
+      "disputed": "Historians actively debate how far north in China Ibn Battuta personally traveled, or whether sections of the China narrative were reconstructed from hearsay and earlier Arab geographers.",
+      "historiographyNote": "Scholars like Ross Dunn accept a visit to southern ports like Quanzhou while questioning the northern leg to Beijing; others such as Ralf Elger argue the China section may be largely literary compilation."
+    },
+    "id": {
+      "displayDate": "sek. 1345–1346 M (perkiraan)",
+      "title": "Pelayaran ke Quanzhou (Zaytun), Tiongkok Yuan",
+      "summary": "Kitab Rihlah mengisahkan Ibnu Batutah tiba di pelabuhan maritim besar Zaytun (Quanzhou), mengagumi porselen, sutra, uang kertas, serta permukiman pedagang Muslim, lalu melanjut ke Hangzhou dan Khanbaliq (Beijing).",
+      "disputed": "Sejarawan aktif memperdebatkan seberapa jauh ke utara Tiongkok Ibnu Batutah benar-benar berkunjung, atau apakah sebagian kisah Tiongkok disusun dari cerita lisan dan geografer Arab sebelumnya.",
+      "historiographyNote": "Peneliti seperti Ross Dunn menerima kunjungannya ke pelabuhan selatan seperti Quanzhou sembari meragukan rute utara ke Beijing; sementara Ralf Elger berargumen bagian Tiongkok mungkin banyak berupa kompilasi sastra."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "ibn-battuta-rihla",
+      "section": "Ibn Battuta, The Rihla — China chapters",
+      "reliabilityNote": "Contains chronological compressions and place-name ambiguities."
+    },
+    {
+      "sourceId": "ross-dunn-ibn-battuta",
+      "section": "Ross E. Dunn, The Adventures of Ibn Battuta — China chapter",
+      "reliabilityNote": "Reviews arguments for and against the full China itinerary."
+    }
+  ],
+  "storyFiles": {
+    "en": "06-qzh.en.md",
+    "id": "06-qzh.id.md"
+  }
+}

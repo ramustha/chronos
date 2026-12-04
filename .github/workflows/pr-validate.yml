@@ -1,0 +1,34 @@
+name: Validate Content & PR Check
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validate modular content/, schemas, refs, and EN/ID parity
+        run: npm run validate
+
+      - name: Compile content/ into public/data/
+        run: npm run build
+
+      - name: Verify JS module syntax
+        run: |
+          node --check js/schema-normalizer.js
+          node --check js/i18n.js
+          node --check js/map-2d-view.js
+          node --check js/studio.js
+          node --check js/app.js
+
+      - name: Ensure compiled public/data/ matches content/
+        run: git diff --exit-code public/data/

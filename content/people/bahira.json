@@ -1,0 +1,38 @@
+{
+  "id": "bahira",
+  "name": "Bahira",
+  "lifespan": {
+    "en": "Late 6th c. CE (contested account)",
+    "id": "Akhir abad ke-6 M (diperdebatkan)"
+  },
+  "role": {
+    "en": "Christian Monk of Busra (Traditional Account)",
+    "id": "Rahib Kristen di Busra (Riwayat Tradisional)"
+  },
+  "bio": {
+    "en": "According to classical Sirah and chronicle narratives, a Christian monk living near Busra in Syria who hosted Abu Talib's caravan and noted signs of prophethood in young Muhammad ﷺ. Both classical hadith critics and modern historians debate the historicity and textual details of the story.",
+    "id": "Dalam riwayat Sirah dan kronik klasik, seorang rahib Kristen dekat Busra di Syam yang menjamu kafilah Abu Thalib dan mengenali tanda kenabian pada Muhammad ﷺ muda. Historisitas serta rincian kisah ini diperdebatkan dalam kritik hadis klasik maupun historiografi modern."
+  },
+  "relations": [
+    {
+      "personId": "abu-talib",
+      "relation": {
+        "en": "Caravan leader in narrative",
+        "id": "Pemimpin kafilah dalam kisah"
+      }
+    },
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Young traveler in narrative",
+        "id": "Musafir muda dalam kisah"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham — Sirah, Bahira section (verify)"
+    }
+  ]
+}

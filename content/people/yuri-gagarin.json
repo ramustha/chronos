@@ -1,0 +1,32 @@
+{
+  "id": "yuri-gagarin",
+  "name": "Yuri Gagarin",
+  "lifespan": {
+    "en": "1934–1968",
+    "id": "1934–1968"
+  },
+  "role": {
+    "en": "First Human in Space",
+    "id": "Manusia Pertama di Luar Angkasa"
+  },
+  "bio": {
+    "en": "Soviet Air Force pilot selected from thousands of candidates to fly Vostok 1 on 12 April 1961, completing one orbit of Earth and becoming an international symbol of human spaceflight.",
+    "id": "Pilot Angkatan Udara Soviet yang terbang dalam Vostok 1 pada 12 April 1961 menyelesaikan satu orbit Bumi dan menjadi simbol global penjelajahan antariksa."
+  },
+  "relations": [
+    {
+      "personId": "sergei-korolev",
+      "relation": {
+        "en": "Chief mission designer",
+        "id": "Kepala perancang misi"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "nasa-archives",
+      "section": "NASA / ESA Vostok 1 Historical Record",
+      "url": "https://www.nasa.gov/mission/vostok-1/"
+    }
+  ]
+}

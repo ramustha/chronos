@@ -1,0 +1,38 @@
+{
+  "id": "umar-ibn-al-khattab",
+  "name": "Umar ibn al-Khattab",
+  "lifespan": {
+    "en": "c. 584–644 CE",
+    "id": "sek. 584–644 M"
+  },
+  "role": {
+    "en": "Senior Companion & Second Caliph",
+    "id": "Sahabat Utama & Khalifah Kedua"
+  },
+  "bio": {
+    "en": "Initially a fierce opponent of early Muslims in Mecca, Umar's conversion strengthened the nascent community. In Medina he served as one of Muhammad's ﷺ closest counselors across Badr, Hudaybiyyah, and the Farewell Pilgrimage, later leading major institutional expansion as the second Caliph.",
+    "id": "Semula penentang keras di Makkah sebelum keislamannya memperkuat barisan kaum Muslim. Di Madinah ia menjadi salah satu penasihat terdekat Nabi ﷺ sejak Badar hingga Haji Wada', lalu memimpin perluasan dan penataan lembaga sebagai Khalifah kedua."
+  },
+  "relations": [
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Companion & father-in-law",
+        "id": "Sahabat & mertua"
+      }
+    },
+    {
+      "personId": "abu-bakr",
+      "relation": {
+        "en": "Close colleague",
+        "id": "Rekan seperjuangan"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari — Book of Virtues of the Companions (verify)"
+    }
+  ]
+}

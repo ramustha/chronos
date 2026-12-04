@@ -1,0 +1,31 @@
+{
+  "id": "al-najashi-negus",
+  "name": "al-Najashi (Negus)",
+  "lifespan": {
+    "en": "Early 7th c. CE (Ashamah ibn Abjar in tradition)",
+    "id": "Awal abad ke-7 M"
+  },
+  "role": {
+    "en": "Christian King of Aksum (Abyssinia)",
+    "id": "Raja Kristen Kerajaan Aksum (Habasyah)"
+  },
+  "bio": {
+    "en": "Ruler of the East African Kingdom of Aksum who granted safe haven to persecuted early Muslims fleeing Mecca around c. 615 CE, refusing Quraysh requests to hand them over after hearing Ja'far's address.",
+    "id": "Penguasa Kerajaan Aksum di Afrika Timur yang memberi suaka aman bagi kaum Muslim awal yang menghindari tekanan Makkah sekitar 615 M dan menolak permintaan ekstradisi utusan Quraisy."
+  },
+  "relations": [
+    {
+      "personId": "ja-far-ibn-abi-talib",
+      "relation": {
+        "en": "Refugee spokesperson",
+        "id": "Juru bicara pengungsi"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham — Sirah, Abyssinia section (verify)"
+    }
+  ]
+}

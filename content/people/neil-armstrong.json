@@ -1,0 +1,39 @@
+{
+  "id": "neil-armstrong",
+  "name": "Neil Armstrong",
+  "lifespan": {
+    "en": "1930–2012",
+    "id": "1930–2012"
+  },
+  "role": {
+    "en": "Commander of Apollo 11",
+    "id": "Komandan Misi Apollo 11"
+  },
+  "bio": {
+    "en": "Naval aviator, X-15 test pilot, and NASA astronaut who commanded Apollo 11 and became the first person to walk on the Moon on 20 July 1969.",
+    "id": "Pilot uji dan astronaut NASA yang memimpin Apollo 11 serta menjadi manusia pertama yang menjejakkan kaki di Bulan pada 20 Juli 1969."
+  },
+  "relations": [
+    {
+      "personId": "buzz-aldrin",
+      "relation": {
+        "en": "Lunar Module Pilot",
+        "id": "Pilot Modul Bulan"
+      }
+    },
+    {
+      "personId": "michael-collins",
+      "relation": {
+        "en": "Command Module Pilot",
+        "id": "Pilot Modul Komando"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "nasa-archives",
+      "section": "NASA Apollo 11 Mission Overview",
+      "url": "https://www.nasa.gov/mission/apollo-11/"
+    }
+  ]
+}

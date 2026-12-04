@@ -1,0 +1,44 @@
+{
+  "id": "con",
+  "year": 623,
+  "placeId": "medina",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "muhajirun",
+    "ansar-of-yathrib",
+    "medinan-jewish-tribes"
+  ],
+  "confidence": 2,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 622–623 CE (1–2 AH, approximate)",
+      "title": "Constitution of Medina (Sahifat al-Madinah)",
+      "summary": "A compact establishing mutual defense, legal arbitration, and communal rights and duties among the Emigrants (Muhajirun), Helpers (Ansar), and allied tribes in Medina as a single political community (ummah).",
+      "disputed": "While widely regarded by modern historians as an authentic early document, scholars debate its exact date and whether the preserved text was drafted as one document or compiled from several agreements over time.",
+      "historiographyNote": "Notable in modern historiography because even skeptical historians (such as Wellhausen, Watt, Serjeant, and Lecker) generally treat the document's archaic wording as genuinely dating to Muhammad's ﷺ lifetime, though they disagree on whether it comprises one charter or several clauses merged later."
+    },
+    "id": {
+      "displayDate": "sek. 622–623 M (1–2 H, perkiraan)",
+      "title": "Piagam Madinah (Sahifat al-Madinah)",
+      "summary": "Kesepakatan yang menetapkan pertahanan bersama, arbitrase hukum, serta hak dan kewajiban komunal antara kaum Muhajirin, Anshar, dan suku-suku sekutu di Madinah sebagai satu komunitas politik (ummah).",
+      "disputed": "Meski diakui luas oleh sejarawan modern sebagai dokumen awal yang otentik, para peneliti memperdebatkan tanggal pastinya dan apakah teks yang tersisa disusun sekaligus atau gabungan beberapa perjanjian bertahap.",
+      "historiographyNote": "Menonjol dalam historiografi modern karena bahkan sejarawan kritis (seperti Wellhausen, Watt, Serjeant, dan Lecker) umumnya memandang gaya bahasanya yang arkais benar-benar berasal dari masa Nabi ﷺ, meski berbeda pendapat soal kesatuan dokumennya."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham, Sirah — Compact of Medina text (verify)",
+      "reliabilityNote": "Primary surviving full text of the charter."
+    },
+    {
+      "sourceId": "abu-ubayd-amwal",
+      "section": "Abu Ubayd, Kitab al-Amwal — Parallel version of the Medinan charter (verify)",
+      "reliabilityNote": "Independent recension corroborating core provisions."
+    }
+  ],
+  "storyFiles": {
+    "en": "15-con.en.md",
+    "id": "15-con.id.md"
+  }
+}

@@ -1,0 +1,637 @@
+{
+  "id": "spaceflight-milestones",
+  "title": "Milestones of Space Exploration",
+  "subtitle": "From the first artificial satellite to lunar south-pole landings",
+  "category": "Modern Science & History",
+  "eraLabel": "1957–2023 CE",
+  "dateNote": "Dates are recorded in Coordinated Universal Time (UTC) / Gregorian calendar.",
+  "verificationMode": "modern-news",
+  "disclaimer": "Confidence ratings are editorial indicators showing multi-source documentary verification. Modern news-verification APIs (Fact Check / MBFC / NewsGuard) will hook into this schema in Phase 2.",
+  "defaultView": {
+    "lat": 28,
+    "lng": 45,
+    "altitude": 2.2
+  },
+  "chapters": [
+    {
+      "id": "sp-race",
+      "title": "The Space Race & Lunar Firsts",
+      "subtitle": "From Sputnik 1 and Vostok 1 to Apollo 11 on the Moon",
+      "startYear": 1957,
+      "endYear": 1975
+    },
+    {
+      "id": "sp-global",
+      "title": "Global Cooperation & Deep Space",
+      "subtitle": "International Space Station, James Webb, and Chandrayaan-3",
+      "startYear": 1976,
+      "endYear": 2025
+    }
+  ],
+  "confidenceLevels": [
+    {
+      "level": 0,
+      "label": "Well-attested",
+      "description": "Independently verified by international telemetry, official agency archives, and global reporting."
+    },
+    {
+      "level": 1,
+      "label": "Single-agency / secondary",
+      "description": "Reported by a primary mission operator with limited independent third-party telemetry."
+    },
+    {
+      "level": 2,
+      "label": "Contested",
+      "description": "Details, claims, or attribution remain disputed among analysts or agencies."
+    }
+  ],
+  "events": [
+    {
+      "id": "spu",
+      "year": 1957,
+      "placeId": "baikonur-cosmodrome",
+      "peopleIds": [
+        "sergei-korolev",
+        "soviet-space-program"
+      ],
+      "displayDate": "4 October 1957",
+      "title": "Launch of Sputnik 1",
+      "place": "Baikonur Cosmodrome, Kazakhstan",
+      "lat": 45.92,
+      "lng": 63.342,
+      "who": [
+        "Sergei Korolev",
+        "Soviet Space Program"
+      ],
+      "summary": "The Soviet Union launched the first artificial Earth satellite, Sputnik 1, whose radio beacons were tracked by scientists and amateur radio operators worldwide, ushering in the Space Age.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": null,
+      "sources": [
+        {
+          "sourceId": "nasa-archives",
+          "kind": "Official archive",
+          "name": "NASA History — Sputnik and the Dawn of the Space Age",
+          "url": "https://www.nasa.gov/history/sputnik/",
+          "publisher": "NASA / ESA / CSA",
+          "century": "20th–21st c.",
+          "reliabilityNote": "Official space-agency historical archive corroborated by worldwide radio tracking."
+        }
+      ],
+      "longStory": [
+        "Weighing just 83.6 kg with four trailing whip antennas, Sputnik 1 orbited Earth every 96 minutes while transmitting rhythmic radio pulses at 20 and 40 MHz that could be picked up worldwide.",
+        "Its launch demonstrated intercontinental rocket capability and catalyzed both the creation of NASA in 1958 and rapid investment in space science."
+      ]
+    },
+    {
+      "id": "vos",
+      "year": 1961,
+      "placeId": "baikonur-cosmodrome",
+      "peopleIds": [
+        "yuri-gagarin",
+        "sergei-korolev",
+        "soviet-space-program"
+      ],
+      "displayDate": "12 April 1961",
+      "title": "First Human Spaceflight (Vostok 1)",
+      "place": "Baikonur Cosmodrome, Kazakhstan",
+      "lat": 45.92,
+      "lng": 63.342,
+      "who": [
+        "Yuri Gagarin",
+        "Sergei Korolev",
+        "Soviet Space Program"
+      ],
+      "summary": "Cosmonaut Yuri Gagarin completed one full orbit of Earth aboard Vostok 1 in 108 minutes, becoming the first human to journey into outer space.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": "The Soviet Union initially omitted that Gagarin ejected and parachuted separately from the capsule before landing—a detail later publicly confirmed.",
+      "sources": [
+        {
+          "sourceId": "nasa-archives",
+          "kind": "Official archive",
+          "name": "ESA / NASA Historical Record of Vostok 1",
+          "url": "https://www.nasa.gov/mission/vostok-1/",
+          "publisher": "NASA / ESA / CSA",
+          "century": "20th–21st c.",
+          "reliabilityNote": "Cross-checked against FAI certification records and declassified archives."
+        }
+      ]
+    },
+    {
+      "id": "a11",
+      "year": 1969,
+      "placeId": "kennedy-space-center",
+      "peopleIds": [
+        "neil-armstrong",
+        "buzz-aldrin",
+        "michael-collins",
+        "nasa"
+      ],
+      "displayDate": "16–20 July 1969",
+      "title": "Apollo 11 Crewed Moon Landing",
+      "place": "Kennedy Space Center, Florida (Launch)",
+      "lat": 28.573,
+      "lng": -80.649,
+      "who": [
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Michael Collins",
+        "NASA"
+      ],
+      "summary": "Launching atop a Saturn V rocket from Florida, Apollo 11 landed Neil Armstrong and Buzz Aldrin on the Moon's Sea of Tranquility, returning 21.5 kg of lunar samples to Earth.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": "Independently verified by lunar laser retroreflectors, returned rock samples, and orbital imagery from Japanese, Indian, and US spacecraft.",
+      "sources": [
+        {
+          "sourceId": "nasa-archives",
+          "kind": "Official archive",
+          "name": "NASA Apollo 11 Mission Overview",
+          "url": "https://www.nasa.gov/mission/apollo-11/",
+          "publisher": "NASA / ESA / CSA",
+          "century": "20th–21st c.",
+          "reliabilityNote": "Extensive primary telemetry, lunar samples, and third-party orbital imaging."
+        }
+      ],
+      "longStory": [
+        "After a three-day transit to lunar orbit, the Lunar Module Eagle descended toward the Sea of Tranquility with less than 30 seconds of hover fuel remaining before Neil Armstrong manually piloted clear of a boulder field.",
+        "An estimated 650 million people watched live television broadcasts as Armstrong and Aldrin deployed scientific instruments, including a laser retroreflector still used today."
+      ]
+    },
+    {
+      "id": "iss",
+      "year": 1998,
+      "placeId": "baikonur-cosmodrome",
+      "peopleIds": [
+        "nasa",
+        "roscosmos",
+        "esa",
+        "jaxa",
+        "csa"
+      ],
+      "displayDate": "20 November 1998",
+      "title": "First Module of the International Space Station",
+      "place": "Baikonur Cosmodrome, Kazakhstan",
+      "lat": 45.92,
+      "lng": 63.342,
+      "who": [
+        "NASA",
+        "Roscosmos",
+        "ESA",
+        "JAXA",
+        "CSA"
+      ],
+      "summary": "The launch of the Zarya functional cargo block began orbital assembly of the International Space Station, which has hosted continuous human presence in low Earth orbit since November 2000.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": null,
+      "sources": [
+        {
+          "sourceId": "international-space-station-assembly-tim",
+          "kind": "Official archive",
+          "name": "International Space Station Assembly Timeline",
+          "url": "https://www.nasa.gov/international-space-station/",
+          "publisher": "NASA / Partner Agencies",
+          "century": "20th–21st c.",
+          "reliabilityNote": "Joint five-agency operational record."
+        }
+      ]
+    },
+    {
+      "id": "jwt",
+      "year": 2021,
+      "placeId": "guiana-space-centre",
+      "peopleIds": [
+        "nasa",
+        "esa",
+        "csa"
+      ],
+      "displayDate": "25 December 2021",
+      "title": "James Webb Space Telescope Launch",
+      "place": "Guiana Space Centre, Kourou",
+      "lat": 5.239,
+      "lng": -52.768,
+      "who": [
+        "NASA",
+        "ESA",
+        "CSA"
+      ],
+      "summary": "Launched aboard an Ariane 5 rocket from French Guiana, the James Webb Space Telescope deployed its 6.5-meter gold-coated mirror at the Sun-Earth L2 point to observe the early universe in infrared.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": null,
+      "sources": [
+        {
+          "sourceId": "nasa-archives",
+          "kind": "Official archive",
+          "name": "ESA / NASA Webb Launch & Mission Portal",
+          "url": "https://science.nasa.gov/mission/webb/",
+          "publisher": "NASA / ESA / CSA",
+          "century": "20th–21st c.",
+          "reliabilityNote": "Public telemetry and peer-reviewed scientific observations."
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "year": 2023,
+      "placeId": "satish-dhawan-space-centre",
+      "peopleIds": [
+        "isro",
+        "s-somanath"
+      ],
+      "displayDate": "23 August 2023",
+      "title": "Chandrayaan-3 Lunar South-Pole Region Landing",
+      "place": "Satish Dhawan Space Centre, Sriharikota, India",
+      "lat": 13.72,
+      "lng": 80.23,
+      "who": [
+        "ISRO",
+        "S. Somanath"
+      ],
+      "summary": "India's Chandrayaan-3 mission achieved a soft landing near the Moon's south polar region with the Vikram lander and Pragyan rover, making India the fourth nation to soft-land on the Moon.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": null,
+      "sources": [
+        {
+          "sourceId": "nasa-archives",
+          "kind": "Official archive",
+          "name": "ISRO Chandrayaan-3 Mission Documentation",
+          "url": "https://www.isro.gov.in/Chandrayaan3.html",
+          "publisher": "NASA / ESA / CSA",
+          "century": "20th–21st c.",
+          "reliabilityNote": "Corroborated by NASA LRO imagery of the landing site."
+        }
+      ],
+      "longStory": [
+        "Following the hard landing of Chandrayaan-2 in 2019, ISRO redesigned Chandrayaan-3 with reinforced landing legs, wider hazard-detection sensors, and failure-tolerant guidance software.",
+        "Its soft touchdown near 69°S latitude opened direct surface measurements of lunar soil temperature and elemental composition in the high-latitude south polar region."
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "spu",
+      "to": "vos",
+      "type": "cause",
+      "label": "accelerated human flight",
+      "note": null,
+      "sources": [
+        {
+          "sourceId": "nasa-archives",
+          "kind": "Official archive",
+          "name": "NASA History — Space Race & Apollo Chronology",
+          "url": "https://www.nasa.gov/history/",
+          "publisher": "NASA / ESA / CSA",
+          "century": "20th–21st c.",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    {
+      "from": "vos",
+      "to": "a11",
+      "type": "cause",
+      "label": "sparked lunar race",
+      "note": null,
+      "sources": [
+        {
+          "sourceId": "nasa-archives",
+          "kind": "Official archive",
+          "name": "NASA History — Space Race & Apollo Chronology",
+          "url": "https://www.nasa.gov/history/",
+          "publisher": "NASA / ESA / CSA",
+          "century": "20th–21st c.",
+          "reliabilityNote": null
+        }
+      ]
+    }
+  ],
+  "people": {
+    "Sergei Korolev": {
+      "id": "sergei-korolev",
+      "role": "Chief Designer, Soviet Space Program",
+      "lifespan": "1907–1966",
+      "bio": "Ukrainian-born aerospace engineer whose identity was kept a state secret during his lifetime. He led development of the R-7 rocket family that launched Sputnik 1 and Yuri Gagarin's Vostok 1.",
+      "relations": [
+        {
+          "name": "Yuri Gagarin",
+          "relation": "First cosmonaut launched"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "nasa-archives",
+          "kind": "Official archive",
+          "name": "NASA History — Sputnik & Korolev Biography",
+          "url": "https://www.nasa.gov/history/sputnik/",
+          "publisher": "NASA / ESA / CSA",
+          "century": "20th–21st c.",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Soviet Space Program": {
+      "id": "soviet-space-program",
+      "role": "Pioneering National Space Program (USSR)",
+      "lifespan": "1955–1991",
+      "bio": "Achieved humanity's first artificial satellite (Sputnik 1), first human orbital flight (Vostok 1), first spacewalk, and first space station program.",
+      "relations": [
+        {
+          "name": "Sergei Korolev",
+          "relation": "Chief Designer"
+        },
+        {
+          "name": "Yuri Gagarin",
+          "relation": "First Cosmonaut"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "nasa-archives",
+          "kind": "Official archive",
+          "name": "NASA History — Sputnik Overview",
+          "url": "https://www.nasa.gov/history/sputnik/",
+          "publisher": "NASA / ESA / CSA",
+          "century": "20th–21st c.",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Yuri Gagarin": {
+      "id": "yuri-gagarin",
+      "role": "First Human in Space",
+      "lifespan": "1934–1968",
+      "bio": "Soviet Air Force pilot selected from thousands of candidates to fly Vostok 1 on 12 April 1961, completing one orbit of Earth and becoming an international symbol of human spaceflight.",
+      "relations": [
+        {
+          "name": "Sergei Korolev",
+          "relation": "Chief mission designer"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "nasa-archives",
+          "kind": "Official archive",
+          "name": "NASA / ESA Vostok 1 Historical Record",
+          "url": "https://www.nasa.gov/mission/vostok-1/",
+          "publisher": "NASA / ESA / CSA",
+          "century": "20th–21st c.",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Neil Armstrong": {
+      "id": "neil-armstrong",
+      "role": "Commander of Apollo 11",
+      "lifespan": "1930–2012",
+      "bio": "Naval aviator, X-15 test pilot, and NASA astronaut who commanded Apollo 11 and became the first person to walk on the Moon on 20 July 1969.",
+      "relations": [
+        {
+          "name": "Buzz Aldrin",
+          "relation": "Lunar Module Pilot"
+        },
+        {
+          "name": "Michael Collins",
+          "relation": "Command Module Pilot"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "nasa-archives",
+          "kind": "Official archive",
+          "name": "NASA Apollo 11 Mission Overview",
+          "url": "https://www.nasa.gov/mission/apollo-11/",
+          "publisher": "NASA / ESA / CSA",
+          "century": "20th–21st c.",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Buzz Aldrin": {
+      "id": "buzz-aldrin",
+      "role": "Apollo 11 Lunar Module Pilot",
+      "lifespan": "b. 1930",
+      "bio": "MIT-trained orbital rendezvous specialist and NASA astronaut who landed aboard Eagle with Neil Armstrong and became the second person to walk on the Moon.",
+      "relations": [
+        {
+          "name": "Neil Armstrong",
+          "relation": "Apollo 11 Commander"
+        },
+        {
+          "name": "Michael Collins",
+          "relation": "Crewmate"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "nasa-archives",
+          "kind": "Official archive",
+          "name": "NASA Apollo 11 Mission Overview",
+          "url": "https://www.nasa.gov/mission/apollo-11/",
+          "publisher": "NASA / ESA / CSA",
+          "century": "20th–21st c.",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Michael Collins": {
+      "id": "michael-collins",
+      "role": "Apollo 11 Command Module Pilot",
+      "lifespan": "1930–2021",
+      "bio": "Piloted Command Module Columbia alone in lunar orbit while Armstrong and Aldrin descended to the surface, executing the critical rendezvous for their safe return to Earth.",
+      "relations": [
+        {
+          "name": "Neil Armstrong",
+          "relation": "Crewmate"
+        },
+        {
+          "name": "Buzz Aldrin",
+          "relation": "Crewmate"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "nasa-archives",
+          "kind": "Official archive",
+          "name": "NASA Apollo 11 Mission Overview",
+          "url": "https://www.nasa.gov/mission/apollo-11/",
+          "publisher": "NASA / ESA / CSA",
+          "century": "20th–21st c.",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "NASA": {
+      "id": "nasa",
+      "role": "U.S. National Aeronautics and Space Administration",
+      "lifespan": "Founded 1958",
+      "bio": "Independent U.S. civil space agency established after Sputnik 1; led the Apollo lunar landings, International Space Station partnership, and James Webb Space Telescope.",
+      "relations": [
+        {
+          "name": "ESA",
+          "relation": "ISS & Webb partner"
+        },
+        {
+          "name": "CSA",
+          "relation": "ISS & Webb partner"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "nasa-archives",
+          "kind": "Official archive",
+          "name": "NASA Official Portal",
+          "url": "https://www.nasa.gov/",
+          "publisher": "NASA / ESA / CSA",
+          "century": "20th–21st c.",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Roscosmos": {
+      "id": "roscosmos",
+      "role": "Russian State Space Corporation",
+      "lifespan": "Founded 1992",
+      "bio": "Successor to the Soviet human spaceflight infrastructure; launched the Zarya founding module of the International Space Station and operated Soyuz crew transport.",
+      "relations": [
+        {
+          "name": "NASA",
+          "relation": "ISS founding partner"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "nasa-archives",
+          "kind": "Official archive",
+          "name": "ISS Assembly Timeline",
+          "url": "https://www.nasa.gov/international-space-station/",
+          "publisher": "NASA / ESA / CSA",
+          "century": "20th–21st c.",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "ESA": {
+      "id": "esa",
+      "role": "European Space Agency",
+      "lifespan": "Founded 1975",
+      "bio": "Intergovernmental space agency of European member states; ISS partner and provider of the Ariane 5 rocket and instruments for the James Webb Space Telescope.",
+      "relations": [
+        {
+          "name": "NASA",
+          "relation": "ISS & Webb partner"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "nasa-archives",
+          "kind": "Official archive",
+          "name": "ESA / NASA Webb Portal",
+          "url": "https://science.nasa.gov/mission/webb/",
+          "publisher": "NASA / ESA / CSA",
+          "century": "20th–21st c.",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "JAXA": {
+      "id": "jaxa",
+      "role": "Japan Aerospace Exploration Agency",
+      "lifespan": "Founded 2003 (predecessors 1969)",
+      "bio": "Japan's national space agency; operates the Kibo laboratory module on the International Space Station and leads lunar and asteroid sample-return missions.",
+      "relations": [
+        {
+          "name": "NASA",
+          "relation": "ISS partner"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "nasa-archives",
+          "kind": "Official archive",
+          "name": "ISS International Partners",
+          "url": "https://www.nasa.gov/international-space-station/",
+          "publisher": "NASA / ESA / CSA",
+          "century": "20th–21st c.",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "CSA": {
+      "id": "csa",
+      "role": "Canadian Space Agency",
+      "lifespan": "Founded 1989",
+      "bio": "Canada's national space agency; engineered the Canadarm2 robotics on the ISS and key guidance/infrared instruments aboard the James Webb Space Telescope.",
+      "relations": [
+        {
+          "name": "NASA",
+          "relation": "ISS & Webb partner"
+        },
+        {
+          "name": "ESA",
+          "relation": "Webb partner"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "nasa-archives",
+          "kind": "Official archive",
+          "name": "Webb Mission Partners",
+          "url": "https://science.nasa.gov/mission/webb/",
+          "publisher": "NASA / ESA / CSA",
+          "century": "20th–21st c.",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "ISRO": {
+      "id": "isro",
+      "role": "Indian Space Research Organisation",
+      "lifespan": "Founded 1969",
+      "bio": "India's national space agency, renowned for cost-effective planetary missions including Mars Orbiter Mission and Chandrayaan-3's historic soft landing near the lunar south pole.",
+      "relations": [
+        {
+          "name": "S. Somanath",
+          "relation": "Chairman during Chandrayaan-3"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "isro-archives",
+          "kind": "Official archive",
+          "name": "ISRO Chandrayaan-3 Documentation",
+          "url": "https://www.isro.gov.in/Chandrayaan3.html",
+          "publisher": "Indian Space Research Organisation",
+          "century": "21st c.",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "S. Somanath": {
+      "id": "s-somanath",
+      "role": "Aerospace Engineer & ISRO Chairman (2022–2025)",
+      "lifespan": "b. 1963",
+      "bio": "Launch-vehicle specialist who led ISRO through the redesign and historic lunar south-pole region touchdown of Chandrayaan-3 in August 2023.",
+      "relations": [
+        {
+          "name": "ISRO",
+          "relation": "Chairman"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "isro-archives",
+          "kind": "Official archive",
+          "name": "ISRO Chandrayaan-3 Documentation",
+          "url": "https://www.isro.gov.in/Chandrayaan3.html",
+          "publisher": "Indian Space Research Organisation",
+          "century": "21st c.",
+          "reliabilityNote": null
+        }
+      ]
+    }
+  }
+}

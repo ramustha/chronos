@@ -1,0 +1,50 @@
+{
+  "id": "uhu",
+  "year": 625,
+  "placeId": "mount-uhud",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "hamzah-ibn-abd-al-muttalib",
+    "abu-sufyan",
+    "khalid-ibn-al-walid"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "c. March 625 CE (Shawwal 3 AH, approximate)",
+      "title": "Battle of Uhud",
+      "summary": "A Meccan force marched north to retaliate for Badr. After initial Medinan gains, archers left their hill position and Meccan cavalry flanked the lines; Hamzah was killed and Muhammad ﷺ was wounded, though Mecca did not capture Medina.",
+      "disputed": null,
+      "historiographyNote": "Reflectively addressed in Surah Al 'Imran and corroborated across early biographies and hadith."
+    },
+    "id": {
+      "displayDate": "sek. Maret 625 M (Syawal 3 H, perkiraan)",
+      "title": "Perang Uhud",
+      "summary": "Pasukan Makkah bergerak ke utara membalas kekalahan Badar. Setelah keunggulan awal Madinah, pasukan pemanah meninggalkan bukit sehingga kavaleri Makkah menyerang dari belakang; Hamzah gugur dan Nabi ﷺ terluka, namun Makkah gagal merebut Madinah.",
+      "disputed": null,
+      "historiographyNote": "Direfleksikan langsung dalam Surah Ali 'Imran dan diperkuat oleh biografi awal serta hadis."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "quran",
+      "section": "Qur'an, Surah Al 'Imran (verses reflecting on the setback at Uhud; verify)",
+      "url": "https://quran.com/3",
+      "reliabilityNote": "Contemporary scriptural reflection on the battle."
+    },
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari — Book of Maghazi, Battle of Uhud section (verify)",
+      "reliabilityNote": "Canonical narrations describing the archers' hill and aftermath."
+    },
+    {
+      "sourceId": "al-tabari-tarikh",
+      "section": "al-Tabari, Tarikh — Year 3 AH section (verify)",
+      "reliabilityNote": "Detailed annalistic reconstruction."
+    }
+  ],
+  "storyFiles": {
+    "en": "17-uhu.en.md",
+    "id": "17-uhu.id.md"
+  }
+}

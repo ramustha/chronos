@@ -1,0 +1,39 @@
+{
+  "id": "soviet-space-program",
+  "name": "Soviet Space Program",
+  "lifespan": {
+    "en": "1955–1991",
+    "id": "1955–1991"
+  },
+  "role": {
+    "en": "Pioneering National Space Program (USSR)",
+    "id": "Program Antariksa Uni Soviet"
+  },
+  "bio": {
+    "en": "Achieved humanity's first artificial satellite (Sputnik 1), first human orbital flight (Vostok 1), first spacewalk, and first space station program.",
+    "id": "Mencapai satelit buatan pertama (Sputnik 1), penerbangan manusia pertama ke orbit (Vostok 1), serta stasiun luar angkasa pertama di dunia."
+  },
+  "relations": [
+    {
+      "personId": "sergei-korolev",
+      "relation": {
+        "en": "Chief Designer",
+        "id": "Chief Designer"
+      }
+    },
+    {
+      "personId": "yuri-gagarin",
+      "relation": {
+        "en": "First Cosmonaut",
+        "id": "First Cosmonaut"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "nasa-archives",
+      "section": "NASA History — Sputnik Overview",
+      "url": "https://www.nasa.gov/history/sputnik/"
+    }
+  ]
+}

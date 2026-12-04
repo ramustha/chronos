@@ -1,0 +1,45 @@
+{
+  "id": "ja-far-ibn-abi-talib",
+  "name": "Ja'far ibn Abi Talib",
+  "lifespan": {
+    "en": "c. 589–629 CE",
+    "id": "sek. 589–629 M"
+  },
+  "role": {
+    "en": "Cousin & Spokesperson in Abyssinia",
+    "id": "Sepupu & Juru Bicara di Habasyah"
+  },
+  "bio": {
+    "en": "Elder brother of Ali and son of Abu Talib, celebrated for eloquence and compassion for the poor. He led the Muslim refugees in Aksum (Abyssinia) and eloquently presented Islam before the Negus, later returning to Medina before falling at the Battle of Mu'tah.",
+    "id": "Kakak Ali dan putra Abu Thalib yang dikenal fasih berbicara serta penyayang fakir miskin. Ia memimpin rombongan pengungsi Muslim di Aksum (Habasyah) dan menjelaskan ajaran Islam di hadapan Raja Najasyi sebelum gugur di Perang Mu'tah."
+  },
+  "relations": [
+    {
+      "personId": "abu-talib",
+      "relation": {
+        "en": "Father",
+        "id": "Ayah"
+      }
+    },
+    {
+      "personId": "ali-ibn-abi-talib",
+      "relation": {
+        "en": "Brother",
+        "id": "Adik"
+      }
+    },
+    {
+      "personId": "al-najashi-negus",
+      "relation": {
+        "en": "Protector in Aksum",
+        "id": "Raja pelindung di Aksum"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham — Sirah, Abyssinia section (verify)"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "tan",
+  "year": 1325,
+  "placeId": "tangier",
+  "peopleIds": [
+    "ibn-battuta"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "c. June 1325 CE (Rajab 725 AH, approximate)",
+      "title": "Departure from Tangier",
+      "summary": "At age twenty-one, the Moroccan jurist Muhammad ibn Battuta left his hometown of Tangier intending to perform the Hajj pilgrimage to Mecca and study Islamic law.",
+      "disputed": null,
+      "historiographyNote": null
+    },
+    "id": {
+      "displayDate": "sek. Juni 1325 M (Rajab 725 H, perkiraan)",
+      "title": "Berangkat dari Tangier",
+      "summary": "Pada usia 21 tahun, ahli hukum Maroko Muhammad ibn Battuta meninggalkan kota asalnya Tangier dengan niat menunaikan haji ke Makkah dan menuntut ilmu fikih.",
+      "disputed": null,
+      "historiographyNote": null
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "ibn-battuta-rihla",
+      "section": "Ibn Battuta & Ibn Juzayy, Tuhfat al-Nuzzar (The Rihla) — Opening chapter",
+      "reliabilityNote": "Primary dictated travel narrative."
+    }
+  ],
+  "storyFiles": {
+    "en": "01-tan.en.md",
+    "id": "01-tan.id.md"
+  }
+}

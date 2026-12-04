@@ -1,0 +1,561 @@
+{
+  "id": "ibn-battuta",
+  "title": "Travels of Ibn Battuta",
+  "subtitle": "29-year Afro-Eurasian journey documented in the Rihla",
+  "category": "Historical Travelogue",
+  "eraLabel": "c. 1325–1354 CE",
+  "dateNote": "Dates are approximate reconstructions based on the Rihla dictated to Ibn Juzayy in 1355 CE.",
+  "verificationMode": "classical-historical",
+  "disclaimer": "Confidence ratings are editorial indicators for prototype exploration, reflecting scholarly consensus and debate on specific legs of the Rihla.",
+  "defaultView": {
+    "lat": 24,
+    "lng": 48,
+    "altitude": 2
+  },
+  "chapters": [
+    {
+      "id": "ib-west",
+      "title": "Departure & Islamic Heartland",
+      "subtitle": "Tangier to Mamluk Cairo and the first Hajj in Mecca",
+      "startYear": 1325,
+      "endYear": 1333
+    },
+    {
+      "id": "ib-east",
+      "title": "India, Maldives & Yuan China",
+      "subtitle": "Serving in the Delhi Sultanate and sailing the Indian Ocean",
+      "startYear": 1334,
+      "endYear": 1348
+    },
+    {
+      "id": "ib-return",
+      "title": "al-Andalus & Trans-Saharan Mali",
+      "subtitle": "Granada, Timbuktu, and dictating the Rihla",
+      "startYear": 1349,
+      "endYear": 1354
+    }
+  ],
+  "confidenceLevels": [
+    {
+      "level": 0,
+      "label": "Well-attested",
+      "description": "Consistent chronology corroborated by independent 14th-century political, geographic, or court records."
+    },
+    {
+      "level": 1,
+      "label": "Traditional account",
+      "description": "Recorded in the Rihla with plausible itinerary, though exact dates or minor episodes cannot be independently verified."
+    },
+    {
+      "level": 2,
+      "label": "Contested",
+      "description": "Modern historians debate whether Ibn Battuta personally visited this location or drew on contemporary reports."
+    }
+  ],
+  "events": [
+    {
+      "id": "tan",
+      "year": 1325,
+      "placeId": "tangier",
+      "peopleIds": [
+        "ibn-battuta"
+      ],
+      "displayDate": "c. June 1325 CE (Rajab 725 AH, approximate)",
+      "title": "Departure from Tangier",
+      "place": "Tangier, Morocco",
+      "lat": 35.759,
+      "lng": -5.834,
+      "who": [
+        "Ibn Battuta"
+      ],
+      "summary": "At age twenty-one, the Moroccan jurist Muhammad ibn Battuta left his hometown of Tangier intending to perform the Hajj pilgrimage to Mecca and study Islamic law.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": null,
+      "sources": [
+        {
+          "sourceId": "ibn-battuta-rihla",
+          "kind": "Travelogue",
+          "name": "Ibn Battuta & Ibn Juzayy, Tuhfat al-Nuzzar (The Rihla) — Opening chapter",
+          "url": null,
+          "publisher": "Marinid court compilation / Hakluyt Society",
+          "century": "14th c. CE",
+          "reliabilityNote": "Primary dictated travel narrative."
+        }
+      ],
+      "longStory": [
+        "Setting out alone on a donkey from Tangier in June 1325, Ibn Battuta initially planned a standard religious journey to Mecca and Cairo's renowned colleges of jurisprudence.",
+        "Along North Africa he joined pilgrim caravans for security, gradually realizing that the interconnected Islamic world (Dar al-Islam) offered hospitality, judicial employment, and scholarly networks spanning three continents."
+      ]
+    },
+    {
+      "id": "cai",
+      "year": 1326,
+      "placeId": "cairo",
+      "peopleIds": [
+        "ibn-battuta",
+        "al-nasir-muhammad"
+      ],
+      "displayDate": "c. April 1326 CE (approximate)",
+      "title": "Arrival in Mamluk Cairo",
+      "place": "Cairo, Egypt",
+      "lat": 30.044,
+      "lng": 31.236,
+      "who": [
+        "Ibn Battuta",
+        "al-Nasir Muhammad"
+      ],
+      "summary": "Crossing North Africa, Ibn Battuta spent roughly a month in Cairo—then one of the largest metropolises in the world under Mamluk Sultan al-Nasir Muhammad—describing its madrasas, hospitals, and bustling Nile trade.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": "Descriptions of Mamluk architecture and officials align closely with independent Egyptian chronicles.",
+      "sources": [
+        {
+          "sourceId": "ibn-battuta-rihla",
+          "kind": "Travelogue",
+          "name": "Ibn Battuta, The Rihla — Egypt & Cairo chapters",
+          "url": null,
+          "publisher": "Marinid court compilation / Hakluyt Society",
+          "century": "14th c. CE",
+          "reliabilityNote": "Corroborated by Mamluk architectural and biographical records."
+        }
+      ]
+    },
+    {
+      "id": "mkk",
+      "year": 1326,
+      "placeId": "mecca",
+      "peopleIds": [
+        "ibn-battuta"
+      ],
+      "displayDate": "c. October 1326 CE (Dhu al-Hijjah 726 AH, approximate)",
+      "title": "First Hajj in Mecca",
+      "place": "Mecca",
+      "lat": 21.42,
+      "lng": 39.83,
+      "who": [
+        "Ibn Battuta"
+      ],
+      "summary": "Joining the great Syrian pilgrim caravan from Damascus, Ibn Battuta completed his first Hajj in Mecca and decided to continue traveling eastward rather than returning home.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": null,
+      "sources": [
+        {
+          "sourceId": "ibn-battuta-rihla",
+          "kind": "Travelogue",
+          "name": "Ibn Battuta, The Rihla — Damascus & Hijaz chapters",
+          "url": null,
+          "publisher": "Marinid court compilation / Hakluyt Society",
+          "century": "14th c. CE",
+          "reliabilityNote": "Consistent with 14th-century Hajj caravan schedules."
+        }
+      ]
+    },
+    {
+      "id": "del",
+      "year": 1334,
+      "placeId": "delhi",
+      "peopleIds": [
+        "ibn-battuta",
+        "muhammad-bin-tughluq"
+      ],
+      "displayDate": "c. 1334–1341 CE (approximate)",
+      "title": "Qadi in the Delhi Sultanate",
+      "place": "Delhi, India",
+      "lat": 28.614,
+      "lng": 77.209,
+      "who": [
+        "Ibn Battuta",
+        "Muhammad bin Tughluq"
+      ],
+      "summary": "After traveling through East Africa, Anatolia, and Central Asia, Ibn Battuta reached India and served for several years as a Maliki judge (qadi) under Sultan Muhammad bin Tughluq before being appointed envoy to Yuan China.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": "One of the richest contemporary outsider accounts of the Tughluq court.",
+      "sources": [
+        {
+          "sourceId": "ibn-battuta-rihla",
+          "kind": "Travelogue",
+          "name": "Ibn Battuta, The Rihla — India & Delhi Sultanate volumes",
+          "url": null,
+          "publisher": "Marinid court compilation / Hakluyt Society",
+          "century": "14th c. CE",
+          "reliabilityNote": "Broadly corroborated by Indo-Persian chronicles such as Barani."
+        },
+        {
+          "sourceId": "ross-dunn-ibn-battuta",
+          "kind": "Academic",
+          "name": "Ross E. Dunn, The Adventures of Ibn Battuta",
+          "url": "https://www.ucpress.edu/book/9780520272927/the-adventures-of-ibn-battuta",
+          "publisher": "University of California Press",
+          "century": "20th–21st c. CE",
+          "reliabilityNote": "Standard modern academic synthesis."
+        }
+      ],
+      "longStory": [
+        "Sultan Muhammad bin Tughluq actively recruited foreign jurists and scholars to staff the Delhi Sultanate's administration, granting Ibn Battuta a generous stipend and judicial office.",
+        "However, the Sultan's unpredictable temper made court life precarious; when an opportunity arose in 1341 to lead a diplomatic embassy bearing gifts to the Mongol Yuan Emperor in China, Ibn Battuta eagerly accepted."
+      ]
+    },
+    {
+      "id": "mld",
+      "year": 1343,
+      "placeId": "male",
+      "peopleIds": [
+        "ibn-battuta",
+        "sultana-khadijah-of-maldives"
+      ],
+      "displayDate": "c. 1343–1344 CE (approximate)",
+      "title": "Chief Judge in the Maldives",
+      "place": "Malé, Maldives",
+      "lat": 4.175,
+      "lng": 73.509,
+      "who": [
+        "Ibn Battuta",
+        "Sultana Khadijah of Maldives"
+      ],
+      "summary": "After his diplomatic ships to China were wrecked off Calicut, Ibn Battuta sailed to the Maldives, where he remained for about nine months serving as chief qadi and documenting local island governance and cowrie-shell trade.",
+      "confidence": 1,
+      "disputed": null,
+      "historiographyNote": "Provides rare 14th-century testimony on the Maldives, though personal anecdotes reflect his own perspective.",
+      "sources": [
+        {
+          "sourceId": "ibn-battuta-rihla",
+          "kind": "Travelogue",
+          "name": "Ibn Battuta, The Rihla — Maldives section",
+          "url": null,
+          "publisher": "Marinid court compilation / Hakluyt Society",
+          "century": "14th c. CE",
+          "reliabilityNote": "Detailed firsthand geographical and social observations."
+        }
+      ]
+    },
+    {
+      "id": "qzh",
+      "year": 1346,
+      "placeId": "quanzhou",
+      "peopleIds": [
+        "ibn-battuta"
+      ],
+      "displayDate": "c. 1345–1346 CE (approximate)",
+      "title": "Voyage to Quanzhou (Zaytun), Yuan China",
+      "place": "Quanzhou, China",
+      "lat": 24.874,
+      "lng": 118.676,
+      "who": [
+        "Ibn Battuta"
+      ],
+      "summary": "The Rihla describes Ibn Battuta arriving at the great maritime port of Zaytun (Quanzhou), marveling at Chinese porcelain, silk, paper currency, and Muslim merchant quarters, and traveling onward to Hangzhou and Khanbaliq (Beijing).",
+      "confidence": 2,
+      "disputed": "Historians actively debate how far north in China Ibn Battuta personally traveled, or whether sections of the China narrative were reconstructed from hearsay and earlier Arab geographers.",
+      "historiographyNote": "Scholars like Ross Dunn accept a visit to southern ports like Quanzhou while questioning the northern leg to Beijing; others such as Ralf Elger argue the China section may be largely literary compilation.",
+      "sources": [
+        {
+          "sourceId": "ibn-battuta-rihla",
+          "kind": "Travelogue",
+          "name": "Ibn Battuta, The Rihla — China chapters",
+          "url": null,
+          "publisher": "Marinid court compilation / Hakluyt Society",
+          "century": "14th c. CE",
+          "reliabilityNote": "Contains chronological compressions and place-name ambiguities."
+        },
+        {
+          "sourceId": "ross-dunn-ibn-battuta",
+          "kind": "Academic",
+          "name": "Ross E. Dunn, The Adventures of Ibn Battuta — China chapter",
+          "url": "https://www.ucpress.edu/book/9780520272927/the-adventures-of-ibn-battuta",
+          "publisher": "University of California Press",
+          "century": "20th–21st c. CE",
+          "reliabilityNote": "Reviews arguments for and against the full China itinerary."
+        }
+      ],
+      "longStory": [
+        "The Rihla portrays Quanzhou (Zaytun) as one of the world's busiest harbors, noting vast multi-masted Chinese junks, bustling porcelain markets, and self-governing Muslim merchant quarters with their own qadi.",
+        "Because some geographic names and travel times in the China chapters appear compressed or echo earlier Arabic geographical works, historians continue to debate whether he reached Beijing or stopped at southern coastal ports."
+      ]
+    },
+    {
+      "id": "grn",
+      "year": 1350,
+      "placeId": "granada",
+      "peopleIds": [
+        "ibn-battuta",
+        "ibn-juzayy"
+      ],
+      "displayDate": "c. 1350 CE (approximate)",
+      "title": "Journey to al-Andalus & Granada",
+      "place": "Granada, Spain",
+      "lat": 37.177,
+      "lng": -3.599,
+      "who": [
+        "Ibn Battuta",
+        "Ibn Juzayy"
+      ],
+      "summary": "After returning to Morocco during the Black Death era, Ibn Battuta crossed the Strait of Gibraltar to visit Nasrid Granada, where he met the young literary scholar Ibn Juzayy who would later write down his Rihla.",
+      "confidence": 1,
+      "disputed": null,
+      "historiographyNote": null,
+      "sources": [
+        {
+          "sourceId": "ibn-battuta-rihla",
+          "kind": "Travelogue",
+          "name": "Ibn Battuta, The Rihla — al-Andalus chapter",
+          "url": null,
+          "publisher": "Marinid court compilation / Hakluyt Society",
+          "century": "14th c. CE",
+          "reliabilityNote": "Ibn Juzayy personally corroborates their meeting in Granada."
+        }
+      ]
+    },
+    {
+      "id": "tmb",
+      "year": 1353,
+      "placeId": "timbuktu",
+      "peopleIds": [
+        "ibn-battuta",
+        "mansa-sulayman"
+      ],
+      "displayDate": "c. 1352–1353 CE (approximate)",
+      "title": "Trans-Saharan Expedition to Mali & Timbuktu",
+      "place": "Timbuktu, Mali",
+      "lat": 16.766,
+      "lng": -3.003,
+      "who": [
+        "Ibn Battuta",
+        "Mansa Sulayman"
+      ],
+      "summary": "Commissioned by the Marinid sultan of Fez, Ibn Battuta crossed the Sahara to the Mali Empire, visited the royal court of Mansa Sulayman, and traveled along the Niger River through Timbuktu before returning to Morocco in 1354.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": "Widely praised as one of the most valuable eyewitness accounts of the medieval Mali Empire.",
+      "sources": [
+        {
+          "sourceId": "ibn-battuta-rihla",
+          "kind": "Travelogue",
+          "name": "Ibn Battuta, The Rihla — Bilad al-Sudan (Mali) chapter",
+          "url": null,
+          "publisher": "Marinid court compilation / Hakluyt Society",
+          "century": "14th c. CE",
+          "reliabilityNote": "Rich, consistent firsthand testimony of trans-Saharan trade and Malian court protocol."
+        }
+      ],
+      "longStory": [
+        "Crossing the Sahara via Sijilmasa and the salt mines of Taghaza, Ibn Battuta spent eight months in the Mali Empire—recording vivid impressions of court ceremonies, public safety, literacy, and gold-salt trade along the Niger bend."
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "del",
+      "to": "qzh",
+      "type": "cause",
+      "label": "appointed envoy to",
+      "note": null,
+      "sources": [
+        {
+          "sourceId": "ross-dunn-ibn-battuta",
+          "kind": "Academic",
+          "name": "Ross E. Dunn — The Adventures of Ibn Battuta",
+          "url": "https://www.ucpress.edu/book/9780520272927/the-adventures-of-ibn-battuta",
+          "publisher": "University of California Press",
+          "century": "20th–21st c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    {
+      "from": "del",
+      "to": "mld",
+      "type": "cause",
+      "label": "shipwreck diverted to",
+      "note": null,
+      "sources": [
+        {
+          "sourceId": "ross-dunn-ibn-battuta",
+          "kind": "Academic",
+          "name": "Ross E. Dunn — The Adventures of Ibn Battuta",
+          "url": "https://www.ucpress.edu/book/9780520272927/the-adventures-of-ibn-battuta",
+          "publisher": "University of California Press",
+          "century": "20th–21st c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    {
+      "from": "grn",
+      "to": "tan",
+      "type": "related",
+      "label": "later recorded Rihla",
+      "note": null,
+      "sources": [
+        {
+          "sourceId": "ross-dunn-ibn-battuta",
+          "kind": "Academic",
+          "name": "Ross E. Dunn — The Adventures of Ibn Battuta",
+          "url": "https://www.ucpress.edu/book/9780520272927/the-adventures-of-ibn-battuta",
+          "publisher": "University of California Press",
+          "century": "20th–21st c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    }
+  ],
+  "people": {
+    "Ibn Battuta": {
+      "id": "ibn-battuta",
+      "role": "Moroccan Jurist & World Traveler",
+      "lifespan": "1304–c. 1369 CE",
+      "bio": "Born in Tangier to a family of Maliki jurists, Shams al-Din Abu Abdullah Muhammad ibn Battuta traveled roughly 117,000 km across North and West Africa, the Middle East, Central Asia, India, Southeast Asia, and China over 29 years before dictating his Rihla in Fez.",
+      "relations": [
+        {
+          "name": "Ibn Juzayy",
+          "relation": "Scribe & editor of the Rihla"
+        },
+        {
+          "name": "Muhammad bin Tughluq",
+          "relation": "Patron in Delhi"
+        },
+        {
+          "name": "Mansa Sulayman",
+          "relation": "Host ruler in Mali"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ross-dunn-ibn-battuta",
+          "kind": "Academic",
+          "name": "Ross E. Dunn — The Adventures of Ibn Battuta",
+          "url": "https://www.ucpress.edu/book/9780520272927/the-adventures-of-ibn-battuta",
+          "publisher": "University of California Press",
+          "century": "20th–21st c. CE",
+          "reliabilityNote": null
+        },
+        {
+          "sourceId": "ibn-battuta-rihla",
+          "kind": "Travelogue",
+          "name": "H.A.R. Gibb (trans.) — The Travels of Ibn Battuta (Hakluyt Society)",
+          "url": null,
+          "publisher": "Marinid court compilation / Hakluyt Society",
+          "century": "14th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "al-Nasir Muhammad": {
+      "id": "al-nasir-muhammad",
+      "role": "Mamluk Sultan of Egypt & Syria",
+      "lifespan": "1285–1341 CE",
+      "bio": "Long-reigning Bahri Mamluk Sultan whose third reign (1310–1341) marked the architectural and commercial golden age of Cairo visited by Ibn Battuta in 1326 CE.",
+      "relations": [
+        {
+          "name": "Ibn Battuta",
+          "relation": "Ruler during Cairo visit"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-battuta-rihla",
+          "kind": "Travelogue",
+          "name": "Ibn Battuta — The Rihla, Egypt chapter",
+          "url": null,
+          "publisher": "Marinid court compilation / Hakluyt Society",
+          "century": "14th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Muhammad bin Tughluq": {
+      "id": "muhammad-bin-tughluq",
+      "role": "Sultan of Delhi",
+      "lifespan": "c. 1290–1351 CE",
+      "bio": "Ruler of the Delhi Sultanate from 1325 to 1351 CE, remembered for ambitious intellectual patronage alongside controversial policies such as transferring his capital to Daulatabad and issuing token copper currency.",
+      "relations": [
+        {
+          "name": "Ibn Battuta",
+          "relation": "Appointed qadi & envoy"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ross-dunn-ibn-battuta",
+          "kind": "Academic",
+          "name": "Ross E. Dunn — The Adventures of Ibn Battuta (Delhi chapters)",
+          "url": "https://www.ucpress.edu/book/9780520272927/the-adventures-of-ibn-battuta",
+          "publisher": "University of California Press",
+          "century": "20th–21st c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Sultana Khadijah of Maldives": {
+      "id": "sultana-khadijah-of-maldives",
+      "role": "Ruling Queen (Sultana) of the Maldives",
+      "lifespan": "r. 1347–1380 CE (Rehendi Khadijah)",
+      "bio": "Female monarch of the Maldives dynasty during the mid-14th century whose island realm, administration, and royal court were documented vividly by Ibn Battuta during his tenure as chief judge.",
+      "relations": [
+        {
+          "name": "Ibn Battuta",
+          "relation": "Chief qadi in the Maldives"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-battuta-rihla",
+          "kind": "Travelogue",
+          "name": "Ibn Battuta — The Rihla, Maldives chapter",
+          "url": null,
+          "publisher": "Marinid court compilation / Hakluyt Society",
+          "century": "14th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Ibn Juzayy": {
+      "id": "ibn-juzayy",
+      "role": "Andalusian Scholar & Compiler of the Rihla",
+      "lifespan": "1321–1357 CE",
+      "bio": "A young literary scholar from Granada whom Ibn Battuta met in al-Andalus and later worked with in Fez under the Marinid sultan to compose and polish the Rihla (Tuhfat al-Nuzzar) in 1355 CE.",
+      "relations": [
+        {
+          "name": "Ibn Battuta",
+          "relation": "Collaborator & narrator"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-battuta-rihla",
+          "kind": "Travelogue",
+          "name": "Tuhfat al-Nuzzar (The Rihla) — Introduction & Epilogue",
+          "url": null,
+          "publisher": "Marinid court compilation / Hakluyt Society",
+          "century": "14th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Mansa Sulayman": {
+      "id": "mansa-sulayman",
+      "role": "Mansa (Emperor) of Mali",
+      "lifespan": "r. 1341–1360 CE",
+      "bio": "Brother of the famed Mansa Musa who governed the wealthy West African Mali Empire during Ibn Battuta's trans-Saharan visit in 1352–1353 CE, maintaining secure trade corridors and diplomatic links with Morocco.",
+      "relations": [
+        {
+          "name": "Ibn Battuta",
+          "relation": "Visiting jurist & guest"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "ibn-battuta-rihla",
+          "kind": "Travelogue",
+          "name": "Ibn Battuta — The Rihla, Mali chapter",
+          "url": null,
+          "publisher": "Marinid court compilation / Hakluyt Society",
+          "century": "14th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    }
+  }
+}

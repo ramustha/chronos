@@ -1,0 +1,31 @@
+{
+  "id": "sultana-khadijah-of-maldives",
+  "name": "Sultana Khadijah of Maldives",
+  "lifespan": {
+    "en": "r. 1347–1380 CE (Rehendi Khadijah)",
+    "id": "memerintah abad ke-14 M"
+  },
+  "role": {
+    "en": "Ruling Queen (Sultana) of the Maldives",
+    "id": "Ratu (Sultana) Maladewa"
+  },
+  "bio": {
+    "en": "Female monarch of the Maldives dynasty during the mid-14th century whose island realm, administration, and royal court were documented vividly by Ibn Battuta during his tenure as chief judge.",
+    "id": "Penguasa perempuan Kesultanan Maladewa yang pemerintahan dan kehidupan istananya direkam secara hidup oleh Ibnu Batutah selama menjabat hakim agung."
+  },
+  "relations": [
+    {
+      "personId": "ibn-battuta",
+      "relation": {
+        "en": "Chief qadi in the Maldives",
+        "id": "Hakim agung di Maladewa"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-battuta-rihla",
+      "section": "Ibn Battuta — The Rihla, Maldives chapter"
+    }
+  ]
+}

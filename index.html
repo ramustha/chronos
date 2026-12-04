@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChronoStory — Interactive History Study &amp; Map</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js" defer></script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <div id="app" class="app-layout">
+    <!-- Clean Single-Row Top Header (Zero Broken Dropdowns) -->
+    <header class="top-bar">
+      <div class="top-bar-left">
+        <span class="brand-mark" aria-hidden="true">◎</span>
+        <label class="sr-only" for="topic-select">Topic</label>
+        <select id="topic-select" class="topic-select" title="Choose a historical topic"></select>
+      </div>
+
+      <nav class="mode-tabs" role="tablist" aria-label="Study views">
+        <button id="tab-story" class="mode-tab is-active" type="button" role="tab" aria-selected="true" data-tab="story" data-i18n="tabStory">
+          Story &amp; Map
+        </button>
+        <button id="tab-timeline" class="mode-tab" type="button" role="tab" aria-selected="false" data-tab="timeline" data-i18n="tabTimeline">
+          Timeline &amp; Causes
+        </button>
+        <button id="tab-people" class="mode-tab" type="button" role="tab" aria-selected="false" data-tab="people" data-i18n="tabPeople">
+          People (Who)
+        </button>
+      </nav>
+
+      <div class="top-bar-right">
+        <button id="studio-btn" class="bar-btn bar-btn-accent" type="button" title="Create or edit events, people, and sources for GitHub PR">
+          <span aria-hidden="true">+</span>
+          <span data-i18n="btnStudio">Studio</span>
+        </button>
+        <button id="guide-btn" class="bar-btn" type="button" title="How to use this app">
+          <span aria-hidden="true">?</span>
+          <span data-i18n="btnGuide">Guide</span>
+        </button>
+        <button id="lang-toggle-btn" class="bar-btn bar-btn-mono" type="button" title="Switch language (EN / ID)">
+          <span id="lang-label">EN ▸ ID</span>
+        </button>
+        <button id="theme-toggle-btn" class="bar-btn" type="button" title="Toggle theme">
+          <span id="theme-label">Light</span>
+        </button>
+        <input id="import-json-input" type="file" accept=".json,application/json" class="sr-only" />
+      </div>
+    </header>
+
+    <!-- VIEW 1: SPLIT-SCREEN STORY & MAP (Default) -->
+    <main id="view-story" class="split-workspace">
+      <!-- Left Reading & Study Column -->
+      <section class="story-column" aria-label="Guided historical story">
+        <div class="story-toolbar">
+          <div class="search-box">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="M20 20l-3.5-3.5"></path>
+            </svg>
+            <input id="search-input" type="search" placeholder="Search events, places, people, sources… (/)" aria-label="Search events" />
+          </div>
+          <div id="confidence-pills" class="pill-strip" role="group" aria-label="Filter by confidence"></div>
+          <div id="who-banner" class="who-banner hidden" role="status">
+            <span id="who-banner-text"></span>
+            <button id="clear-who-btn" class="text-btn" type="button" data-i18n="clear">Clear</button>
+          </div>
+        </div>
+
+        <!-- Scrollable Chaptered Story Stream -->
+        <div id="story-scroll" class="story-scroll">
+          <div class="story-hero">
+            <div class="hero-meta-row">
+              <span id="topic-category" class="category-tag"></span>
+              <span id="era-badge" class="era-tag"></span>
+            </div>
+            <h1 id="topic-title" class="hero-title"></h1>
+            <p id="topic-subtitle" class="hero-subtitle"></p>
+
+            <!-- Chapter Quick-Jump Strip -->
+            <div id="chapter-nav" class="chapter-nav" aria-label="Jump to chapter"></div>
+
+            <!-- Visible Editorial Disclaimer -->
+            <div class="disclaimer-box" role="note">
+              <p id="dataset-disclaimer"></p>
+              <p id="dataset-date-note" class="disclaimer-sub"></p>
+            </div>
+          </div>
+
+          <!-- Dynamic Chaptered Event Cards -->
+          <div id="story-feed" class="story-feed"></div>
+        </div>
+
+        <!-- Calm Bottom Icon Playback Footer -->
+        <footer class="story-footer">
+          <div class="story-footer-controls">
+            <button id="prev-btn" class="icon-ctrl-btn" type="button" aria-label="Previous event" title="Previous event (←)">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>
+            </button>
+            <button id="play-btn" class="icon-ctrl-btn icon-ctrl-btn-primary" type="button" aria-label="Play story" title="Play / Pause (Space)">
+              <svg id="play-icon" class="icon-md" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              <svg id="pause-icon" class="icon-md hidden" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+            </button>
+            <button id="next-btn" class="icon-ctrl-btn" type="button" aria-label="Next event" title="Next event (→)">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg>
+            </button>
+          </div>
+          <div class="story-progress-wrap">
+            <span id="step-status" class="step-status"></span>
+            <div class="progress-track">
+              <div id="progress-fill" class="progress-fill"></div>
+            </div>
+          </div>
+        </footer>
+      </section>
+
+      <!-- Right Unobstructed Synchronized 2D Map Column -->
+      <section class="map-column" aria-label="Interactive synchronized 2D map">
+        <div id="map2d-container" class="map-canvas"></div>
+        <div id="map-loading" class="map-loading" role="status" data-i18n="loading">Loading interactive map…</div>
+
+        <!-- Clean Minimal Corner Map Controls -->
+        <div class="map-corner-controls">
+          <button id="route-toggle-btn" class="map-chip-btn" type="button" title="Toggle between focused step route and full journey">
+            <span id="route-toggle-label">Focused route</span>
+          </button>
+          <button id="map-style-btn" class="map-chip-btn" type="button" title="Toggle detailed map tiles or offline Atlas">
+            <span id="map-style-label">Atlas</span>
+          </button>
+          <button id="reset-view-btn" class="map-chip-btn" type="button" data-i18n="btnReset">Fit map</button>
+        </div>
+
+        <!-- Calm Bottom Map Caption & Key -->
+        <div class="map-caption-bar">
+          <div id="map-active-place" class="map-active-place"></div>
+          <div class="map-line-key">
+            <span class="key-item"><i class="key-swatch key-active"></i><span data-i18n="lineTimeline">Current path</span></span>
+            <span class="key-item"><i class="key-swatch key-cause"></i><span data-i18n="lineCause">Cause link</span></span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- VIEW 2: TIMELINE & CAUSES BOARD -->
+    <main id="view-timeline" class="board-workspace hidden" aria-label="Chronological timeline and causes">
+      <div class="board-inner">
+        <div class="board-header">
+          <h2 class="board-title" data-i18n="timelineBoardTitle">Chronological Overview &amp; Cause Chains</h2>
+          <p class="board-subtitle" data-i18n="timelineBoardSubtitle"></p>
+        </div>
+
+        <section id="causes-section" class="causes-section">
+          <h3 class="board-section-heading" data-i18n="keyCausesTitle">Key Cause &amp; Effect Links</h3>
+          <div id="causes-grid" class="causes-grid"></div>
+        </section>
+
+        <section id="timeline-chapters" class="timeline-chapters"></section>
+      </div>
+    </main>
+
+    <!-- VIEW 3: PEOPLE (WHO) DIRECTORY -->
+    <main id="view-people" class="board-workspace hidden" aria-label="Historical people directory">
+      <div class="board-inner">
+        <div class="board-header people-dir-header">
+          <div>
+            <h2 class="board-title" data-i18n="peopleBoardTitle">Historical Figures — Story by Person</h2>
+            <p class="board-subtitle" data-i18n="peopleBoardSubtitle"></p>
+          </div>
+          <div class="search-box people-dir-search">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="M20 20l-3.5-3.5"></path>
+            </svg>
+            <input id="people-search-input" type="search" placeholder="Filter people by name…" aria-label="Filter people" />
+          </div>
+        </div>
+        <div id="people-grid" class="people-grid"></div>
+      </div>
+    </main>
+
+    <!-- VIEW 4: DEDICATED FULL-PAGE HISTORY DETAIL READER -->
+    <main id="view-event-detail" class="reader-workspace hidden" aria-label="Detailed historical story">
+      <article id="event-detail-article" class="reader-article"></article>
+    </main>
+
+    <!-- VIEW 5: DEDICATED FULL-PAGE PERSON BIOGRAPHY PROFILE -->
+    <main id="view-person-profile" class="reader-workspace hidden" aria-label="Dedicated person biography">
+      <article id="person-profile-article" class="reader-article"></article>
+    </main>
+
+    <!-- HOW TO USE / GUIDE MODAL (Also hosts Load Custom JSON & Template) -->
+    <div id="guide-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="guide-modal-title">
+      <div class="modal-card">
+        <div class="modal-header">
+          <div>
+            <h2 id="guide-modal-title" class="modal-title" data-i18n="guideTitle">How to Study with ChronoStory</h2>
+            <p class="modal-subtitle" data-i18n="guideSubtitle"></p>
+          </div>
+          <button id="close-guide-btn" class="bar-btn" type="button" data-i18n="btnClose">Close</button>
+        </div>
+
+        <div class="modal-body">
+          <div class="guide-steps">
+            <div class="guide-step">
+              <h3 data-i18n="guideStep1Title"></h3>
+              <p data-i18n="guideStep1Body"></p>
+            </div>
+            <div class="guide-step">
+              <h3 data-i18n="guideStep2Title"></h3>
+              <p data-i18n="guideStep2Body"></p>
+            </div>
+            <div class="guide-step">
+              <h3 data-i18n="guideStep3Title"></h3>
+              <p data-i18n="guideStep3Body"></p>
+            </div>
+            <div class="guide-step">
+              <h3 data-i18n="guideStep4Title"></h3>
+              <p data-i18n="guideStep4Body"></p>
+            </div>
+            <div class="guide-step">
+              <h3 data-i18n="guideStep5Title"></h3>
+              <p data-i18n="guideStep5Body"></p>
+            </div>
+          </div>
+
+          <div class="guide-custom-box">
+            <h3 data-i18n="guideCustomHeading"></h3>
+            <p data-i18n="guideCustomBody"></p>
+            <div class="guide-custom-actions">
+              <button id="import-json-btn" class="step-btn step-btn-primary" type="button" data-i18n="btnLoadJson">Load custom JSON</button>
+              <button id="download-template-btn" class="step-btn" type="button" data-i18n="btnTemplate">Download template JSON</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STUDIO CREATE / EDIT PR BUILDER MODAL -->
+    <div id="studio-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="studio-modal-title">
+      <div class="modal-card modal-card-wide">
+        <div class="modal-header">
+          <div>
+            <h2 id="studio-modal-title" class="modal-title" data-i18n="studioTitle">Chronos Content Studio</h2>
+            <p class="modal-subtitle" data-i18n="studioSubtitle"></p>
+          </div>
+          <button id="close-studio-btn" class="bar-btn" type="button" data-i18n="btnClose">Close</button>
+        </div>
+        <div id="studio-modal-body" class="modal-body"></div>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  </div>
+</body>
+</html>

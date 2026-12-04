@@ -1,0 +1,38 @@
+{
+  "id": "ansar-of-yathrib",
+  "name": "Ansar of Yathrib",
+  "lifespan": {
+    "en": "7th c. CE",
+    "id": "Abad ke-7 M"
+  },
+  "role": {
+    "en": "Medinan Helpers (Aws & Khazraj Tribes)",
+    "id": "Kaum Penolong Madinah (Suku Aus & Khazraj)"
+  },
+  "bio": {
+    "en": "The Arab tribes of Aws and Khazraj in Yathrib (Medina) who pledged support at al-Aqabah, welcomed the Meccan emigrants (Muhajirun) into their homes in 622 CE, and formed the backbone of the Medinan community.",
+    "id": "Penduduk suku Aus dan Khazraj di Yatsrib (Madinah) yang berbaiat di al-Aqabah, menyambut kaum Muhajirin pada 622 M, dan menjadi tulang punggung masyarakat Madinah."
+  },
+  "relations": [
+    {
+      "personId": "muhajirun",
+      "relation": {
+        "en": "Paired in brotherhood",
+        "id": "Dipersaudarakan di Madinah"
+      }
+    },
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Invited arbiter & leader",
+        "id": "Pemimpin & penengah"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari — Book of Virtues of the Ansar (verify)"
+    }
+  ]
+}

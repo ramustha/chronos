@@ -1,0 +1,96 @@
+[
+  {
+    "from": "pre",
+    "to": "hir",
+    "type": "cause",
+    "label": {
+      "en": "built on",
+      "id": "berlandaskan pada"
+    },
+    "note": {
+      "en": "Public proclamation grew directly out of the Meccan revelations that began at Cave Hira.",
+      "id": "Dakwah terbuka di Makkah berakar langsung dari wahyu-wahyu awal yang dimulai di Gua Hira."
+    },
+    "sources": [
+      {
+        "sourceId": "quran",
+        "section": "Surah al-'Alaq & Surah al-Hijr (verify)",
+        "url": "https://quran.com/15"
+      },
+      {
+        "sourceId": "sahih-bukhari",
+        "section": "Sahih al-Bukhari — Book of Revelation & Tafsir (verify)"
+      }
+    ]
+  },
+  {
+    "from": "sor",
+    "to": "hij",
+    "type": "cause",
+    "label": {
+      "en": "persecution led to",
+      "id": "tekanan memicu"
+    },
+    "note": {
+      "en": "Loss of Khadijah and Abu Talib plus rejection at Ta'if prompted outreach to Yathrib pilgrims and the Hijrah.",
+      "id": "Wafatnya Khadijah dan Abu Thalib serta penolakan di Ta'if mendorong pencarian dukungan ke Yatsrib hingga terjadinya Hijrah."
+    },
+    "sources": [
+      {
+        "sourceId": "ibn-ishaq-sirah",
+        "section": "Ibn Ishaq / Ibn Hisham, Sirah — Ta'if & Aqabah sections (verify)"
+      },
+      {
+        "sourceId": "al-tabari-tarikh",
+        "section": "al-Tabari, Tarikh — Late Meccan & Year 1 AH (verify)"
+      }
+    ]
+  },
+  {
+    "from": "bad",
+    "to": "uhu",
+    "type": "cause",
+    "label": {
+      "en": "retaliation for",
+      "id": "balasan atas"
+    },
+    "note": {
+      "en": "Quraysh launched the Uhud campaign explicitly to avenge their defeat and losses at Badr.",
+      "id": "Quraisy melancarkan kampanye Uhud secara langsung untuk membalas kekalahan dan jatuhnya tokoh mereka di Badar."
+    },
+    "sources": [
+      {
+        "sourceId": "quran",
+        "section": "Surah Al 'Imran (reflections linking Badr & Uhud; verify)",
+        "url": "https://quran.com/3"
+      },
+      {
+        "sourceId": "sahih-bukhari",
+        "section": "Sahih al-Bukhari — Book of Maghazi (verify)"
+      }
+    ]
+  },
+  {
+    "from": "hud",
+    "to": "mec",
+    "type": "cause",
+    "label": {
+      "en": "truce broken, led to",
+      "id": "gencatan dilanggar, memicu"
+    },
+    "note": {
+      "en": "Violation of the Hudaybiyyah truce against Banu Khuza'ah triggered the march on Mecca.",
+      "id": "Pelanggaran gencatan Hudaibiyah terhadap Bani Khuza'ah memicu pergerakan pasukan Madinah menuju Pembebasan Makkah."
+    },
+    "sources": [
+      {
+        "sourceId": "sahih-bukhari",
+        "section": "Sahih al-Bukhari — Book of Maghazi, Conquest of Mecca (verify)"
+      },
+      {
+        "sourceId": "ibn-ishaq-sirah",
+        "section": "Ibn Ishaq / Ibn Hisham, Sirah — Breach of Hudaybiyyah (verify)"
+      }
+    ]
+  }
+]

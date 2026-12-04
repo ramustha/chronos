@@ -1,0 +1,38 @@
+{
+  "id": "zayd-ibn-harithah",
+  "name": "Zayd ibn Harithah",
+  "lifespan": {
+    "en": "c. 581–629 CE",
+    "id": "sek. 581–629 M"
+  },
+  "role": {
+    "en": "Adopted Son & Close Companion",
+    "id": "Anak Angkat & Sahabat Dekat"
+  },
+  "bio": {
+    "en": "Freed and adopted by Muhammad ﷺ in Mecca, Zayd was among the earliest Muslims and the only companion explicitly mentioned by name in the Qur'an. He accompanied the Prophet ﷺ on the arduous journey to Ta'if and commanded several Medinan expeditions.",
+    "id": "Sahabat yang dimerdekakan dan diangkat anak oleh Nabi ﷺ di Makkah, termasuk pemeluk Islam paling awal sekaligus satu-satunya sahabat yang disebut namanya secara eksplisit dalam Al-Qur'an. Ia menemani Nabi ﷺ dalam perjalanan berat ke Ta'if."
+  },
+  "relations": [
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Close companion & former adoptive father",
+        "id": "Sahabat dekat"
+      }
+    },
+    {
+      "personId": "umm-ayman",
+      "relation": {
+        "en": "Wife",
+        "id": "Istri"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham — Sirah, Ta'if section (verify)"
+    }
+  ]
+}

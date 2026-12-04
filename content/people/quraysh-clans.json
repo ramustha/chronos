@@ -1,0 +1,45 @@
+{
+  "id": "quraysh-clans",
+  "name": "Quraysh clans",
+  "lifespan": {
+    "en": "6th–7th c. CE",
+    "id": "Abad ke-6–7 M"
+  },
+  "role": {
+    "en": "Ruling Tribal Confederation of Mecca",
+    "id": "Konfederasi Suku Penguasa Makkah"
+  },
+  "bio": {
+    "en": "The dominant mercantile tribe of Mecca and custodians of the Ka'bah sanctuary, composed of multiple clans including Banu Hashim, Banu Umayyah, and Banu Makhzum. Leading factions initially resisted Muhammad's ﷺ monotheistic message before reconciling at the Conquest of Mecca in 630 CE.",
+    "id": "Suku dagang dominan di Makkah dan pemegang urusan Ka'bah, terdiri dari berbagai klan seperti Bani Hasyim, Bani Umayyah, dan Bani Makhzum. Para pemuka mereka semula menentang dakwah tauhid sebelum berdamai saat Pembebasan Makkah 630 M."
+  },
+  "relations": [
+    {
+      "personId": "banu-hashim",
+      "relation": {
+        "en": "Constituent clan",
+        "id": "Salah satu klan"
+      }
+    },
+    {
+      "personId": "abu-sufyan",
+      "relation": {
+        "en": "Later leader",
+        "id": "Pemuka Quraisy"
+      }
+    },
+    {
+      "personId": "abu-jahl",
+      "relation": {
+        "en": "Meccan opponent",
+        "id": "Penentang di Makkah"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham — Sirah (verify)"
+    }
+  ]
+}

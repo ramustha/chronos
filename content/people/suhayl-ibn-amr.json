@@ -1,0 +1,31 @@
+{
+  "id": "suhayl-ibn-amr",
+  "name": "Suhayl ibn Amr",
+  "lifespan": {
+    "en": "d. c. 639 CE",
+    "id": "wafat sek. 639 M"
+  },
+  "role": {
+    "en": "Quraysh Negotiator at Hudaybiyyah",
+    "id": "Utusan Quraisy di Perjanjian Hudaibiyah"
+  },
+  "bio": {
+    "en": "Renowned Meccan orator who negotiated the ten-year Treaty of Hudaybiyyah on behalf of Quraysh in 628 CE. After embracing Islam following the Conquest of Mecca, he played a stabilizing role in keeping Mecca firm after the Prophet's ﷺ passing.",
+    "id": "Orator ulung Quraisy yang merundingkan gencatan senjata sepuluh tahun di Hudaibiyah pada 628 M. Setelah memeluk Islam pasca Pembebasan Makkah, ia berperan menjaga ketenangan Makkah saat wafatnya Nabi ﷺ."
+  },
+  "relations": [
+    {
+      "personId": "quraysh-clans",
+      "relation": {
+        "en": "Diplomatic envoy",
+        "id": "Utusan diplomatik"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari — Book of Conditions, Hudaybiyyah (verify)"
+    }
+  ]
+}

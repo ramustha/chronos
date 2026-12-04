@@ -1,0 +1,32 @@
+{
+  "id": "roscosmos",
+  "name": "Roscosmos",
+  "lifespan": {
+    "en": "Founded 1992",
+    "id": "Didirikan 1992"
+  },
+  "role": {
+    "en": "Russian State Space Corporation",
+    "id": "Badan Antariksa Rusia"
+  },
+  "bio": {
+    "en": "Successor to the Soviet human spaceflight infrastructure; launched the Zarya founding module of the International Space Station and operated Soyuz crew transport.",
+    "id": "Penerus infrastruktur antariksa Soviet yang meluncurkan modul pertama ISS (Zarya) dan mengoperasikan wahana berawak Soyuz."
+  },
+  "relations": [
+    {
+      "personId": "nasa",
+      "relation": {
+        "en": "ISS founding partner",
+        "id": "ISS founding partner"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "nasa-archives",
+      "section": "ISS Assembly Timeline",
+      "url": "https://www.nasa.gov/international-space-station/"
+    }
+  ]
+}

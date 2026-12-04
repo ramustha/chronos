@@ -1,0 +1,41 @@
+{
+  "id": "tab",
+  "year": 630,
+  "placeId": "tabuk",
+  "peopleIds": [
+    "muhammad-pbuh",
+    "abu-bakr",
+    "uthman-ibn-affan",
+    "ali-ibn-abi-talib"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "c. October–December 630 CE (Rajab–Ramadan 9 AH, approximate)",
+      "title": "Tabuk Expedition",
+      "summary": "Hearing reports of Byzantine-aligned mobilization near the Syrian frontier, Muhammad ﷺ led his largest expedition north to Tabuk in harsh summer heat. No battle occurred, and several northern towns concluded treaties with Medina.",
+      "disputed": null,
+      "historiographyNote": "Referenced in Surah al-Tawbah and marks the northward reach of the Medinan polity."
+    },
+    "id": {
+      "displayDate": "sek. Oktober–Desember 630 M (Rajab–Ramadan 9 H, perkiraan)",
+      "title": "Ekspedisi Tabuk",
+      "summary": "Mendengar kabar mobilisasi pasukan sekutu Bizantium di perbatasan Syam, Muhammad ﷺ memimpin ekspedisi terbesarnya ke utara menuju Tabuk di tengah terik musim panas. Tidak terjadi pertempuran, dan sejumlah kota utara menjalin perjanjian dengan Madinah.",
+      "disputed": null,
+      "historiographyNote": "Dirujuk dalam Surah al-Tawbah dan menandai jangkauan kekuasaan Madinah ke utara."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "quran",
+      "section": "Qur'an, Surah al-Tawbah (references to the Hour of Hardship; verify)",
+      "url": "https://quran.com/9",
+      "reliabilityNote": "Contemporary scriptural reflection on the expedition."
+    },
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Sahih al-Bukhari & Sahih Muslim — Book of Maghazi, Tabuk expedition (verify)",
+      "reliabilityNote": "Includes the well-known account of Ka'b ibn Malik."
+    }
+  ]
+}

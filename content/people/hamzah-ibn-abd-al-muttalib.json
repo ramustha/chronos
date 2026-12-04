@@ -1,0 +1,45 @@
+{
+  "id": "hamzah-ibn-abd-al-muttalib",
+  "name": "Hamzah ibn Abd al-Muttalib",
+  "lifespan": {
+    "en": "c. 568–625 CE (approximate)",
+    "id": "sek. 568–625 M (perkiraan)"
+  },
+  "role": {
+    "en": "Paternal Uncle & Veteran of Badr and Uhud",
+    "id": "Paman Nabi ﷺ & Pahlawan Badar–Uhud"
+  },
+  "bio": {
+    "en": "Uncle and foster-brother of Muhammad ﷺ, renowned for strength and bravery in Mecca. His conversion provided vital protection to early Muslims; he fought heroically at Badr and was killed at the Battle of Uhud.",
+    "id": "Paman sekaligus saudara sesusuan Nabi ﷺ yang disegani di Makkah. Keislamannya memberi perlindungan penting bagi kaum Muslim awal; ia berjuang gagah berani di Badar dan gugur syahid dalam Perang Uhud."
+  },
+  "relations": [
+    {
+      "personId": "muhammad-pbuh",
+      "relation": {
+        "en": "Nephew",
+        "id": "Keponakan"
+      }
+    },
+    {
+      "personId": "abd-al-muttalib",
+      "relation": {
+        "en": "Father",
+        "id": "Ayah"
+      }
+    },
+    {
+      "personId": "abu-talib",
+      "relation": {
+        "en": "Brother",
+        "id": "Saudara"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "ibn-ishaq-sirah",
+      "section": "Ibn Ishaq / Ibn Hisham — Sirah, Badr & Uhud sections (verify)"
+    }
+  ]
+}
