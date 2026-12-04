@@ -7,6 +7,7 @@
   "scripts": {
     "validate": "node scripts/validate-content.mjs",
     "build": "node scripts/build-content.mjs",
+    "build:site": "npm run build && node scripts/build-site.mjs",
     "check": "npm run validate && npm run build && node --check js/schema-normalizer.js && node --check js/i18n.js && node --check js/map-2d-view.js && node --check js/studio.js && node --check js/app.js",
     "dev": "python3 -m http.server 8765"
   },
