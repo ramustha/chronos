@@ -27,7 +27,10 @@
     {
       "sourceId": "ibn-battuta-rihla",
       "section": "Ibn Battuta, The Rihla — Egypt & Cairo chapters",
-      "reliabilityNote": "Corroborated by Mamluk architectural and biographical records."
+      "reliabilityNote": "Corroborated by Mamluk architectural and biographical records.",
+      "locator": "Egypt & Cairo chapters",
+      "edition": "H.A.R. Gibb (trans.), Hakluyt Society",
+      "verified": false
     }
   ]
 }

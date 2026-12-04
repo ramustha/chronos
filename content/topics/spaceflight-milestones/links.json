@@ -11,7 +11,10 @@
     "sources": [
       {
         "sourceId": "nasa-archives",
-        "section": "NASA History — Space Race & Apollo Chronology"
+        "section": "NASA History — Space Race & Apollo Chronology",
+        "locator": "Space Race & Apollo Chronology",
+        "edition": "Official Agency Archive",
+        "verified": true
       }
     ]
   },
@@ -27,7 +30,10 @@
     "sources": [
       {
         "sourceId": "nasa-archives",
-        "section": "NASA History — Space Race & Apollo Chronology"
+        "section": "NASA History — Space Race & Apollo Chronology",
+        "locator": "Space Race & Apollo Chronology",
+        "edition": "Official Agency Archive",
+        "verified": true
       }
     ]
   }

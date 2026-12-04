@@ -25,8 +25,11 @@
   "references": [
     {
       "sourceId": "quran",
-      "section": "Qur'an, Surah al-Ahzab (verify)",
-      "url": "https://quran.com/33"
+      "section": "Qur'an, Surah al-Ahzab",
+      "url": "https://quran.com/33/9",
+      "locator": "QS 33:9–27",
+      "edition": "Quran.com",
+      "verified": true
     }
   ]
 }

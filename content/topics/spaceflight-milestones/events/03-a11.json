@@ -30,7 +30,10 @@
       "sourceId": "nasa-archives",
       "section": "NASA Apollo 11 Mission Overview",
       "url": "https://www.nasa.gov/mission/apollo-11/",
-      "reliabilityNote": "Extensive primary telemetry, lunar samples, and third-party orbital imaging."
+      "reliabilityNote": "Extensive primary telemetry, lunar samples, and third-party orbital imaging.",
+      "locator": "NASA Apollo 11 Mission Overview",
+      "edition": "Official Agency Archive",
+      "verified": true
     }
   ],
   "storyFiles": {

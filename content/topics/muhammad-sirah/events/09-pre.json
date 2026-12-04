@@ -29,19 +29,29 @@
   "sources": [
     {
       "sourceId": "quran",
-      "section": "Qur'an, Surah al-Hijr & Surah al-Shu'ara' (command to proclaim openly; verify)",
-      "url": "https://quran.com/15",
-      "reliabilityNote": "Scriptural anchor for the transition to public proclamation."
+      "section": "Qur'an, Surah al-Hijr & Surah al-Shu'ara' (command to proclaim openly)",
+      "url": "https://quran.com/15/94",
+      "reliabilityNote": "Scriptural anchor for the transition to public proclamation.",
+      "locator": "QS 15:94; 26:214",
+      "edition": "Quran.com",
+      "verified": true
     },
     {
       "sourceId": "sahih-bukhari",
-      "section": "Sahih al-Bukhari — Book of Tafsir, Mount Safa narration (verify)",
-      "reliabilityNote": "Recounts the gathering of Quraysh clans at Mount Safa."
+      "section": "Sahih al-Bukhari — Book of Tafsir, Mount Safa narration",
+      "reliabilityNote": "Recounts the gathering of Quraysh clans at Mount Safa.",
+      "locator": "Sahih al-Bukhari #4971",
+      "edition": "Sunnah.com",
+      "verified": true,
+      "url": "https://sunnah.com/bukhari:4971"
     },
     {
       "sourceId": "al-tabari-tarikh",
-      "section": "al-Tabari, Tarikh — Early Meccan Call section (verify)",
-      "reliabilityNote": "Records early clan banquet and public preaching reports."
+      "section": "al-Tabari, Tarikh — Early Meccan Call section",
+      "reliabilityNote": "Records early clan banquet and public preaching reports.",
+      "locator": "Early Meccan Call section",
+      "edition": "Tarikh / SUNY Press History of al-Tabari",
+      "verified": false
     }
   ],
   "storyFiles": {

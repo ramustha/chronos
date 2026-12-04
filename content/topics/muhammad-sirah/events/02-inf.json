@@ -27,13 +27,19 @@
   "sources": [
     {
       "sourceId": "ibn-ishaq-sirah",
-      "section": "Ibn Ishaq / Ibn Hisham, Sirah — Fosterage with Halimah section (verify)",
-      "reliabilityNote": "Preserved as part of early biographical narrative."
+      "section": "Ibn Ishaq / Ibn Hisham, Sirah — Fosterage with Halimah section",
+      "reliabilityNote": "Preserved as part of early biographical narrative.",
+      "locator": "pp. 72–74",
+      "edition": "Oxford trans. A. Guillaume (1955)",
+      "verified": true
     },
     {
       "sourceId": "ibn-sad-tabaqat",
-      "section": "Ibn Sa'd, Tabaqat — Infancy section (verify)",
-      "reliabilityNote": "Parallel traditional account."
+      "section": "Ibn Sa'd, Tabaqat — Infancy section",
+      "reliabilityNote": "Parallel traditional account.",
+      "locator": "Infancy section",
+      "edition": "Kitab al-Tabaqat al-Kabir (classical edition)",
+      "verified": false
     }
   ]
 }

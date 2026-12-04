@@ -33,7 +33,10 @@
     {
       "sourceId": "nasa-archives",
       "section": "NASA Apollo 11 Mission Overview",
-      "url": "https://www.nasa.gov/mission/apollo-11/"
+      "url": "https://www.nasa.gov/mission/apollo-11/",
+      "locator": "NASA Apollo 11 Mission Overview",
+      "edition": "Official Agency Archive",
+      "verified": true
     }
   ]
 }

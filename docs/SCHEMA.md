@@ -39,7 +39,14 @@ One dedicated file per historical figure, connected to other people via `relatio
     { "personId": "muhammad-pbuh", "relation": { "en": "Closest companion", "id": "Sahabat terdekat" } }
   ],
   "references": [
-    { "sourceId": "sahih-bukhari", "section": "Book of Virtues of the Companions (verify)" }
+    {
+      "sourceId": "sahih-bukhari",
+      "section": "Book of Virtues of the Companions",
+      "locator": "Sahih al-Bukhari #3654",
+      "edition": "Sunnah.com",
+      "verified": true,
+      "url": "https://sunnah.com/bukhari:3654"
+    }
   ]
 }
 ```
@@ -76,8 +83,11 @@ Keep `summary` crisp (1–2 sentences) for the timeline; place long multi-paragr
   "sources": [
     {
       "sourceId": "quran",
-      "section": "Surah al-Tawbah (reference to the Cave; verify)",
-      "url": "https://quran.com/9",
+      "section": "Surah al-Tawbah (reference to the Cave)",
+      "locator": "QS 9:40",
+      "edition": "Quran.com",
+      "verified": true,
+      "url": "https://quran.com/9/40",
       "reliabilityNote": "Direct contemporary scriptural allusion."
     }
   ]
@@ -95,7 +105,14 @@ Explicit cause-and-effect or thematic connections with supporting source citatio
     "label": { "en": "truce broken, led to", "id": "gencatan dilanggar, memicu" },
     "note": { "en": "Violation of the truce triggered the march on Mecca.", "id": "Pelanggaran gencatan memicu pergerakan ke Makkah." },
     "sources": [
-      { "sourceId": "sahih-bukhari", "section": "Book of Maghazi, Conquest of Mecca (verify)" }
+      {
+        "sourceId": "sahih-bukhari",
+        "section": "Book of Maghazi, Conquest of Mecca",
+        "locator": "Sahih al-Bukhari #4276; #4280; #4287",
+        "edition": "Sunnah.com",
+        "verified": true,
+        "url": "https://sunnah.com/bukhari:4276"
+      }
     ]
   }
 ]

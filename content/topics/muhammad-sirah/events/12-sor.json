@@ -28,13 +28,20 @@
   "sources": [
     {
       "sourceId": "ibn-ishaq-sirah",
-      "section": "Ibn Ishaq / Ibn Hisham, Sirah — Deaths of Khadijah & Abu Talib; Journey to Ta'if (verify)",
-      "reliabilityNote": "Core traditional narrative of the late Meccan turning point."
+      "section": "Ibn Ishaq / Ibn Hisham, Sirah — Deaths of Khadijah & Abu Talib; Journey to Ta'if",
+      "reliabilityNote": "Core traditional narrative of the late Meccan turning point.",
+      "locator": "p. 191",
+      "edition": "Oxford trans. A. Guillaume (1955)",
+      "verified": true
     },
     {
       "sourceId": "sahih-bukhari",
-      "section": "Sahih al-Bukhari & Sahih Muslim — Narration on the hardest day at Ta'if (verify)",
-      "reliabilityNote": "Corroborates the rejection at Ta'if."
+      "section": "Sahih al-Bukhari & Sahih Muslim — Narration on the hardest day at Ta'if",
+      "reliabilityNote": "Corroborates the rejection at Ta'if.",
+      "locator": "Sahih al-Bukhari #3231",
+      "edition": "Sunnah.com",
+      "verified": true,
+      "url": "https://sunnah.com/bukhari:3231"
     }
   ],
   "storyFiles": {

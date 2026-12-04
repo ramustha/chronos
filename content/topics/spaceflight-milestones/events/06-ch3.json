@@ -28,7 +28,10 @@
       "sourceId": "nasa-archives",
       "section": "ISRO Chandrayaan-3 Mission Documentation",
       "url": "https://www.isro.gov.in/Chandrayaan3.html",
-      "reliabilityNote": "Corroborated by NASA LRO imagery of the landing site."
+      "reliabilityNote": "Corroborated by NASA LRO imagery of the landing site.",
+      "locator": "ISRO Chandrayaan-3 Mission Documentation",
+      "edition": "Official Agency Archive",
+      "verified": true
     }
   ],
   "storyFiles": {

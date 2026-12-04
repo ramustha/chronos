@@ -28,19 +28,29 @@
   "sources": [
     {
       "sourceId": "quran",
-      "section": "Qur'an, Surah al-Tawbah (reference to the Cave during migration; verify)",
-      "url": "https://quran.com/9",
-      "reliabilityNote": "Direct contemporary scriptural allusion."
+      "section": "Qur'an, Surah al-Tawbah (reference to the Cave during migration)",
+      "url": "https://quran.com/9/40",
+      "reliabilityNote": "Direct contemporary scriptural allusion.",
+      "locator": "QS 9:40",
+      "edition": "Quran.com",
+      "verified": true
     },
     {
       "sourceId": "sahih-bukhari",
-      "section": "Sahih al-Bukhari — Book of Virtues of the Ansar, Hijrah narrative (verify)",
-      "reliabilityNote": "Detailed canonical account."
+      "section": "Sahih al-Bukhari — Book of Virtues of the Ansar, Hijrah narrative",
+      "reliabilityNote": "Detailed canonical account.",
+      "locator": "Sahih al-Bukhari #3905–3906",
+      "edition": "Sunnah.com",
+      "verified": true,
+      "url": "https://sunnah.com/bukhari:3905"
     },
     {
       "sourceId": "al-tabari-tarikh",
-      "section": "al-Tabari, Tarikh — Year 1 AH section (verify)",
-      "reliabilityNote": "Establishes the Hijri annalistic framework."
+      "section": "al-Tabari, Tarikh — Year 1 AH section",
+      "reliabilityNote": "Establishes the Hijri annalistic framework.",
+      "locator": "Year 1 AH section",
+      "edition": "Tarikh / SUNY Press History of al-Tabari",
+      "verified": false
     }
   ],
   "storyFiles": {

@@ -28,14 +28,21 @@
   "sources": [
     {
       "sourceId": "quran",
-      "section": "Qur'an, Surah al-Ahzab (The Confederates; verify)",
-      "url": "https://quran.com/33",
-      "reliabilityNote": "Contemporary scriptural account of the coalition siege."
+      "section": "Qur'an, Surah al-Ahzab (The Confederates)",
+      "url": "https://quran.com/33/9",
+      "reliabilityNote": "Contemporary scriptural account of the coalition siege.",
+      "locator": "QS 33:9–27",
+      "edition": "Quran.com",
+      "verified": true
     },
     {
       "sourceId": "sahih-bukhari",
-      "section": "Sahih al-Bukhari & Sahih Muslim — Book of Maghazi, Battle of the Trench (verify)",
-      "reliabilityNote": "Multiple early eyewitness narrations."
+      "section": "Sahih al-Bukhari & Sahih Muslim — Book of Maghazi, Battle of the Trench",
+      "reliabilityNote": "Multiple early eyewitness narrations.",
+      "locator": "Sahih al-Bukhari #4100",
+      "edition": "Sunnah.com",
+      "verified": true,
+      "url": "https://sunnah.com/bukhari:4100"
     }
   ],
   "storyFiles": {

@@ -15,6 +15,7 @@ npm run dev     # Serve locally at http://localhost:8765
 2. **Perjalanan Ibnu Batutah / Travels of Ibn Battuta** (`c. 1325–1354 CE`, 8 events, 6 biographies)
 3. **Tonggak Eksplorasi Antariksa / Milestones of Space Exploration** (`1957–2023 CE`, 6 events, 13 biographies)
 
-## Create & Edit Content (PR Workflow)
-- Use the built-in **Studio (`Buat / Edit`)** directly in the web app to draft Events, Long Stories, People Biographies, Places, or Sources, preview them live, and generate PR-ready files for `ramustha/chronos`.
-- See [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md) and [docs/SCHEMA.md](docs/SCHEMA.md) for the complete authoring & PR review guidelines.
+## Create & Edit Content (AI Agent + PR Workflow)
+- All content additions and updates (new topics, events, long narratives, biographies, places, or sources) are authored via an AI agent using [AGENTS.md](AGENTS.md) and [.agents/skills/chronos-content/SKILL.md](.agents/skills/chronos-content/SKILL.md), then submitted as a Pull Request to `ramustha/chronos`.
+- Every `✎` icon in the web app also links directly to the underlying source file on GitHub for quick inspection.
+- See [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md) and [docs/SCHEMA.md](docs/SCHEMA.md) for the complete schema & PR validation rules.

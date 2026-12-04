@@ -1,9 +1,51 @@
 import fs from "node:fs";
 import path from "node:path";
+import { execSync } from "node:child_process";
 
 const root = path.resolve(import.meta.dirname, "..");
+
+function detectTargetBranch() {
+  if (process.env.CHRONOS_BRANCH) return process.env.CHRONOS_BRANCH;
+  if (process.env.GITHUB_BASE_REF) return process.env.GITHUB_BASE_REF;
+  if (process.env.GITHUB_REF_NAME && process.env.GITHUB_REF_TYPE === "branch") {
+    return process.env.GITHUB_REF_NAME;
+  }
+  try {
+    const sym = execSync("git symbolic-ref --short refs/remotes/origin/HEAD", {
+      cwd: root,
+      stdio: ["ignore", "pipe", "ignore"]
+    })
+      .toString()
+      .trim();
+    if (sym.startsWith("origin/")) return sym.slice("origin/".length);
+  } catch {
+    // fallback to current local branch
+  }
+  try {
+    const cur = execSync("git rev-parse --abbrev-ref HEAD", {
+      cwd: root,
+      stdio: ["ignore", "pipe", "ignore"]
+    })
+      .toString()
+      .trim();
+    if (cur && cur !== "HEAD") return cur;
+  } catch {
+    // ignore
+  }
+  return "main";
+}
 const contentDir = path.join(root, "content");
 const outDir = path.join(root, "public", "data");
+const REPO_NAME = "ramustha/chronos";
+const TARGET_BRANCH = detectTargetBranch();
+
+function githubEditUrl(relPath) {
+  return `https://github.com/${REPO_NAME}/edit/${TARGET_BRANCH}/${relPath}`;
+}
+
+function githubTreeUrl(relPath) {
+  return `https://github.com/${REPO_NAME}/tree/${TARGET_BRANCH}/${relPath}`;
+}
 
 function readJson(filePath) {
   return JSON.parse(fs.readFileSync(filePath, "utf8"));
@@ -38,8 +80,12 @@ function hydrateSource(ref, sourcesMap) {
   const base = sourcesMap.get(ref.sourceId);
   return {
     sourceId: ref.sourceId,
+    editUrl: ref.sourceId ? githubEditUrl(`content/sources/${ref.sourceId}.json`) : null,
     kind: base?.kind || "Source",
     name: ref.section || base?.title || ref.sourceId,
+    locator: ref.locator || null,
+    edition: ref.edition || null,
+    verified: Boolean(ref.verified),
     url: ref.url !== undefined ? ref.url : (base?.url || null),
     publisher: base?.publisher || null,
     century: base?.century || null,
@@ -90,6 +136,16 @@ for (const { id: topicId, dir: tDir, meta } of topicRecords) {
     const enEv = {
       id: rawEv.id,
       sourceFile: f,
+      editUrl: githubEditUrl(`content/topics/${topicId}/events/${f}`),
+      placeEditUrl: rawEv.placeId ? githubEditUrl(`content/places/${rawEv.placeId}.json`) : null,
+      storyEditUrls: {
+        en: rawEv.storyFiles?.en
+          ? githubEditUrl(`content/topics/${topicId}/events/${rawEv.storyFiles.en}`)
+          : null,
+        id: rawEv.storyFiles?.id
+          ? githubEditUrl(`content/topics/${topicId}/events/${rawEv.storyFiles.id}`)
+          : null
+      },
       year: rawEv.year,
       placeId: rawEv.placeId,
       peopleIds: rawEv.peopleIds || [],
@@ -128,6 +184,7 @@ for (const { id: topicId, dir: tDir, meta } of topicRecords) {
     if (!p) continue;
     enPeople[p.name] = {
       id: p.id,
+      editUrl: githubEditUrl(`content/people/${p.id}.json`),
       role: p.role?.en || "",
       lifespan: p.lifespan?.en || "",
       bio: p.bio?.en || "",
@@ -159,6 +216,7 @@ for (const { id: topicId, dir: tDir, meta } of topicRecords) {
       from: l.from,
       to: l.to,
       type: l.type || "cause",
+      editUrl: githubEditUrl(`content/topics/${topicId}/links.json`),
       label: l.label?.en || "",
       note: l.note?.en || null,
       sources: (l.sources || []).map((s) => hydrateSource(s, sourcesMap))
@@ -171,6 +229,8 @@ for (const { id: topicId, dir: tDir, meta } of topicRecords) {
 
   const compiledTopic = {
     id: meta.id,
+    editUrl: githubEditUrl(`content/topics/${topicId}/topic.json`),
+    contributeUrl: githubTreeUrl(`content/topics/${topicId}`),
     title: meta.title.en,
     subtitle: meta.subtitle.en,
     category: meta.category.en,
@@ -232,15 +292,27 @@ for (const { id: topicId, dir: tDir, meta } of topicRecords) {
   });
 }
 
-// Also export shared registries so the in-app Studio editor can autocomplete existing places/sources/people!
+// Also export shared registries + active GitHub repo/branch & direct edit URLs
 writeJson("registry.json", {
-  places: [...placesMap.values()],
-  sources: [...sourcesMap.values()],
+  repo: {
+    name: REPO_NAME,
+    branch: TARGET_BRANCH,
+    contentUrl: githubTreeUrl("content")
+  },
+  places: [...placesMap.values()].map((p) => ({
+    ...p,
+    editUrl: githubEditUrl(`content/places/${p.id}.json`)
+  })),
+  sources: [...sourcesMap.values()].map((s) => ({
+    ...s,
+    editUrl: githubEditUrl(`content/sources/${s.id}.json`)
+  })),
   people: [...peopleMap.values()].map((p) => ({
     id: p.id,
     name: p.name,
     role: p.role,
-    lifespan: p.lifespan
+    lifespan: p.lifespan,
+    editUrl: githubEditUrl(`content/people/${p.id}.json`)
   }))
 });
 

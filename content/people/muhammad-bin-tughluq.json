@@ -25,7 +25,10 @@
   "references": [
     {
       "sourceId": "ross-dunn-ibn-battuta",
-      "section": "Ross E. Dunn — The Adventures of Ibn Battuta (Delhi chapters)"
+      "section": "Ross E. Dunn — The Adventures of Ibn Battuta (Delhi chapters)",
+      "locator": "Ch. 9 (Delhi)",
+      "edition": "UC Press (2012)",
+      "verified": true
     }
   ]
 }

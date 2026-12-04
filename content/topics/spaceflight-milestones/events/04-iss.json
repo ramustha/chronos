@@ -30,7 +30,10 @@
     {
       "sourceId": "international-space-station-assembly-tim",
       "section": "International Space Station Assembly Timeline",
-      "reliabilityNote": "Joint five-agency operational record."
+      "reliabilityNote": "Joint five-agency operational record.",
+      "locator": "International Space Station Assembly Timeline",
+      "edition": "Official Agency Archive",
+      "verified": true
     }
   ]
 }

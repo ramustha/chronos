@@ -25,7 +25,10 @@
   "references": [
     {
       "sourceId": "ibn-battuta-rihla",
-      "section": "Ibn Battuta — The Rihla, Maldives chapter"
+      "section": "Ibn Battuta — The Rihla, Maldives chapter",
+      "locator": "The Rihla, Maldives chapter",
+      "edition": "H.A.R. Gibb (trans.), Hakluyt Society",
+      "verified": false
     }
   ]
 }

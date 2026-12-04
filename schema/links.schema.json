@@ -20,7 +20,16 @@
         "type": "array",
         "items": {
           "type": "object",
-          "required": ["sourceId", "section"]
+          "required": ["sourceId", "section", "locator", "verified"],
+          "properties": {
+            "sourceId": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+            "section": { "type": "string", "minLength": 1 },
+            "locator": { "type": "string", "minLength": 1 },
+            "edition": { "type": ["string", "null"] },
+            "verified": { "type": "boolean" },
+            "url": { "type": ["string", "null"] },
+            "reliabilityNote": { "type": ["string", "null"] }
+          }
         }
       }
     }

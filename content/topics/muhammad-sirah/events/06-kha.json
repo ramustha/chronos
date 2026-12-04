@@ -26,13 +26,19 @@
   "sources": [
     {
       "sourceId": "ibn-ishaq-sirah",
-      "section": "Ibn Ishaq / Ibn Hisham, Sirah — Marriage to Khadijah section (verify)",
-      "reliabilityNote": "Widely attested across Sirah and Tabaqat sources."
+      "section": "Ibn Ishaq / Ibn Hisham, Sirah — Marriage to Khadijah section",
+      "reliabilityNote": "Widely attested across Sirah and Tabaqat sources.",
+      "locator": "p. 82",
+      "edition": "Oxford trans. A. Guillaume (1955)",
+      "verified": true
     },
     {
       "sourceId": "ibn-sad-tabaqat",
-      "section": "Ibn Sa'd, Tabaqat — Biography of Khadijah section (verify)",
-      "reliabilityNote": "Provides additional biographical reports."
+      "section": "Ibn Sa'd, Tabaqat — Biography of Khadijah section",
+      "reliabilityNote": "Provides additional biographical reports.",
+      "locator": "Biography of Khadijah section",
+      "edition": "Kitab al-Tabaqat al-Kabir (classical edition)",
+      "verified": false
     }
   ]
 }

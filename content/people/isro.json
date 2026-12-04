@@ -25,7 +25,10 @@
   "references": [
     {
       "sourceId": "isro-archives",
-      "section": "ISRO Chandrayaan-3 Documentation"
+      "section": "ISRO Chandrayaan-3 Documentation",
+      "locator": "ISRO Chandrayaan-3 Documentation",
+      "edition": "Official Agency Archive",
+      "verified": true
     }
   ]
 }

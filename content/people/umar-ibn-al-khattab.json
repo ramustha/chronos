@@ -32,7 +32,11 @@
   "references": [
     {
       "sourceId": "sahih-bukhari",
-      "section": "Sahih al-Bukhari — Book of Virtues of the Companions (verify)"
+      "section": "Sahih al-Bukhari — Book of Virtues of the Companions",
+      "locator": "Sahih al-Bukhari #3679",
+      "edition": "Sunnah.com",
+      "verified": true,
+      "url": "https://sunnah.com/bukhari:3679"
     }
   ]
 }

@@ -33,7 +33,10 @@
     {
       "sourceId": "nasa-archives",
       "section": "Webb Mission Partners",
-      "url": "https://science.nasa.gov/mission/webb/"
+      "url": "https://science.nasa.gov/mission/webb/",
+      "locator": "Webb Mission Partners",
+      "edition": "Official Agency Archive",
+      "verified": true
     }
   ]
 }

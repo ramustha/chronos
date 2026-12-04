@@ -32,7 +32,11 @@
   "references": [
     {
       "sourceId": "sahih-bukhari",
-      "section": "Sahih al-Bukhari — Book of Revelation (verify)"
+      "section": "Sahih al-Bukhari — Book of Revelation",
+      "locator": "Sahih al-Bukhari #3",
+      "edition": "Sunnah.com",
+      "verified": true,
+      "url": "https://sunnah.com/bukhari:3"
     }
   ]
 }

@@ -26,7 +26,10 @@
     {
       "sourceId": "ibn-battuta-rihla",
       "section": "Ibn Battuta, The Rihla — Damascus & Hijaz chapters",
-      "reliabilityNote": "Consistent with 14th-century Hajj caravan schedules."
+      "reliabilityNote": "Consistent with 14th-century Hajj caravan schedules.",
+      "locator": "Damascus & Hijaz chapters",
+      "edition": "H.A.R. Gibb (trans.), Hakluyt Society",
+      "verified": false
     }
   ]
 }

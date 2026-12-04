@@ -39,7 +39,11 @@
   "references": [
     {
       "sourceId": "sahih-bukhari",
-      "section": "Sahih al-Bukhari — Virtues of Fatimah (verify)"
+      "section": "Sahih al-Bukhari — Virtues of Fatimah",
+      "locator": "Sahih al-Bukhari #3767",
+      "edition": "Sunnah.com",
+      "verified": true,
+      "url": "https://sunnah.com/bukhari:3767"
     }
   ]
 }

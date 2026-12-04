@@ -23,12 +23,14 @@ content/
 
 ---
 
-## Fast Way: Use the Built-in **Studio** (`Buat / Edit`) in the Web App
+## Fast Way: Author via AI Agent (`AGENTS.md` + Skill)
 
-1. Open Chronos in your browser and click **Studio** (`Buat / Edit`) in the top bar.
-2. Choose **Event**, **Person Biography**, **Place**, or **Source**.
-3. Fill in the form (you can load an existing item to edit or create a brand-new one) and click **Preview Live** to verify immediately on the 2D map.
-4. Click **Copy JSON / Markdown** or **Download File**, or click **Open on GitHub ↗** to create a PR directly in `ramustha/chronos`.
+Chronos does not include a manual in-page form editor—content additions and edits are authored by your AI agent using the repository guidelines and skill:
+
+1. Point your AI coding agent at [AGENTS.md](../AGENTS.md) and [.agents/skills/chronos-content/SKILL.md](../.agents/skills/chronos-content/SKILL.md).
+2. Ask it to create a new historical topic or update an existing event, biography, place, or book reference in `content/`.
+3. The agent validates schemas, EN/ID parity, and referential integrity with `npm run check`, compiles `public/data/`, and prepares a clean Pull Request.
+4. You can also click any `✎` icon in the Chronos web UI to jump straight to that entity's source file on GitHub.
 
 ---
 

@@ -33,7 +33,10 @@
     {
       "sourceId": "nasa-archives",
       "section": "NASA History — Sputnik Overview",
-      "url": "https://www.nasa.gov/history/sputnik/"
+      "url": "https://www.nasa.gov/history/sputnik/",
+      "locator": "Sputnik Overview",
+      "edition": "Official Agency Archive",
+      "verified": true
     }
   ]
 }

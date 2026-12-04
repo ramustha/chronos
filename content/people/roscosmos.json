@@ -26,7 +26,10 @@
     {
       "sourceId": "nasa-archives",
       "section": "ISS Assembly Timeline",
-      "url": "https://www.nasa.gov/international-space-station/"
+      "url": "https://www.nasa.gov/international-space-station/",
+      "locator": "ISS Assembly Timeline",
+      "edition": "Official Agency Archive",
+      "verified": true
     }
   ]
 }

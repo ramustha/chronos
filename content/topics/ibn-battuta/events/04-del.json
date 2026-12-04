@@ -27,12 +27,18 @@
     {
       "sourceId": "ibn-battuta-rihla",
       "section": "Ibn Battuta, The Rihla — India & Delhi Sultanate volumes",
-      "reliabilityNote": "Broadly corroborated by Indo-Persian chronicles such as Barani."
+      "reliabilityNote": "Broadly corroborated by Indo-Persian chronicles such as Barani.",
+      "locator": "India & Delhi Sultanate volumes",
+      "edition": "H.A.R. Gibb (trans.), Hakluyt Society",
+      "verified": false
     },
     {
       "sourceId": "ross-dunn-ibn-battuta",
       "section": "Ross E. Dunn, The Adventures of Ibn Battuta",
-      "reliabilityNote": "Standard modern academic synthesis."
+      "reliabilityNote": "Standard modern academic synthesis.",
+      "locator": "Ch. 9 (Delhi)",
+      "edition": "UC Press (2012)",
+      "verified": true
     }
   ],
   "storyFiles": {

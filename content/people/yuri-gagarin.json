@@ -26,7 +26,10 @@
     {
       "sourceId": "nasa-archives",
       "section": "NASA / ESA Vostok 1 Historical Record",
-      "url": "https://www.nasa.gov/mission/vostok-1/"
+      "url": "https://www.nasa.gov/mission/vostok-1/",
+      "locator": "NASA / ESA Vostok 1 Historical Record",
+      "edition": "Official Agency Archive",
+      "verified": true
     }
   ]
 }

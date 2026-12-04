@@ -29,7 +29,10 @@
       "sourceId": "nasa-archives",
       "section": "ESA / NASA Webb Launch & Mission Portal",
       "url": "https://science.nasa.gov/mission/webb/",
-      "reliabilityNote": "Public telemetry and peer-reviewed scientific observations."
+      "reliabilityNote": "Public telemetry and peer-reviewed scientific observations.",
+      "locator": "ESA / NASA Webb Launch & Mission Portal",
+      "edition": "Official Agency Archive",
+      "verified": true
     }
   ]
 }

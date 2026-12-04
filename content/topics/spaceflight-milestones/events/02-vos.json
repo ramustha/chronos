@@ -29,7 +29,10 @@
       "sourceId": "nasa-archives",
       "section": "ESA / NASA Historical Record of Vostok 1",
       "url": "https://www.nasa.gov/mission/vostok-1/",
-      "reliabilityNote": "Cross-checked against FAI certification records and declassified archives."
+      "reliabilityNote": "Cross-checked against FAI certification records and declassified archives.",
+      "locator": "ESA / NASA Historical Record of Vostok 1",
+      "edition": "Official Agency Archive",
+      "verified": true
     }
   ]
 }

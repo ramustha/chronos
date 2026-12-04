@@ -11,7 +11,10 @@
     "sources": [
       {
         "sourceId": "ross-dunn-ibn-battuta",
-        "section": "Ross E. Dunn — The Adventures of Ibn Battuta"
+        "section": "Ross E. Dunn — The Adventures of Ibn Battuta",
+        "locator": "Ch. 9 & Ch. 11",
+        "edition": "UC Press (2012)",
+        "verified": true
       }
     ]
   },
@@ -27,7 +30,10 @@
     "sources": [
       {
         "sourceId": "ross-dunn-ibn-battuta",
-        "section": "Ross E. Dunn — The Adventures of Ibn Battuta"
+        "section": "Ross E. Dunn — The Adventures of Ibn Battuta",
+        "locator": "Ch. 9 & Ch. 10",
+        "edition": "UC Press (2012)",
+        "verified": true
       }
     ]
   },
@@ -43,7 +49,10 @@
     "sources": [
       {
         "sourceId": "ross-dunn-ibn-battuta",
-        "section": "Ross E. Dunn — The Adventures of Ibn Battuta"
+        "section": "Ross E. Dunn — The Adventures of Ibn Battuta",
+        "locator": "Ch. 12 & Ch. 14",
+        "edition": "UC Press (2012)",
+        "verified": true
       }
     ]
   }

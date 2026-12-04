@@ -1,4 +1,9 @@
 {
+  "repo": {
+    "name": "ramustha/chronos",
+    "branch": "feat/initial-chronos",
+    "contentUrl": "https://github.com/ramustha/chronos/tree/feat/initial-chronos/content"
+  },
   "places": [
     {
       "id": "aksum",
@@ -7,7 +12,8 @@
       "names": {
         "en": "Aksum (Abyssinia)",
         "id": "Aksum (Habasyah)"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/aksum.json"
     },
     {
       "id": "al-abwa",
@@ -16,7 +22,8 @@
       "names": {
         "en": "al-Abwa'",
         "id": "al-Abwa'"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/al-abwa.json"
     },
     {
       "id": "al-hudaybiyyah",
@@ -25,7 +32,8 @@
       "names": {
         "en": "al-Hudaybiyyah",
         "id": "al-Hudaibiyah"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/al-hudaybiyyah.json"
     },
     {
       "id": "badr",
@@ -34,7 +42,8 @@
       "names": {
         "en": "Badr",
         "id": "Badar"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/badr.json"
     },
     {
       "id": "baikonur-cosmodrome",
@@ -43,7 +52,8 @@
       "names": {
         "en": "Baikonur Cosmodrome, Kazakhstan",
         "id": "Kosmodrom Baikonur, Kazakhstan"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/baikonur-cosmodrome.json"
     },
     {
       "id": "busra",
@@ -52,7 +62,8 @@
       "names": {
         "en": "Busra (Syria)",
         "id": "Busra (Suriah)"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/busra.json"
     },
     {
       "id": "cairo",
@@ -61,7 +72,8 @@
       "names": {
         "en": "Cairo, Egypt",
         "id": "Kairo, Mesir"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/cairo.json"
     },
     {
       "id": "delhi",
@@ -70,7 +82,8 @@
       "names": {
         "en": "Delhi, India",
         "id": "Delhi, India"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/delhi.json"
     },
     {
       "id": "granada",
@@ -79,7 +92,8 @@
       "names": {
         "en": "Granada, Spain",
         "id": "Granada, Spanyol"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/granada.json"
     },
     {
       "id": "guiana-space-centre",
@@ -88,7 +102,8 @@
       "names": {
         "en": "Guiana Space Centre, Kourou",
         "id": "Pusat Antariksa Guyana, Kourou"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/guiana-space-centre.json"
     },
     {
       "id": "jabal-al-nur",
@@ -97,7 +112,8 @@
       "names": {
         "en": "Jabal al-Nur (Cave Hira), Mecca",
         "id": "Jabal al-Nur (Gua Hira), Makkah"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/jabal-al-nur.json"
     },
     {
       "id": "jerusalem",
@@ -106,7 +122,8 @@
       "names": {
         "en": "Jerusalem",
         "id": "Yerusalem"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/jerusalem.json"
     },
     {
       "id": "kennedy-space-center",
@@ -115,7 +132,8 @@
       "names": {
         "en": "Kennedy Space Center, Florida (Launch)",
         "id": "Kennedy Space Center, Florida (Peluncuran)"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/kennedy-space-center.json"
     },
     {
       "id": "male",
@@ -124,7 +142,8 @@
       "names": {
         "en": "Malé, Maldives",
         "id": "Malé, Maladewa"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/male.json"
     },
     {
       "id": "mecca",
@@ -133,7 +152,8 @@
       "names": {
         "en": "Mecca",
         "id": "Makkah"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/mecca.json"
     },
     {
       "id": "medina",
@@ -142,7 +162,8 @@
       "names": {
         "en": "Medina (Yathrib)",
         "id": "Madinah (Yatsrib)"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/medina.json"
     },
     {
       "id": "mount-uhud",
@@ -151,7 +172,8 @@
       "names": {
         "en": "Mount Uhud, Medina",
         "id": "Gunung Uhud, Madinah"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/mount-uhud.json"
     },
     {
       "id": "plain-of-arafat",
@@ -160,7 +182,8 @@
       "names": {
         "en": "Plain of Arafat, near Mecca",
         "id": "Padang Arafah, dekat Makkah"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/plain-of-arafat.json"
     },
     {
       "id": "quanzhou",
@@ -169,7 +192,8 @@
       "names": {
         "en": "Quanzhou, China",
         "id": "Quanzhou, Tiongkok"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/quanzhou.json"
     },
     {
       "id": "satish-dhawan-space-centre",
@@ -178,7 +202,8 @@
       "names": {
         "en": "Satish Dhawan Space Centre, Sriharikota, India",
         "id": "Satish Dhawan Space Centre, Sriharikota, India"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/satish-dhawan-space-centre.json"
     },
     {
       "id": "ta-if",
@@ -187,7 +212,8 @@
       "names": {
         "en": "Ta'if",
         "id": "Ta'if"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/ta-if.json"
     },
     {
       "id": "tabuk",
@@ -196,7 +222,8 @@
       "names": {
         "en": "Tabuk",
         "id": "Tabuk"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/tabuk.json"
     },
     {
       "id": "tangier",
@@ -205,7 +232,8 @@
       "names": {
         "en": "Tangier, Morocco",
         "id": "Tangier, Maroko"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/tangier.json"
     },
     {
       "id": "territory-of-banu-sa-d",
@@ -214,7 +242,8 @@
       "names": {
         "en": "Territory of Banu Sa'd (near Ta'if)",
         "id": "Wilayah Bani Sa'd (dekat Ta'if)"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/territory-of-banu-sa-d.json"
     },
     {
       "id": "timbuktu",
@@ -223,7 +252,8 @@
       "names": {
         "en": "Timbuktu, Mali",
         "id": "Timbuktu, Mali"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/timbuktu.json"
     }
   ],
   "sources": [
@@ -233,7 +263,8 @@
       "title": "Abu Ubayd, Kitab al-Amwal",
       "publisher": "Classical legal-historical work",
       "century": "9th c. CE",
-      "url": null
+      "url": null,
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/abu-ubayd-amwal.json"
     },
     {
       "id": "al-tabari-tarikh",
@@ -241,7 +272,8 @@
       "title": "al-Tabari, Tarikh al-Rusul wa'l-Muluk",
       "publisher": "The History of al-Tabari, SUNY Press (Book)",
       "century": "9th–10th c. CE",
-      "url": null
+      "url": null,
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/al-tabari-tarikh.json"
     },
     {
       "id": "ibn-battuta-rihla",
@@ -249,7 +281,8 @@
       "title": "Ibn Battuta & Ibn Juzayy, Tuhfat al-Nuzzar (The Rihla)",
       "publisher": "Marinid court compilation / Hakluyt Society",
       "century": "14th c. CE",
-      "url": null
+      "url": null,
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-battuta-rihla.json"
     },
     {
       "id": "ibn-ishaq-sirah",
@@ -257,7 +290,8 @@
       "title": "Ibn Ishaq / Ibn Hisham, al-Sirah al-Nabawiyyah",
       "publisher": "trans. A. Guillaume, Oxford University Press (Book)",
       "century": "8th–9th c. CE",
-      "url": "https://archive.org/details/TheLifeOfMohammedGuillaume"
+      "url": "https://archive.org/details/TheLifeOfMohammedGuillaume",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json"
     },
     {
       "id": "ibn-sad-tabaqat",
@@ -265,7 +299,8 @@
       "title": "Ibn Sa'd, Kitab al-Tabaqat al-Kabir",
       "publisher": "Classical manuscript tradition",
       "century": "9th c. CE",
-      "url": null
+      "url": null,
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-sad-tabaqat.json"
     },
     {
       "id": "international-space-station-assembly-tim",
@@ -273,7 +308,8 @@
       "title": "International Space Station Assembly Timeline",
       "publisher": "NASA / Partner Agencies",
       "century": "20th–21st c.",
-      "url": "https://www.nasa.gov/international-space-station/"
+      "url": "https://www.nasa.gov/international-space-station/",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/international-space-station-assembly-tim.json"
     },
     {
       "id": "isro-archives",
@@ -281,7 +317,8 @@
       "title": "ISRO Mission Documentation Portal",
       "publisher": "Indian Space Research Organisation",
       "century": "21st c.",
-      "url": "https://www.isro.gov.in/Chandrayaan3.html"
+      "url": "https://www.isro.gov.in/Chandrayaan3.html",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/isro-archives.json"
     },
     {
       "id": "jami-tirmidhi",
@@ -289,7 +326,8 @@
       "title": "Jami' al-Tirmidhi",
       "publisher": "Classical hadith collection (Sunnah.com)",
       "century": "9th c. CE",
-      "url": "https://sunnah.com/tirmidhi"
+      "url": "https://sunnah.com/tirmidhi",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/jami-tirmidhi.json"
     },
     {
       "id": "martin-lings-muhammad",
@@ -297,7 +335,8 @@
       "title": "Martin Lings, Muhammad: His Life Based on the Earliest Sources",
       "publisher": "Islamic Texts Society / Inner Traditions",
       "century": "20th c. CE",
-      "url": null
+      "url": null,
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/martin-lings-muhammad.json"
     },
     {
       "id": "musnad-ahmad",
@@ -305,7 +344,8 @@
       "title": "Musnad Ahmad ibn Hanbal",
       "publisher": "Classical hadith compilation (Sunnah.com)",
       "century": "9th c. CE",
-      "url": "https://sunnah.com/ahmad"
+      "url": "https://sunnah.com/ahmad",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/musnad-ahmad.json"
     },
     {
       "id": "nasa-archives",
@@ -313,7 +353,8 @@
       "title": "NASA / International Space Agency Historical Archives",
       "publisher": "NASA / ESA / CSA",
       "century": "20th–21st c.",
-      "url": "https://www.nasa.gov/history/"
+      "url": "https://www.nasa.gov/history/",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/nasa-archives.json"
     },
     {
       "id": "quran",
@@ -321,7 +362,8 @@
       "title": "The Noble Qur'an",
       "publisher": "Primary scriptural text (Quran.com)",
       "century": "7th c. CE",
-      "url": "https://quran.com"
+      "url": "https://quran.com",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/quran.json"
     },
     {
       "id": "ross-dunn-ibn-battuta",
@@ -329,7 +371,8 @@
       "title": "Ross E. Dunn, The Adventures of Ibn Battuta",
       "publisher": "University of California Press",
       "century": "20th–21st c. CE",
-      "url": "https://www.ucpress.edu/book/9780520272927/the-adventures-of-ibn-battuta"
+      "url": "https://www.ucpress.edu/book/9780520272927/the-adventures-of-ibn-battuta",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ross-dunn-ibn-battuta.json"
     },
     {
       "id": "sahih-bukhari",
@@ -337,7 +380,8 @@
       "title": "Sahih al-Bukhari",
       "publisher": "Canonical Sunni hadith collection (Sunnah.com)",
       "century": "9th c. CE",
-      "url": "https://sunnah.com/bukhari"
+      "url": "https://sunnah.com/bukhari",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json"
     }
   ],
   "people": [
@@ -351,7 +395,8 @@
       "lifespan": {
         "en": "c. 497–578 CE (approximate)",
         "id": "sek. 497–578 M (perkiraan)"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/abd-al-muttalib.json"
     },
     {
       "id": "abu-bakr",
@@ -363,7 +408,8 @@
       "lifespan": {
         "en": "c. 573–634 CE",
         "id": "sek. 573–634 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/abu-bakr.json"
     },
     {
       "id": "abu-jahl",
@@ -375,7 +421,8 @@
       "lifespan": {
         "en": "d. 624 CE",
         "id": "wafat 624 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/abu-jahl.json"
     },
     {
       "id": "abu-lahab",
@@ -387,7 +434,8 @@
       "lifespan": {
         "en": "d. c. 624 CE",
         "id": "wafat sek. 624 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/abu-lahab.json"
     },
     {
       "id": "abu-sufyan",
@@ -399,7 +447,8 @@
       "lifespan": {
         "en": "c. 565–653 CE",
         "id": "sek. 565–653 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/abu-sufyan.json"
     },
     {
       "id": "abu-talib",
@@ -411,7 +460,8 @@
       "lifespan": {
         "en": "c. 535–619 CE (approximate)",
         "id": "sek. 535–619 M (perkiraan)"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/abu-talib.json"
     },
     {
       "id": "aishah-bint-abi-bakr",
@@ -423,7 +473,8 @@
       "lifespan": {
         "en": "c. 613–678 CE (approximate)",
         "id": "sek. 613–678 M (perkiraan)"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/aishah-bint-abi-bakr.json"
     },
     {
       "id": "al-najashi-negus",
@@ -435,7 +486,8 @@
       "lifespan": {
         "en": "Early 7th c. CE (Ashamah ibn Abjar in tradition)",
         "id": "Awal abad ke-7 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/al-najashi-negus.json"
     },
     {
       "id": "al-nasir-muhammad",
@@ -447,7 +499,8 @@
       "lifespan": {
         "en": "1285–1341 CE",
         "id": "1285–1341 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/al-nasir-muhammad.json"
     },
     {
       "id": "ali-ibn-abi-talib",
@@ -459,7 +512,8 @@
       "lifespan": {
         "en": "c. 600–661 CE",
         "id": "sek. 600–661 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/ali-ibn-abi-talib.json"
     },
     {
       "id": "aminah-bint-wahb",
@@ -471,7 +525,8 @@
       "lifespan": {
         "en": "d. c. 576 CE (approximate)",
         "id": "wafat sek. 576 M (perkiraan)"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/aminah-bint-wahb.json"
     },
     {
       "id": "ansar-of-yathrib",
@@ -483,7 +538,8 @@
       "lifespan": {
         "en": "7th c. CE",
         "id": "Abad ke-7 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/ansar-of-yathrib.json"
     },
     {
       "id": "bahira",
@@ -495,7 +551,8 @@
       "lifespan": {
         "en": "Late 6th c. CE (contested account)",
         "id": "Akhir abad ke-6 M (diperdebatkan)"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/bahira.json"
     },
     {
       "id": "banu-hashim",
@@ -507,7 +564,8 @@
       "lifespan": {
         "en": "6th–7th c. CE",
         "id": "Abad ke-6–7 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/banu-hashim.json"
     },
     {
       "id": "bilal-ibn-rabah",
@@ -519,7 +577,8 @@
       "lifespan": {
         "en": "c. 580–640 CE",
         "id": "sek. 580–640 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/bilal-ibn-rabah.json"
     },
     {
       "id": "buzz-aldrin",
@@ -531,7 +590,8 @@
       "lifespan": {
         "en": "b. 1930",
         "id": "lahir 1930"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/buzz-aldrin.json"
     },
     {
       "id": "confederate-tribes-al-ahzab",
@@ -543,7 +603,8 @@
       "lifespan": {
         "en": "627 CE",
         "id": "627 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/confederate-tribes-al-ahzab.json"
     },
     {
       "id": "csa",
@@ -555,7 +616,8 @@
       "lifespan": {
         "en": "Founded 1989",
         "id": "Didirikan 1989"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/csa.json"
     },
     {
       "id": "esa",
@@ -567,7 +629,8 @@
       "lifespan": {
         "en": "Founded 1975",
         "id": "Didirikan 1975"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/esa.json"
     },
     {
       "id": "fatimah-bint-muhammad",
@@ -579,7 +642,8 @@
       "lifespan": {
         "en": "c. 605–632 CE (approximate)",
         "id": "sek. 605–632 M (perkiraan)"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/fatimah-bint-muhammad.json"
     },
     {
       "id": "halimah-al-sa-diyyah",
@@ -591,7 +655,8 @@
       "lifespan": {
         "en": "6th–7th c. CE",
         "id": "Abad ke-6–7 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/halimah-al-sa-diyyah.json"
     },
     {
       "id": "hamzah-ibn-abd-al-muttalib",
@@ -603,7 +668,8 @@
       "lifespan": {
         "en": "c. 568–625 CE (approximate)",
         "id": "sek. 568–625 M (perkiraan)"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/hamzah-ibn-abd-al-muttalib.json"
     },
     {
       "id": "ibn-battuta",
@@ -615,7 +681,8 @@
       "lifespan": {
         "en": "1304–c. 1369 CE",
         "id": "1304–sek. 1369 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/ibn-battuta.json"
     },
     {
       "id": "ibn-juzayy",
@@ -627,7 +694,8 @@
       "lifespan": {
         "en": "1321–1357 CE",
         "id": "1321–1357 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/ibn-juzayy.json"
     },
     {
       "id": "isro",
@@ -639,7 +707,8 @@
       "lifespan": {
         "en": "Founded 1969",
         "id": "Didirikan 1969"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/isro.json"
     },
     {
       "id": "ja-far-ibn-abi-talib",
@@ -651,7 +720,8 @@
       "lifespan": {
         "en": "c. 589–629 CE",
         "id": "sek. 589–629 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/ja-far-ibn-abi-talib.json"
     },
     {
       "id": "jaxa",
@@ -663,7 +733,8 @@
       "lifespan": {
         "en": "Founded 2003 (predecessors 1969)",
         "id": "Didirikan 2003"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/jaxa.json"
     },
     {
       "id": "khadijah-bint-khuwaylid",
@@ -675,7 +746,8 @@
       "lifespan": {
         "en": "c. 555–619 CE (approximate)",
         "id": "sek. 555–619 M (perkiraan)"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/khadijah-bint-khuwaylid.json"
     },
     {
       "id": "khalid-ibn-al-walid",
@@ -687,7 +759,8 @@
       "lifespan": {
         "en": "c. 585–642 CE",
         "id": "sek. 585–642 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/khalid-ibn-al-walid.json"
     },
     {
       "id": "mansa-sulayman",
@@ -699,7 +772,8 @@
       "lifespan": {
         "en": "r. 1341–1360 CE",
         "id": "memerintah 1341–1360 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/mansa-sulayman.json"
     },
     {
       "id": "medinan-jewish-tribes",
@@ -711,7 +785,8 @@
       "lifespan": {
         "en": "7th c. CE",
         "id": "Abad ke-7 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/medinan-jewish-tribes.json"
     },
     {
       "id": "michael-collins",
@@ -723,7 +798,8 @@
       "lifespan": {
         "en": "1930–2021",
         "id": "1930–2021"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/michael-collins.json"
     },
     {
       "id": "muhajirun",
@@ -735,7 +811,8 @@
       "lifespan": {
         "en": "7th c. CE",
         "id": "Abad ke-7 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/muhajirun.json"
     },
     {
       "id": "muhammad-bin-tughluq",
@@ -747,7 +824,8 @@
       "lifespan": {
         "en": "c. 1290–1351 CE",
         "id": "sek. 1290–1351 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/muhammad-bin-tughluq.json"
     },
     {
       "id": "muhammad-pbuh",
@@ -759,7 +837,8 @@
       "lifespan": {
         "en": "c. 570–632 CE",
         "id": "sek. 570–632 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/muhammad-pbuh.json"
     },
     {
       "id": "nasa",
@@ -771,7 +850,8 @@
       "lifespan": {
         "en": "Founded 1958",
         "id": "Didirikan 1958"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/nasa.json"
     },
     {
       "id": "neil-armstrong",
@@ -783,7 +863,8 @@
       "lifespan": {
         "en": "1930–2012",
         "id": "1930–2012"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/neil-armstrong.json"
     },
     {
       "id": "quraysh-clans",
@@ -795,7 +876,8 @@
       "lifespan": {
         "en": "6th–7th c. CE",
         "id": "Abad ke-6–7 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/quraysh-clans.json"
     },
     {
       "id": "roscosmos",
@@ -807,7 +889,8 @@
       "lifespan": {
         "en": "Founded 1992",
         "id": "Didirikan 1992"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/roscosmos.json"
     },
     {
       "id": "ruqayyah-bint-muhammad",
@@ -819,7 +902,8 @@
       "lifespan": {
         "en": "c. 601–624 CE (approximate)",
         "id": "sek. 601–624 M (perkiraan)"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/ruqayyah-bint-muhammad.json"
     },
     {
       "id": "s-somanath",
@@ -831,7 +915,8 @@
       "lifespan": {
         "en": "b. 1963",
         "id": "lahir 1963"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/s-somanath.json"
     },
     {
       "id": "salman-al-farisi",
@@ -843,7 +928,8 @@
       "lifespan": {
         "en": "d. c. 656 CE",
         "id": "wafat sek. 656 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/salman-al-farisi.json"
     },
     {
       "id": "sergei-korolev",
@@ -855,7 +941,8 @@
       "lifespan": {
         "en": "1907–1966",
         "id": "1907–1966"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/sergei-korolev.json"
     },
     {
       "id": "soviet-space-program",
@@ -867,7 +954,8 @@
       "lifespan": {
         "en": "1955–1991",
         "id": "1955–1991"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/soviet-space-program.json"
     },
     {
       "id": "suhayl-ibn-amr",
@@ -879,7 +967,8 @@
       "lifespan": {
         "en": "d. c. 639 CE",
         "id": "wafat sek. 639 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/suhayl-ibn-amr.json"
     },
     {
       "id": "sultana-khadijah-of-maldives",
@@ -891,7 +980,8 @@
       "lifespan": {
         "en": "r. 1347–1380 CE (Rehendi Khadijah)",
         "id": "memerintah abad ke-14 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/sultana-khadijah-of-maldives.json"
     },
     {
       "id": "umar-ibn-al-khattab",
@@ -903,7 +993,8 @@
       "lifespan": {
         "en": "c. 584–644 CE",
         "id": "sek. 584–644 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/umar-ibn-al-khattab.json"
     },
     {
       "id": "umm-ayman",
@@ -915,7 +1006,8 @@
       "lifespan": {
         "en": "d. c. 645 CE (approximate)",
         "id": "wafat sek. 645 M (perkiraan)"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/umm-ayman.json"
     },
     {
       "id": "uthman-ibn-affan",
@@ -927,7 +1019,8 @@
       "lifespan": {
         "en": "c. 576–656 CE",
         "id": "sek. 576–656 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/uthman-ibn-affan.json"
     },
     {
       "id": "waraqah-ibn-nawfal",
@@ -939,7 +1032,8 @@
       "lifespan": {
         "en": "d. c. 610–611 CE (approximate)",
         "id": "wafat sek. 610–611 M (perkiraan)"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/waraqah-ibn-nawfal.json"
     },
     {
       "id": "yuri-gagarin",
@@ -951,7 +1045,8 @@
       "lifespan": {
         "en": "1934–1968",
         "id": "1934–1968"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/yuri-gagarin.json"
     },
     {
       "id": "zayd-ibn-harithah",
@@ -963,7 +1058,8 @@
       "lifespan": {
         "en": "c. 581–629 CE",
         "id": "sek. 581–629 M"
-      }
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/zayd-ibn-harithah.json"
     }
   ]
 }

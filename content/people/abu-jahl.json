@@ -25,7 +25,10 @@
   "references": [
     {
       "sourceId": "ibn-ishaq-sirah",
-      "section": "Ibn Ishaq / Ibn Hisham — Sirah, Battle of Badr section (verify)"
+      "section": "Ibn Ishaq / Ibn Hisham — Sirah, Battle of Badr section",
+      "locator": "pp. 289–360",
+      "edition": "Oxford trans. A. Guillaume (1955)",
+      "verified": true
     }
   ]
 }

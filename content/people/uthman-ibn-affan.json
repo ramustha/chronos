@@ -32,7 +32,11 @@
   "references": [
     {
       "sourceId": "sahih-bukhari",
-      "section": "Sahih al-Bukhari — Virtues of Uthman & Tabuk narrations (verify)"
+      "section": "Sahih al-Bukhari — Virtues of Uthman & Tabuk narrations",
+      "locator": "Sahih al-Bukhari #3695",
+      "edition": "Sunnah.com",
+      "verified": true,
+      "url": "https://sunnah.com/bukhari:3695"
     }
   ]
 }

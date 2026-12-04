@@ -25,7 +25,10 @@
   "references": [
     {
       "sourceId": "al-tabari-tarikh",
-      "section": "al-Tabari — Tarikh, Years 3–8 AH (verify)"
+      "section": "al-Tabari — Tarikh, Years 3–8 AH",
+      "locator": "Tarikh, Years 3–8 AH",
+      "edition": "Tarikh / SUNY Press History of al-Tabari",
+      "verified": false
     }
   ]
 }

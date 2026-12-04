@@ -28,14 +28,21 @@
   "sources": [
     {
       "sourceId": "quran",
-      "section": "Qur'an, Surah al-Fath (The Victory; associated with Hudaybiyyah; verify)",
-      "url": "https://quran.com/48",
-      "reliabilityNote": "References the Pledge under the Tree (Bay'at al-Ridwan) and the clear victory."
+      "section": "Qur'an, Surah al-Fath (The Victory; associated with Hudaybiyyah)",
+      "url": "https://quran.com/48/1",
+      "reliabilityNote": "References the Pledge under the Tree (Bay'at al-Ridwan) and the clear victory.",
+      "locator": "QS 48:1–29",
+      "edition": "Quran.com",
+      "verified": true
     },
     {
       "sourceId": "sahih-bukhari",
-      "section": "Sahih al-Bukhari — Book of Conditions (al-Shurut), Hudaybiyyah treaty (verify)",
-      "reliabilityNote": "Long canonical narration preserving treaty clauses."
+      "section": "Sahih al-Bukhari — Book of Conditions (al-Shurut), Hudaybiyyah treaty",
+      "reliabilityNote": "Long canonical narration preserving treaty clauses.",
+      "locator": "Sahih al-Bukhari #2731–2732",
+      "edition": "Sunnah.com",
+      "verified": true,
+      "url": "https://sunnah.com/bukhari:2731"
     }
   ],
   "storyFiles": {

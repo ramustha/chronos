@@ -46,11 +46,18 @@
   "references": [
     {
       "sourceId": "ibn-sad-tabaqat",
-      "section": "Ibn Sa'd — Kitab al-Tabaqat al-Kabir (Women's Volume; verify)"
+      "section": "Ibn Sa'd — Kitab al-Tabaqat al-Kabir (Women's Volume)",
+      "locator": "Kitab al-Tabaqat al-Kabir (Women's Volume)",
+      "edition": "Kitab al-Tabaqat al-Kabir (classical edition)",
+      "verified": false
     },
     {
       "sourceId": "sahih-bukhari",
-      "section": "Sahih al-Bukhari — Book of Virtues of the Companions (verify)"
+      "section": "Sahih al-Bukhari — Book of Virtues of the Companions",
+      "locator": "Sahih al-Bukhari #3816",
+      "edition": "Sunnah.com",
+      "verified": true,
+      "url": "https://sunnah.com/bukhari:3816"
     }
   ]
 }

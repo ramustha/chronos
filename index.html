@@ -34,10 +34,6 @@
       </nav>
 
       <div class="top-bar-right">
-        <button id="studio-btn" class="bar-btn bar-btn-accent" type="button" title="Create or edit events, people, and sources for GitHub PR">
-          <span aria-hidden="true">+</span>
-          <span data-i18n="btnStudio">Studio</span>
-        </button>
         <button id="guide-btn" class="bar-btn" type="button" title="How to use this app">
           <span aria-hidden="true">?</span>
           <span data-i18n="btnGuide">Guide</span>
@@ -77,7 +73,7 @@
             <div class="hero-meta-row">
               <span id="topic-category" class="category-tag"></span>
               <span id="era-badge" class="era-tag"></span>
-              <button id="edit-topic-btn" class="edit-icon-btn" type="button" title="Edit topic info" aria-label="Edit topic info"></button>
+              <a id="edit-topic-btn" class="edit-icon-btn" href="#" target="_blank" rel="noopener noreferrer" title="Edit topic on GitHub" aria-label="Edit topic on GitHub"></a>
             </div>
             <h1 id="topic-title" class="hero-title"></h1>
             <p id="topic-subtitle" class="hero-subtitle"></p>
@@ -124,22 +120,38 @@
         <div id="map2d-container" class="map-canvas"></div>
         <div id="map-loading" class="map-loading" role="status" data-i18n="loading">Loading interactive map…</div>
 
-        <!-- Clean Minimal Corner Map Controls -->
+        <!-- Clean Minimal Corner Map Icon Controls -->
         <div class="map-corner-controls">
-          <button id="route-toggle-btn" class="map-chip-btn" type="button" title="Toggle between focused step route and full journey">
-            <span id="route-toggle-label">Focused route</span>
+          <button id="route-toggle-btn" class="map-icon-btn is-active" type="button" title="Semua rute / Rute fokus" aria-label="Semua rute" aria-pressed="true">
+            <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="6" cy="19" r="3"></circle>
+              <circle cx="18" cy="5" r="3"></circle>
+              <path d="M9 19h5.5a3.5 3.5 0 0 0 0-7h-5a3.5 3.5 0 0 1 0-7H15"></path>
+            </svg>
           </button>
-          <button id="map-style-btn" class="map-chip-btn" type="button" title="Toggle detailed map tiles or offline Atlas">
-            <span id="map-style-label">Atlas</span>
+          <button id="map-style-btn" class="map-icon-btn" type="button" title="Atlas / Peta detail" aria-label="Atlas" aria-pressed="false">
+            <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon>
+              <line x1="9" y1="3" x2="9" y2="18"></line>
+              <line x1="15" y1="6" x2="15" y2="21"></line>
+            </svg>
           </button>
-          <button id="reset-view-btn" class="map-chip-btn" type="button" data-i18n="btnReset">Fit map</button>
+          <button id="reset-view-btn" class="map-icon-btn" type="button" title="Sesuaikan peta" aria-label="Sesuaikan peta">
+            <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 8V5a2 2 0 0 1 2-2h3"></path>
+              <path d="M16 3h3a2 2 0 0 1 2 2v3"></path>
+              <path d="M21 16v3a2 2 0 0 1-2 2h-3"></path>
+              <path d="M8 21H5a2 2 0 0 1-2-2v-3"></path>
+              <circle cx="12" cy="12" r="2"></circle>
+            </svg>
+          </button>
         </div>
 
         <!-- Calm Bottom Map Caption & Key -->
         <div class="map-caption-bar">
           <div class="map-place-wrap">
             <div id="map-active-place" class="map-active-place"></div>
-            <button id="edit-active-place-btn" class="edit-icon-btn" type="button" title="Edit this place" aria-label="Edit this place"></button>
+            <a id="edit-active-place-btn" class="edit-icon-btn" href="#" target="_blank" rel="noopener noreferrer" title="Edit place on GitHub" aria-label="Edit place on GitHub"></a>
           </div>
           <div class="map-line-key">
             <span class="key-item"><i class="key-swatch key-active"></i><span data-i18n="lineTimeline">Current path</span></span>
@@ -204,7 +216,10 @@
             <h2 id="guide-modal-title" class="modal-title" data-i18n="guideTitle">How to Study with Chronos</h2>
             <p class="modal-subtitle" data-i18n="guideSubtitle"></p>
           </div>
-          <button id="close-guide-btn" class="bar-btn" type="button" data-i18n="btnClose">Close</button>
+          <div class="card-top-right">
+            <button id="replay-tour-btn" class="step-btn step-btn-primary" type="button" data-i18n="replayTourBtn">Start Interactive Tour ▶</button>
+            <button id="close-guide-btn" class="bar-btn" type="button" data-i18n="btnClose">Close</button>
+          </div>
         </div>
 
         <div class="modal-body">
@@ -243,17 +258,28 @@
       </div>
     </div>
 
-    <!-- STUDIO CREATE / EDIT PR BUILDER MODAL -->
-    <div id="studio-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="studio-modal-title">
-      <div class="modal-card modal-card-wide">
+    <!-- PERSON BIOGRAPHY QUICK POPUP MODAL (In-page overlay without leaving current view) -->
+    <div id="person-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="person-modal-title">
+      <div class="modal-card modal-card-person">
         <div class="modal-header">
-          <div>
-            <h2 id="studio-modal-title" class="modal-title" data-i18n="studioTitle">Chronos Content Studio</h2>
-            <p class="modal-subtitle" data-i18n="studioSubtitle"></p>
+          <div class="person-modal-head-left">
+            <div class="person-modal-head-top">
+              <button id="person-modal-back-btn" class="bar-btn hidden" type="button" data-i18n="backBtn">← Back</button>
+              <span id="person-modal-role" class="people-role-badge hidden"></span>
+            </div>
+            <h2 id="person-modal-title" class="modal-title"></h2>
+            <p id="person-modal-meta" class="modal-subtitle"></p>
           </div>
-          <button id="close-studio-btn" class="bar-btn" type="button" data-i18n="btnClose">Close</button>
+          <div class="card-top-right">
+            <a id="edit-person-modal-btn" class="edit-icon-btn" href="#" target="_blank" rel="noopener noreferrer" title="Edit biography on GitHub" aria-label="Edit biography on GitHub"></a>
+            <button id="close-person-modal-btn" class="bar-btn" type="button" data-i18n="btnClose">Close</button>
+          </div>
         </div>
-        <div id="studio-modal-body" class="modal-body"></div>
+        <div id="person-modal-body" class="modal-body"></div>
+        <div class="person-modal-footer">
+          <button id="person-modal-trace-btn" class="step-btn step-btn-primary" type="button" data-i18n="studyOnMapBtn">Trace on Map →</button>
+          <button id="person-modal-full-btn" class="step-btn" type="button" data-i18n="openFullProfileBtn">Full Biography Page ↗</button>
+        </div>
       </div>
     </div>
 

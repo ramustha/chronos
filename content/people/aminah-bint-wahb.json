@@ -39,7 +39,10 @@
   "references": [
     {
       "sourceId": "ibn-sad-tabaqat",
-      "section": "Ibn Sa'd — Tabaqat, Early Life section (verify)"
+      "section": "Ibn Sa'd — Tabaqat, Early Life section",
+      "locator": "Tabaqat, Early Life section",
+      "edition": "Kitab al-Tabaqat al-Kabir (classical edition)",
+      "verified": false
     }
   ]
 }

@@ -25,7 +25,10 @@
   "references": [
     {
       "sourceId": "ibn-battuta-rihla",
-      "section": "Ibn Battuta — The Rihla, Mali chapter"
+      "section": "Ibn Battuta — The Rihla, Mali chapter",
+      "locator": "The Rihla, Mali chapter",
+      "edition": "H.A.R. Gibb (trans.), Hakluyt Society",
+      "verified": false
     }
   ]
 }

@@ -39,11 +39,18 @@
   "references": [
     {
       "sourceId": "sahih-bukhari",
-      "section": "Sahih al-Bukhari — Book of Virtues of the Companions (verify)"
+      "section": "Sahih al-Bukhari — Book of Virtues of the Companions",
+      "locator": "Sahih al-Bukhari #3654",
+      "edition": "Sunnah.com",
+      "verified": true,
+      "url": "https://sunnah.com/bukhari:3654"
     },
     {
       "sourceId": "al-tabari-tarikh",
-      "section": "al-Tabari — Tarikh, Year 11 AH section (verify)"
+      "section": "al-Tabari — Tarikh, Year 11 AH section",
+      "locator": "Tarikh, Year 11 AH section",
+      "edition": "Tarikh / SUNY Press History of al-Tabari",
+      "verified": false
     }
   ]
 }

@@ -1,5 +1,7 @@
 {
   "id": "spaceflight-milestones",
+  "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/spaceflight-milestones/topic.json",
+  "contributeUrl": "https://github.com/ramustha/chronos/tree/feat/initial-chronos/content/topics/spaceflight-milestones",
   "title": "Milestones of Space Exploration",
   "subtitle": "From the first artificial satellite to lunar south-pole landings",
   "category": "Modern Science & History",
@@ -49,6 +51,12 @@
     {
       "id": "spu",
       "sourceFile": "01-spu.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/spaceflight-milestones/events/01-spu.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/baikonur-cosmodrome.json",
+      "storyEditUrls": {
+        "en": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/spaceflight-milestones/events/01-spu.en.md",
+        "id": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/spaceflight-milestones/events/01-spu.id.md"
+      },
       "year": 1957,
       "placeId": "baikonur-cosmodrome",
       "peopleIds": [
@@ -71,8 +79,12 @@
       "sources": [
         {
           "sourceId": "nasa-archives",
+          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/nasa-archives.json",
           "kind": "Official archive",
           "name": "NASA History — Sputnik and the Dawn of the Space Age",
+          "locator": "Sputnik and the Dawn of the Space Age",
+          "edition": "Official Agency Archive",
+          "verified": true,
           "url": "https://www.nasa.gov/history/sputnik/",
           "publisher": "NASA / ESA / CSA",
           "century": "20th–21st c.",
@@ -87,6 +99,12 @@
     {
       "id": "vos",
       "sourceFile": "02-vos.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/spaceflight-milestones/events/02-vos.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/baikonur-cosmodrome.json",
+      "storyEditUrls": {
+        "en": null,
+        "id": null
+      },
       "year": 1961,
       "placeId": "baikonur-cosmodrome",
       "peopleIds": [
@@ -111,8 +129,12 @@
       "sources": [
         {
           "sourceId": "nasa-archives",
+          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/nasa-archives.json",
           "kind": "Official archive",
           "name": "ESA / NASA Historical Record of Vostok 1",
+          "locator": "ESA / NASA Historical Record of Vostok 1",
+          "edition": "Official Agency Archive",
+          "verified": true,
           "url": "https://www.nasa.gov/mission/vostok-1/",
           "publisher": "NASA / ESA / CSA",
           "century": "20th–21st c.",
@@ -123,6 +145,12 @@
     {
       "id": "a11",
       "sourceFile": "03-a11.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/spaceflight-milestones/events/03-a11.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/kennedy-space-center.json",
+      "storyEditUrls": {
+        "en": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/spaceflight-milestones/events/03-a11.en.md",
+        "id": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/spaceflight-milestones/events/03-a11.id.md"
+      },
       "year": 1969,
       "placeId": "kennedy-space-center",
       "peopleIds": [
@@ -149,8 +177,12 @@
       "sources": [
         {
           "sourceId": "nasa-archives",
+          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/nasa-archives.json",
           "kind": "Official archive",
           "name": "NASA Apollo 11 Mission Overview",
+          "locator": "NASA Apollo 11 Mission Overview",
+          "edition": "Official Agency Archive",
+          "verified": true,
           "url": "https://www.nasa.gov/mission/apollo-11/",
           "publisher": "NASA / ESA / CSA",
           "century": "20th–21st c.",
@@ -165,6 +197,12 @@
     {
       "id": "iss",
       "sourceFile": "04-iss.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/spaceflight-milestones/events/04-iss.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/baikonur-cosmodrome.json",
+      "storyEditUrls": {
+        "en": null,
+        "id": null
+      },
       "year": 1998,
       "placeId": "baikonur-cosmodrome",
       "peopleIds": [
@@ -193,8 +231,12 @@
       "sources": [
         {
           "sourceId": "international-space-station-assembly-tim",
+          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/international-space-station-assembly-tim.json",
           "kind": "Official archive",
           "name": "International Space Station Assembly Timeline",
+          "locator": "International Space Station Assembly Timeline",
+          "edition": "Official Agency Archive",
+          "verified": true,
           "url": "https://www.nasa.gov/international-space-station/",
           "publisher": "NASA / Partner Agencies",
           "century": "20th–21st c.",
@@ -205,6 +247,12 @@
     {
       "id": "jwt",
       "sourceFile": "05-jwt.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/spaceflight-milestones/events/05-jwt.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/guiana-space-centre.json",
+      "storyEditUrls": {
+        "en": null,
+        "id": null
+      },
       "year": 2021,
       "placeId": "guiana-space-centre",
       "peopleIds": [
@@ -229,8 +277,12 @@
       "sources": [
         {
           "sourceId": "nasa-archives",
+          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/nasa-archives.json",
           "kind": "Official archive",
           "name": "ESA / NASA Webb Launch & Mission Portal",
+          "locator": "ESA / NASA Webb Launch & Mission Portal",
+          "edition": "Official Agency Archive",
+          "verified": true,
           "url": "https://science.nasa.gov/mission/webb/",
           "publisher": "NASA / ESA / CSA",
           "century": "20th–21st c.",
@@ -241,6 +293,12 @@
     {
       "id": "ch3",
       "sourceFile": "06-ch3.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/spaceflight-milestones/events/06-ch3.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/satish-dhawan-space-centre.json",
+      "storyEditUrls": {
+        "en": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/spaceflight-milestones/events/06-ch3.en.md",
+        "id": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/spaceflight-milestones/events/06-ch3.id.md"
+      },
       "year": 2023,
       "placeId": "satish-dhawan-space-centre",
       "peopleIds": [
@@ -263,8 +321,12 @@
       "sources": [
         {
           "sourceId": "nasa-archives",
+          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/nasa-archives.json",
           "kind": "Official archive",
           "name": "ISRO Chandrayaan-3 Mission Documentation",
+          "locator": "ISRO Chandrayaan-3 Mission Documentation",
+          "edition": "Official Agency Archive",
+          "verified": true,
           "url": "https://www.isro.gov.in/Chandrayaan3.html",
           "publisher": "NASA / ESA / CSA",
           "century": "20th–21st c.",
@@ -282,13 +344,18 @@
       "from": "spu",
       "to": "vos",
       "type": "cause",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/spaceflight-milestones/links.json",
       "label": "accelerated human flight",
       "note": null,
       "sources": [
         {
           "sourceId": "nasa-archives",
+          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/nasa-archives.json",
           "kind": "Official archive",
           "name": "NASA History — Space Race & Apollo Chronology",
+          "locator": "Space Race & Apollo Chronology",
+          "edition": "Official Agency Archive",
+          "verified": true,
           "url": "https://www.nasa.gov/history/",
           "publisher": "NASA / ESA / CSA",
           "century": "20th–21st c.",
@@ -300,13 +367,18 @@
       "from": "vos",
       "to": "a11",
       "type": "cause",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/spaceflight-milestones/links.json",
       "label": "sparked lunar race",
       "note": null,
       "sources": [
         {
           "sourceId": "nasa-archives",
+          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/nasa-archives.json",
           "kind": "Official archive",
           "name": "NASA History — Space Race & Apollo Chronology",
+          "locator": "Space Race & Apollo Chronology",
+          "edition": "Official Agency Archive",
+          "verified": true,
           "url": "https://www.nasa.gov/history/",
           "publisher": "NASA / ESA / CSA",
           "century": "20th–21st c.",
@@ -318,6 +390,7 @@
   "people": {
     "Sergei Korolev": {
       "id": "sergei-korolev",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/sergei-korolev.json",
       "role": "Chief Designer, Soviet Space Program",
       "lifespan": "1907–1966",
       "bio": "Ukrainian-born aerospace engineer whose identity was kept a state secret during his lifetime. He led development of the R-7 rocket family that launched Sputnik 1 and Yuri Gagarin's Vostok 1.",
@@ -330,8 +403,12 @@
       "references": [
         {
           "sourceId": "nasa-archives",
+          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/nasa-archives.json",
           "kind": "Official archive",
           "name": "NASA History — Sputnik & Korolev Biography",
+          "locator": "Sputnik & Korolev Biography",
+          "edition": "Official Agency Archive",
+          "verified": true,
           "url": "https://www.nasa.gov/history/sputnik/",
           "publisher": "NASA / ESA / CSA",
           "century": "20th–21st c.",
@@ -341,6 +418,7 @@
     },
     "Soviet Space Program": {
       "id": "soviet-space-program",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/soviet-space-program.json",
       "role": "Pioneering National Space Program (USSR)",
       "lifespan": "1955–1991",
       "bio": "Achieved humanity's first artificial satellite (Sputnik 1), first human orbital flight (Vostok 1), first spacewalk, and first space station program.",
@@ -357,8 +435,12 @@
       "references": [
         {
           "sourceId": "nasa-archives",
+          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/nasa-archives.json",
           "kind": "Official archive",
           "name": "NASA History — Sputnik Overview",
+          "locator": "Sputnik Overview",
+          "edition": "Official Agency Archive",
+          "verified": true,
           "url": "https://www.nasa.gov/history/sputnik/",
           "publisher": "NASA / ESA / CSA",
           "century": "20th–21st c.",
@@ -368,6 +450,7 @@
     },
     "Yuri Gagarin": {
       "id": "yuri-gagarin",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/yuri-gagarin.json",
       "role": "First Human in Space",
       "lifespan": "1934–1968",
       "bio": "Soviet Air Force pilot selected from thousands of candidates to fly Vostok 1 on 12 April 1961, completing one orbit of Earth and becoming an international symbol of human spaceflight.",
@@ -380,8 +463,12 @@
       "references": [
         {
           "sourceId": "nasa-archives",
+          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/nasa-archives.json",
           "kind": "Official archive",
           "name": "NASA / ESA Vostok 1 Historical Record",
+          "locator": "NASA / ESA Vostok 1 Historical Record",
+          "edition": "Official Agency Archive",
+          "verified": true,
           "url": "https://www.nasa.gov/mission/vostok-1/",
           "publisher": "NASA / ESA / CSA",
           "century": "20th–21st c.",
@@ -391,6 +478,7 @@
     },
     "Neil Armstrong": {
       "id": "neil-armstrong",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/neil-armstrong.json",
       "role": "Commander of Apollo 11",
       "lifespan": "1930–2012",
       "bio": "Naval aviator, X-15 test pilot, and NASA astronaut who commanded Apollo 11 and became the first person to walk on the Moon on 20 July 1969.",
@@ -407,8 +495,12 @@
       "references": [
         {
           "sourceId": "nasa-archives",
+          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/nasa-archives.json",
           "kind": "Official archive",
           "name": "NASA Apollo 11 Mission Overview",
+          "locator": "NASA Apollo 11 Mission Overview",
+          "edition": "Official Agency Archive",
+          "verified": true,
           "url": "https://www.nasa.gov/mission/apollo-11/",
           "publisher": "NASA / ESA / CSA",
           "century": "20th–21st c.",
@@ -418,6 +510,7 @@
     },
     "Buzz Aldrin": {
       "id": "buzz-aldrin",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/buzz-aldrin.json",
       "role": "Apollo 11 Lunar Module Pilot",
       "lifespan": "b. 1930",
       "bio": "MIT-trained orbital rendezvous specialist and NASA astronaut who landed aboard Eagle with Neil Armstrong and became the second person to walk on the Moon.",
@@ -434,8 +527,12 @@
       "references": [
         {
           "sourceId": "nasa-archives",
+          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/nasa-archives.json",
           "kind": "Official archive",
           "name": "NASA Apollo 11 Mission Overview",
+          "locator": "NASA Apollo 11 Mission Overview",
+          "edition": "Official Agency Archive",
+          "verified": true,
           "url": "https://www.nasa.gov/mission/apollo-11/",
           "publisher": "NASA / ESA / CSA",
           "century": "20th–21st c.",
@@ -445,6 +542,7 @@
     },
     "Michael Collins": {
       "id": "michael-collins",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/michael-collins.json",
       "role": "Apollo 11 Command Module Pilot",
       "lifespan": "1930–2021",
       "bio": "Piloted Command Module Columbia alone in lunar orbit while Armstrong and Aldrin descended to the surface, executing the critical rendezvous for their safe return to Earth.",
@@ -461,8 +559,12 @@
       "references": [
         {
           "sourceId": "nasa-archives",
+          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/nasa-archives.json",
           "kind": "Official archive",
           "name": "NASA Apollo 11 Mission Overview",
+          "locator": "NASA Apollo 11 Mission Overview",
+          "edition": "Official Agency Archive",
+          "verified": true,
           "url": "https://www.nasa.gov/mission/apollo-11/",
           "publisher": "NASA / ESA / CSA",
           "century": "20th–21st c.",
@@ -472,6 +574,7 @@
     },
     "NASA": {
       "id": "nasa",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/nasa.json",
       "role": "U.S. National Aeronautics and Space Administration",
       "lifespan": "Founded 1958",
       "bio": "Independent U.S. civil space agency established after Sputnik 1; led the Apollo lunar landings, International Space Station partnership, and James Webb Space Telescope.",
@@ -488,8 +591,12 @@
       "references": [
         {
           "sourceId": "nasa-archives",
+          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/nasa-archives.json",
           "kind": "Official archive",
           "name": "NASA Official Portal",
+          "locator": "NASA Official Portal",
+          "edition": "Official Agency Archive",
+          "verified": true,
           "url": "https://www.nasa.gov/",
           "publisher": "NASA / ESA / CSA",
           "century": "20th–21st c.",
@@ -499,6 +606,7 @@
     },
     "Roscosmos": {
       "id": "roscosmos",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/roscosmos.json",
       "role": "Russian State Space Corporation",
       "lifespan": "Founded 1992",
       "bio": "Successor to the Soviet human spaceflight infrastructure; launched the Zarya founding module of the International Space Station and operated Soyuz crew transport.",
@@ -511,8 +619,12 @@
       "references": [
         {
           "sourceId": "nasa-archives",
+          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/nasa-archives.json",
           "kind": "Official archive",
           "name": "ISS Assembly Timeline",
+          "locator": "ISS Assembly Timeline",
+          "edition": "Official Agency Archive",
+          "verified": true,
           "url": "https://www.nasa.gov/international-space-station/",
           "publisher": "NASA / ESA / CSA",
           "century": "20th–21st c.",
@@ -522,6 +634,7 @@
     },
     "ESA": {
       "id": "esa",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/esa.json",
       "role": "European Space Agency",
       "lifespan": "Founded 1975",
       "bio": "Intergovernmental space agency of European member states; ISS partner and provider of the Ariane 5 rocket and instruments for the James Webb Space Telescope.",
@@ -534,8 +647,12 @@
       "references": [
         {
           "sourceId": "nasa-archives",
+          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/nasa-archives.json",
           "kind": "Official archive",
           "name": "ESA / NASA Webb Portal",
+          "locator": "ESA / NASA Webb Portal",
+          "edition": "Official Agency Archive",
+          "verified": true,
           "url": "https://science.nasa.gov/mission/webb/",
           "publisher": "NASA / ESA / CSA",
           "century": "20th–21st c.",
@@ -545,6 +662,7 @@
     },
     "JAXA": {
       "id": "jaxa",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/jaxa.json",
       "role": "Japan Aerospace Exploration Agency",
       "lifespan": "Founded 2003 (predecessors 1969)",
       "bio": "Japan's national space agency; operates the Kibo laboratory module on the International Space Station and leads lunar and asteroid sample-return missions.",
@@ -557,8 +675,12 @@
       "references": [
         {
           "sourceId": "nasa-archives",
+          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/nasa-archives.json",
           "kind": "Official archive",
           "name": "ISS International Partners",
+          "locator": "ISS International Partners",
+          "edition": "Official Agency Archive",
+          "verified": true,
           "url": "https://www.nasa.gov/international-space-station/",
           "publisher": "NASA / ESA / CSA",
           "century": "20th–21st c.",
@@ -568,6 +690,7 @@
     },
     "CSA": {
       "id": "csa",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/csa.json",
       "role": "Canadian Space Agency",
       "lifespan": "Founded 1989",
       "bio": "Canada's national space agency; engineered the Canadarm2 robotics on the ISS and key guidance/infrared instruments aboard the James Webb Space Telescope.",
@@ -584,8 +707,12 @@
       "references": [
         {
           "sourceId": "nasa-archives",
+          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/nasa-archives.json",
           "kind": "Official archive",
           "name": "Webb Mission Partners",
+          "locator": "Webb Mission Partners",
+          "edition": "Official Agency Archive",
+          "verified": true,
           "url": "https://science.nasa.gov/mission/webb/",
           "publisher": "NASA / ESA / CSA",
           "century": "20th–21st c.",
@@ -595,6 +722,7 @@
     },
     "ISRO": {
       "id": "isro",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/isro.json",
       "role": "Indian Space Research Organisation",
       "lifespan": "Founded 1969",
       "bio": "India's national space agency, renowned for cost-effective planetary missions including Mars Orbiter Mission and Chandrayaan-3's historic soft landing near the lunar south pole.",
@@ -607,8 +735,12 @@
       "references": [
         {
           "sourceId": "isro-archives",
+          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/isro-archives.json",
           "kind": "Official archive",
           "name": "ISRO Chandrayaan-3 Documentation",
+          "locator": "ISRO Chandrayaan-3 Documentation",
+          "edition": "Official Agency Archive",
+          "verified": true,
           "url": "https://www.isro.gov.in/Chandrayaan3.html",
           "publisher": "Indian Space Research Organisation",
           "century": "21st c.",
@@ -618,6 +750,7 @@
     },
     "S. Somanath": {
       "id": "s-somanath",
+      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/s-somanath.json",
       "role": "Aerospace Engineer & ISRO Chairman (2022–2025)",
       "lifespan": "b. 1963",
       "bio": "Launch-vehicle specialist who led ISRO through the redesign and historic lunar south-pole region touchdown of Chandrayaan-3 in August 2023.",
@@ -630,8 +763,12 @@
       "references": [
         {
           "sourceId": "isro-archives",
+          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/isro-archives.json",
           "kind": "Official archive",
           "name": "ISRO Chandrayaan-3 Documentation",
+          "locator": "ISRO Chandrayaan-3 Documentation",
+          "edition": "Official Agency Archive",
+          "verified": true,
           "url": "https://www.isro.gov.in/Chandrayaan3.html",
           "publisher": "Indian Space Research Organisation",
           "century": "21st c.",

@@ -26,7 +26,10 @@
     {
       "sourceId": "ibn-battuta-rihla",
       "section": "Ibn Battuta & Ibn Juzayy, Tuhfat al-Nuzzar (The Rihla) — Opening chapter",
-      "reliabilityNote": "Primary dictated travel narrative."
+      "reliabilityNote": "Primary dictated travel narrative.",
+      "locator": "Opening chapter",
+      "edition": "H.A.R. Gibb (trans.), Hakluyt Society",
+      "verified": false
     }
   ],
   "storyFiles": {

@@ -39,7 +39,10 @@
   "references": [
     {
       "sourceId": "ibn-sad-tabaqat",
-      "section": "Ibn Sa'd — Tabaqat, Women's Volume (verify)"
+      "section": "Ibn Sa'd — Tabaqat, Women's Volume",
+      "locator": "Tabaqat, Women's Volume",
+      "edition": "Kitab al-Tabaqat al-Kabir (classical edition)",
+      "verified": false
     }
   ]
 }

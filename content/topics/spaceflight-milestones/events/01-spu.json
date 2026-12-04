@@ -28,7 +28,10 @@
       "sourceId": "nasa-archives",
       "section": "NASA History — Sputnik and the Dawn of the Space Age",
       "url": "https://www.nasa.gov/history/sputnik/",
-      "reliabilityNote": "Official space-agency historical archive corroborated by worldwide radio tracking."
+      "reliabilityNote": "Official space-agency historical archive corroborated by worldwide radio tracking.",
+      "locator": "Sputnik and the Dawn of the Space Age",
+      "edition": "Official Agency Archive",
+      "verified": true
     }
   ],
   "storyFiles": {

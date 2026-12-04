@@ -38,6 +38,24 @@ function assertLangObj(file, obj, label) {
   if (!obj.id || typeof obj.id !== "string") fail(file, `${label}.id is required`);
 }
 
+function validateSourceRef(file, ref, label) {
+  if (!sources.has(ref.sourceId)) fail(file, `${label} unknown sourceId "${ref.sourceId}"`);
+  if (!ref.section || typeof ref.section !== "string") fail(file, `${label}(${ref.sourceId}) missing section`);
+  if (!ref.locator || typeof ref.locator !== "string" || !ref.locator.trim()) {
+    fail(file, `${label}(${ref.sourceId}) missing locator (verse, hadith #, page, or sectionRef)`);
+  }
+  if (typeof ref.verified !== "boolean") {
+    fail(file, `${label}(${ref.sourceId}) missing boolean verified flag`);
+  }
+  if (
+    ref.verified === true &&
+    ["quran", "sahih-bukhari", "jami-tirmidhi"].includes(ref.sourceId) &&
+    !/\d/.test(ref.locator || "")
+  ) {
+    fail(file, `${label}(${ref.sourceId}) marked verified=true but locator "${ref.locator}" has no verse/hadith number`);
+  }
+}
+
 // 1. Validate Places
 const places = new Map();
 for (const file of listJson(path.join(contentDir, "places"))) {
@@ -88,10 +106,7 @@ for (const { file, data: p } of people.values()) {
     assertLangObj(file, rel.relation, `relation(${rel.personId})`);
   }
   for (const ref of p.references || []) {
-    if (!sources.has(ref.sourceId)) {
-      fail(file, `reference points to unknown sourceId "${ref.sourceId}"`);
-    }
-    if (!ref.section) fail(file, `reference(${ref.sourceId}) missing section`);
+    validateSourceRef(file, ref, "reference");
   }
 }
 
@@ -174,8 +189,7 @@ for (const topicId of topicIds) {
       fail(evFile, "every event must cite at least one source");
     } else {
       for (const sRef of ev.sources) {
-        if (!sources.has(sRef.sourceId)) fail(evFile, `unknown sourceId "${sRef.sourceId}"`);
-        if (!sRef.section) fail(evFile, `source(${sRef.sourceId}) missing section`);
+        validateSourceRef(evFile, sRef, "source");
       }
     }
   }
@@ -190,7 +204,7 @@ for (const topicId of topicIds) {
         if (!eventIds.has(l.to)) fail(linksFile, `link.to "${l.to}" not found in events`);
         assertLangObj(linksFile, l.label, `link(${l.from}->${l.to}).label`);
         for (const sRef of l.sources || []) {
-          if (!sources.has(sRef.sourceId)) fail(linksFile, `link source unknown sourceId "${sRef.sourceId}"`);
+          validateSourceRef(linksFile, sRef, "link source");
         }
       }
     }

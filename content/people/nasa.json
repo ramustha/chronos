@@ -33,7 +33,10 @@
     {
       "sourceId": "nasa-archives",
       "section": "NASA Official Portal",
-      "url": "https://www.nasa.gov/"
+      "url": "https://www.nasa.gov/",
+      "locator": "NASA Official Portal",
+      "edition": "Official Agency Archive",
+      "verified": true
     }
   ]
 }

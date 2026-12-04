@@ -27,7 +27,10 @@
     {
       "sourceId": "ibn-battuta-rihla",
       "section": "Ibn Battuta, The Rihla — Maldives section",
-      "reliabilityNote": "Detailed firsthand geographical and social observations."
+      "reliabilityNote": "Detailed firsthand geographical and social observations.",
+      "locator": "Maldives section",
+      "edition": "H.A.R. Gibb (trans.), Hakluyt Society",
+      "verified": false
     }
   ]
 }

@@ -32,7 +32,11 @@
   "references": [
     {
       "sourceId": "sahih-bukhari",
-      "section": "Sahih al-Bukhari — Book of Virtues of the Ansar (verify)"
+      "section": "Sahih al-Bukhari — Book of Virtues of the Ansar",
+      "locator": "Sahih al-Bukhari #3783",
+      "edition": "Sunnah.com",
+      "verified": true,
+      "url": "https://sunnah.com/bukhari:3783"
     }
   ]
 }

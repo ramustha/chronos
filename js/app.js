@@ -3,7 +3,7 @@ import {
   createStarterTemplate
 } from "./schema-normalizer.js";
 import { Map2DView } from "./map-2d-view.js";
-import { StudioController } from "./studio.js";
+import { GuidedTour } from "./tour.js";
 import {
   t,
   formatYearLocalized,
@@ -26,6 +26,8 @@ const state = {
   returnTab: "story",
   detailEventId: null,
   profilePersonName: null,
+  popupPersonName: null,
+  popupPersonStack: [],
   peopleSearchQuery: "",
   theme: "dark",
   mapStyle: "satellite",
@@ -42,7 +44,7 @@ const state = {
 
 const els = {};
 let map2DView = null;
-let studioCtrl = null;
+let guidedTour = null;
 let scrollObserver = null;
 let suppressScrollSyncUntil = 0;
 let toastTimer = null;
@@ -54,10 +56,13 @@ function $(id) {
 function cacheDom() {
   [
     "topic-select", "tab-story", "tab-timeline", "tab-people",
-    "studio-btn", "studio-modal", "close-studio-btn", "studio-modal-body",
-    "guide-btn", "guide-modal", "close-guide-btn",
+    "person-modal", "person-modal-back-btn", "person-modal-role",
+    "person-modal-title", "person-modal-meta", "edit-person-modal-btn",
+    "close-person-modal-btn", "person-modal-body", "person-modal-trace-btn",
+    "person-modal-full-btn",
+    "guide-btn", "guide-modal", "close-guide-btn", "replay-tour-btn",
     "lang-toggle-btn", "lang-label", "theme-toggle-btn", "theme-label",
-    "map-style-btn", "map-style-label",
+    "map-style-btn",
     "import-json-btn", "import-json-input", "download-template-btn",
     "view-story", "view-timeline", "view-people",
     "view-event-detail", "event-detail-article",
@@ -67,7 +72,7 @@ function cacheDom() {
     "edit-topic-btn", "topic-title", "topic-subtitle", "chapter-nav", "dataset-disclaimer",
     "dataset-date-note", "story-feed", "prev-btn", "play-btn", "play-icon",
     "pause-icon", "next-btn", "step-status", "progress-fill",
-    "map2d-container", "map-loading", "route-toggle-btn", "route-toggle-label",
+    "map2d-container", "map-loading", "route-toggle-btn",
     "reset-view-btn", "map-active-place", "edit-active-place-btn",
     "causes-section", "causes-grid", "timeline-chapters",
     "people-search-input", "people-grid", "toast"
@@ -85,19 +90,33 @@ function showToast(message) {
 
 const EDIT_ICON_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>`;
 
-function makeEditIconBtn(onClick, tooltip = "") {
-  const btn = document.createElement("button");
-  btn.type = "button";
-  btn.className = "edit-icon-btn";
+function makeEditIconLink(url, tooltip = "") {
+  if (!url) return null;
+  const a = document.createElement("a");
+  a.className = "edit-icon-btn";
+  a.href = url;
+  a.target = "_blank";
+  a.rel = "noopener noreferrer";
   const label = tooltip || t(state.lang, "editItemTooltip");
-  btn.title = label;
-  btn.setAttribute("aria-label", label);
-  btn.innerHTML = EDIT_ICON_SVG;
-  btn.addEventListener("click", (e) => {
-    e.stopPropagation();
-    onClick();
-  });
-  return btn;
+  a.title = label;
+  a.setAttribute("aria-label", label);
+  a.innerHTML = EDIT_ICON_SVG;
+  a.addEventListener("click", (e) => e.stopPropagation());
+  return a;
+}
+
+function syncEditLink(el, url, tooltipKey = "editItemTooltip") {
+  if (!el) return;
+  const label = t(state.lang, tooltipKey);
+  el.title = label;
+  el.setAttribute("aria-label", label);
+  if (url) {
+    el.href = url;
+    el.classList.remove("hidden");
+  } else {
+    el.removeAttribute("href");
+    el.classList.add("hidden");
+  }
 }
 
 function initPreferences() {
@@ -112,6 +131,7 @@ function initPreferences() {
 
   els["edit-topic-btn"].innerHTML = EDIT_ICON_SVG;
   els["edit-active-place-btn"].innerHTML = EDIT_ICON_SVG;
+  els["edit-person-modal-btn"].innerHTML = EDIT_ICON_SVG;
 
   applyTheme(state.theme, false);
   applyStaticTranslations();
@@ -145,20 +165,31 @@ function applyStaticTranslations() {
     state.lang,
     state.theme === "dark" ? "btnLight" : "btnDark"
   );
-  els["map-style-label"].textContent = t(
-    state.lang,
-    state.mapStyle === "satellite" ? "btnAtlas" : "btnSatellite"
-  );
-  els["route-toggle-btn"].classList.toggle("is-active", state.showFullRoute);
-  els["route-toggle-label"].textContent = t(
-    state.lang,
-    state.showFullRoute ? "fullRouteOn" : "fullRouteOff"
-  );
+  syncMapControlTooltips();
   els["prev-btn"].setAttribute("aria-label", t(state.lang, "btnPrev"));
   els["prev-btn"].title = `${t(state.lang, "btnPrev")} (←)`;
   els["next-btn"].setAttribute("aria-label", t(state.lang, "btnNext"));
   els["next-btn"].title = `${t(state.lang, "btnNext")} (→)`;
   syncPlaybackIcon();
+}
+
+function syncMapControlTooltips() {
+  const routeLabel = t(state.lang, state.showFullRoute ? "fullRouteOn" : "fullRouteOff");
+  els["route-toggle-btn"].classList.toggle("is-active", state.showFullRoute);
+  els["route-toggle-btn"].setAttribute("aria-pressed", String(state.showFullRoute));
+  els["route-toggle-btn"].title = routeLabel;
+  els["route-toggle-btn"].setAttribute("aria-label", routeLabel);
+
+  const isAtlas = state.mapStyle === "atlas";
+  const styleLabel = t(state.lang, isAtlas ? "btnSatellite" : "btnAtlas");
+  els["map-style-btn"].classList.toggle("is-active", isAtlas);
+  els["map-style-btn"].setAttribute("aria-pressed", String(isAtlas));
+  els["map-style-btn"].title = styleLabel;
+  els["map-style-btn"].setAttribute("aria-label", styleLabel);
+
+  const resetLabel = t(state.lang, "btnReset");
+  els["reset-view-btn"].title = resetLabel;
+  els["reset-view-btn"].setAttribute("aria-label", resetLabel);
 }
 
 function syncPlaybackIcon() {
@@ -188,21 +219,34 @@ function buildSourceItemElement(src) {
 
   const top = document.createElement("div");
   top.className = "source-item-top";
+  const leftMeta = document.createElement("div");
+  leftMeta.className = "card-top-right";
   const kind = document.createElement("span");
   kind.className = `source-kind-badge ${srcStyle.cls}`;
   kind.textContent = `${srcStyle.glyph} ${src.kind}`;
+  leftMeta.appendChild(kind);
+  if (src.locator) {
+    const loc = document.createElement("span");
+    loc.className = "source-locator-badge";
+    loc.textContent = src.locator;
+    leftMeta.appendChild(loc);
+  }
+
   const rightMeta = document.createElement("div");
   rightMeta.className = "card-top-right";
+  if (src.verified === false) {
+    const verifyTag = document.createElement("span");
+    verifyTag.className = "source-verify-tag";
+    verifyTag.textContent = t(state.lang, "sourceNeedsVerify");
+    rightMeta.appendChild(verifyTag);
+  }
   const century = document.createElement("span");
   century.className = "source-century";
   century.textContent = src.century || "";
   rightMeta.appendChild(century);
-  if (src.sourceId) {
-    rightMeta.appendChild(
-      makeEditIconBtn(() => openStudioModal({ type: "source", id: src.sourceId }))
-    );
-  }
-  top.append(kind, rightMeta);
+  const editSourceLink = makeEditIconLink(src.editUrl);
+  if (editSourceLink) rightMeta.appendChild(editSourceLink);
+  top.append(leftMeta, rightMeta);
 
   const name = document.createElement("div");
   name.className = "source-name";
@@ -219,6 +263,9 @@ function buildSourceItemElement(src) {
 
   item.append(top, name);
   const metaParts = [];
+  if (src.edition && (!src.publisher || !src.publisher.includes(src.edition))) {
+    metaParts.push(src.edition);
+  }
   if (src.publisher) metaParts.push(src.publisher);
   if (src.reliabilityNote) metaParts.push(src.reliabilityNote);
   if (metaParts.length > 0) {
@@ -233,22 +280,177 @@ function buildSourceItemElement(src) {
 function buildInlineSourceChip(src) {
   const srcStyle = getSourceKindStyle(src.kind);
   const shortLabel = `${srcStyle.glyph} ${src.kind}${src.url ? " ↗" : ""}`;
+  const tooltip = `${src.name}${src.locator ? ` [${src.locator}]` : ""}${src.publisher ? ` — ${src.publisher}` : ""}`;
   if (src.url) {
     const a = document.createElement("a");
     a.className = `inline-source-chip ${srcStyle.cls}`;
     a.href = src.url;
     a.target = "_blank";
     a.rel = "noopener noreferrer";
-    a.title = `${src.name}${src.publisher ? ` — ${src.publisher}` : ""}`;
+    a.title = tooltip;
     a.textContent = shortLabel;
     a.addEventListener("click", (e) => e.stopPropagation());
     return a;
   }
   const span = document.createElement("span");
   span.className = `inline-source-chip ${srcStyle.cls}`;
-  span.title = `${src.name}${src.publisher ? ` — ${src.publisher}` : ""}`;
+  span.title = tooltip;
   span.textContent = shortLabel;
   return span;
+}
+
+function dedupeSourcesByKind(sources) {
+  const byKind = new Map();
+  for (const s of sources || []) {
+    const key = String(s.kind || "").trim().toLowerCase();
+    const existing = byKind.get(key);
+    if (!existing) {
+      byKind.set(key, {
+        ...s,
+        _names: s.name ? [s.name] : [],
+        _locators: s.locator ? [s.locator] : []
+      });
+      continue;
+    }
+    if (s.name && !existing._names.includes(s.name)) {
+      existing._names.push(s.name);
+      existing.name = existing._names.join(" · ");
+    }
+    if (s.locator && !existing._locators.includes(s.locator)) {
+      existing._locators.push(s.locator);
+      existing.locator = existing._locators.join("; ");
+    }
+    if (!existing.url && s.url) {
+      existing.url = s.url;
+      existing.publisher = s.publisher || existing.publisher;
+    }
+  }
+  return [...byKind.values()];
+}
+
+const PERSON_TEXT_ALIASES = {
+  "Muhammad ﷺ": ["Nabi Muhammad ﷺ", "Rasulullah ﷺ", "Muhammad ﷺ"],
+  "Abu Bakr": ["Abu Bakr as-Siddiq", "Abu Bakar ash-Shiddiq", "Abu Bakar", "Abu Bakr"],
+  "Uthman ibn Affan": ["Utsman bin Affan", "Uthman ibn Affan", "Utsman", "Uthman"],
+  "Umar ibn al-Khattab": ["Umar bin Khattab", "Umar ibn al-Khattab", "Umar"],
+  "Ali ibn Abi Talib": ["Ali bin Abi Thalib", "Ali ibn Abi Talib", "Ali"],
+  "Aishah bint Abi Bakr": ["Aisyah bint Abi Bakar", "Aisyah", "Aishah"],
+  "Abd al-Muttalib": ["Abdul Muthalib", "Abd al-Muttalib"],
+  "Abu Talib": ["Abu Thalib", "Abu Talib"],
+  "Aminah bint Wahb": ["Aminah bint Wahb", "Aminah"],
+  "Halimah al-Sa'diyyah": ["Halimah as-Sa'diyyah", "Halimah al-Sa'diyyah", "Halimah"],
+  "Khadijah bint Khuwaylid": ["Khadijah bint Khuwaylid", "Khadijah"],
+  "Waraqah ibn Nawfal": ["Waraqah bin Naufal", "Waraqah ibn Nawfal", "Waraqah"],
+  "Hamzah ibn Abd al-Muttalib": ["Hamzah bin Abdul Muthalib", "Hamzah ibn Abd al-Muttalib", "Hamzah"],
+  "Ja'far ibn Abi Talib": ["Ja'far bin Abi Thalib", "Ja'far ibn Abi Talib", "Ja'far", "Jafar"],
+  "Bilal ibn Rabah": ["Bilal bin Rabah", "Bilal ibn Rabah", "Bilal"],
+  "Salman al-Farisi": ["Salman al-Farisi", "Salman"],
+  "Fatimah bint Muhammad": ["Fatimah bint Muhammad", "Fatimah"],
+  "Ruqayyah bint Muhammad": ["Ruqayyah bint Muhammad", "Ruqayyah"],
+  "Khalid ibn al-Walid": ["Khalid bin Walid", "Khalid ibn al-Walid", "Khalid"],
+  "Suhayl ibn Amr": ["Suhail bin Amr", "Suhayl ibn Amr", "Suhail", "Suhayl"],
+  "Zayd ibn Harithah": ["Zaid bin Haritsah", "Zayd ibn Harithah", "Zayd", "Zaid"],
+  "al-Najashi (Negus)": ["Raja Najasyi", "Najasyi", "al-Najashi", "Negus"],
+  "Ibn Battuta": ["Ibnu Batutah", "Ibn Battuta"],
+  "Ibn Juzayy": ["Ibnu Juzayy", "Ibn Juzayy"],
+  "Ansar of Yathrib": ["Kaum Anshar", "Anshar", "Ansar"],
+  "Muhajirun": ["Kaum Muhajirin", "Muhajirin", "Muhajirun"],
+  "Quraysh clans": ["Quraisy", "Quraysh"],
+  "Banu Hashim": ["Bani Hasyim", "Banu Hashim"]
+};
+
+function escapeRegExp(str) {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+function getPersonAliases(personName) {
+  const set = new Set([personName]);
+  const preset = PERSON_TEXT_ALIASES[personName];
+  if (preset) preset.forEach((a) => set.add(a));
+  const parts = personName.split(/\s+(?:ibn|bint|bin)\s+/i);
+  if (parts.length > 1 && parts[0].length >= 4) set.add(parts[0]);
+  return [...set].filter((s) => s.length >= 3);
+}
+
+function appendLinkedProse(container, text, candidatePeople = []) {
+  const str = String(text || "");
+  if (!str) return;
+  const validPeople = (candidatePeople || []).filter((p) =>
+    state.dataset?.facets?.peopleCounts?.has(p)
+  );
+  if (validPeople.length === 0) {
+    container.textContent = str;
+    return;
+  }
+
+  const aliasToPerson = new Map();
+  for (const person of validPeople) {
+    for (const alias of getPersonAliases(person)) {
+      if (!aliasToPerson.has(alias)) aliasToPerson.set(alias, person);
+    }
+  }
+  const patterns = [...aliasToPerson.keys()].sort((a, b) => b.length - a.length);
+  if (patterns.length === 0) {
+    container.textContent = str;
+    return;
+  }
+
+  const union = patterns.map((p) => escapeRegExp(p)).join("|");
+  // Match whole tokens so short names like "Ali" never match inside words like "kembali"
+  const re = new RegExp(`(?<![\\p{L}\\p{N}])(${union})(?![\\p{L}\\p{N}])`, "gu");
+
+  let lastIdx = 0;
+  let match;
+  while ((match = re.exec(str)) !== null) {
+    if (match.index > lastIdx) {
+      container.appendChild(document.createTextNode(str.slice(lastIdx, match.index)));
+    }
+    const matchedText = match[1];
+    const person = aliasToPerson.get(matchedText);
+    if (person) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "inline-person-link";
+      btn.textContent = matchedText;
+      btn.title = `${person} — ${t(state.lang, "openBioTooltip")}`;
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        openPersonPopup(person);
+      });
+      container.appendChild(btn);
+    } else {
+      container.appendChild(document.createTextNode(matchedText));
+    }
+    lastIdx = match.index + matchedText.length;
+  }
+  if (lastIdx < str.length) {
+    container.appendChild(document.createTextNode(str.slice(lastIdx)));
+  }
+}
+
+function buildExternalBioUrl(personName, lang) {
+  const cleanQuery = String(personName || "").replace(/ﷺ/g, "").trim();
+  const host = lang === "id" ? "id.wikipedia.org" : "en.wikipedia.org";
+  return `https://${host}/wiki/Special:Search?search=${encodeURIComponent(cleanQuery)}`;
+}
+
+function buildExternalBioBar(personName) {
+  const bar = document.createElement("div");
+  bar.className = "ext-bio-bar";
+
+  const link = document.createElement("a");
+  link.className = "ext-bio-link";
+  link.href = buildExternalBioUrl(personName, state.lang);
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.textContent = t(state.lang, "extBioLinkLabel");
+
+  const note = document.createElement("span");
+  note.className = "ext-bio-note";
+  note.textContent = t(state.lang, "extBioNote");
+
+  bar.append(link, note);
+  return bar;
 }
 
 async function loadI18nBundles() {
@@ -344,6 +546,7 @@ function activateDataset(baseDataset, { resetFiltersState = true } = {}) {
   els["topic-subtitle"].textContent = state.dataset.subtitle;
   els["dataset-disclaimer"].textContent = state.dataset.disclaimer;
   els["dataset-date-note"].textContent = state.dataset.dateNote;
+  syncEditLink(els["edit-topic-btn"], state.dataset.editUrl);
 
   renderConfidencePills();
   renderChapterNav();
@@ -354,11 +557,14 @@ function activateDataset(baseDataset, { resetFiltersState = true } = {}) {
   renderTimelineBoard();
   renderPeopleDirectory();
 
-  // Keep dedicated open page refreshed on language switch
+  // Keep dedicated open page & open person popup refreshed on language switch
   if (state.activeView === "event-detail" && state.detailEventId) {
     renderEventDetailPage(state.detailEventId);
   } else if (state.activeView === "person-profile" && state.profilePersonName) {
     renderPersonProfilePage(state.profilePersonName);
+  }
+  if (state.popupPersonName && !els["person-modal"].classList.contains("hidden")) {
+    renderPersonPopup();
   }
 }
 
@@ -675,46 +881,26 @@ function buildStoryCard(ev, stepNum, cssVars) {
 
   const topRight = document.createElement("div");
   topRight.className = "card-top-right";
-  topRight.append(
-    confBadge,
-    makeEditIconBtn(() => openStudioModal({ type: "event", id: ev.id }))
-  );
+  topRight.appendChild(confBadge);
+  const editEventLink = makeEditIconLink(ev.editUrl);
+  if (editEventLink) topRight.appendChild(editEventLink);
 
   topRow.append(stepDate, topRight);
 
   const titleEl = document.createElement("h3");
   titleEl.className = "card-title";
-  titleEl.textContent = ev.title;
+  appendLinkedProse(titleEl, ev.title, ev.who);
 
   const placeRow = document.createElement("div");
   placeRow.className = "card-place-row";
   placeRow.textContent = `⌖ ${ev.place}`;
 
-  // Kept short (2-line clamp via CSS) — long paragraphs live in the dedicated Detail Reader
+  // Kept short (2-line clamp via CSS) — tokoh mentions open in-page biography popup
   const summaryEl = document.createElement("p");
   summaryEl.className = "card-summary";
-  summaryEl.textContent = ev.summary;
+  appendLinkedProse(summaryEl, ev.summary, ev.who);
 
   card.append(topRow, titleEl, placeRow, summaryEl);
-
-  // Compact top people chips (click opens dedicated biography profile)
-  if (ev.who.length > 0) {
-    const whoRow = document.createElement("div");
-    whoRow.className = "card-who-row";
-    for (const person of ev.who.slice(0, 4)) {
-      const chip = document.createElement("button");
-      chip.type = "button";
-      chip.className = "person-chip";
-      chip.textContent = person;
-      chip.title = t(state.lang, "openBioTooltip");
-      chip.addEventListener("click", (e) => {
-        e.stopPropagation();
-        openPersonProfile(person);
-      });
-      whoRow.appendChild(chip);
-    }
-    card.appendChild(whoRow);
-  }
 
   // Compact footer: quick source chips + dedicated "Read full detail →" button
   const footer = document.createElement("div");
@@ -722,7 +908,7 @@ function buildStoryCard(ev, stepNum, cssVars) {
 
   const srcPills = document.createElement("div");
   srcPills.className = "card-source-pills";
-  for (const s of ev.sources.slice(0, 2)) {
+  for (const s of dedupeSourcesByKind(ev.sources).slice(0, 2)) {
     srcPills.appendChild(buildInlineSourceChip(s));
   }
 
@@ -817,6 +1003,7 @@ function syncFooterAndCaption() {
     els["step-status"].textContent = "0 / 0";
     els["progress-fill"].style.width = "0%";
     els["map-active-place"].textContent = "";
+    syncEditLink(els["edit-active-place-btn"], null);
     return;
   }
 
@@ -833,6 +1020,7 @@ function syncFooterAndCaption() {
     ev.year,
     state.lang
   )} · ${ev.place} (${ev.origLat.toFixed(2)}°, ${ev.origLng.toFixed(2)}°)`;
+  syncEditLink(els["edit-active-place-btn"], ev.placeEditUrl);
 }
 
 function syncMapView() {
@@ -885,12 +1073,9 @@ function renderTimelineBoard() {
       btnTo.textContent = `${formatYearLocalized(toEv.year, state.lang)} · ${toEv.title}`;
       btnTo.addEventListener("click", () => openEventDetail(toEv.id));
 
-      nodes.append(
-        btnFrom,
-        arrow,
-        btnTo,
-        makeEditIconBtn(() => openStudioModal({ type: "link", id: `${link.from}->${link.to}` }))
-      );
+      nodes.append(btnFrom, arrow, btnTo);
+      const editLink = makeEditIconLink(link.editUrl);
+      if (editLink) nodes.appendChild(editLink);
       card.appendChild(nodes);
 
       const linkSources =
@@ -905,7 +1090,7 @@ function renderTimelineBoard() {
         noteSpan.textContent = link.note || "";
         const srcWrap = document.createElement("div");
         srcWrap.className = "cause-chain-sources";
-        for (const s of linkSources) srcWrap.appendChild(buildInlineSourceChip(s));
+        for (const s of dedupeSourcesByKind(linkSources)) srcWrap.appendChild(buildInlineSourceChip(s));
         metaRow.append(noteSpan, srcWrap);
         card.appendChild(metaRow);
       }
@@ -977,7 +1162,7 @@ function renderTimelineBoard() {
 
       const actions = document.createElement("div");
       actions.className = "tl-row-actions";
-      for (const s of ev.sources.slice(0, 2)) {
+      for (const s of dedupeSourcesByKind(ev.sources).slice(0, 2)) {
         actions.appendChild(buildInlineSourceChip(s));
       }
 
@@ -993,11 +1178,9 @@ function renderTimelineBoard() {
       mapBtn.textContent = t(state.lang, "tlJumpMap");
       mapBtn.addEventListener("click", () => jumpToEventOnMap(ev.id));
 
-      actions.append(
-        detBtn,
-        mapBtn,
-        makeEditIconBtn(() => openStudioModal({ type: "event", id: ev.id }))
-      );
+      actions.append(detBtn, mapBtn);
+      const editRowLink = makeEditIconLink(ev.editUrl);
+      if (editRowLink) actions.appendChild(editRowLink);
       main.append(yr, shapeWrap, body, actions);
       row.appendChild(main);
       list.appendChild(row);
@@ -1056,10 +1239,9 @@ function renderPeopleDirectory() {
       state.lang,
       count === 1 ? "eventSingular" : "eventPlural"
     )}`;
-    rightTop.append(
-      countBadge,
-      makeEditIconBtn(() => openStudioModal({ type: "person", id: person }))
-    );
+    rightTop.appendChild(countBadge);
+    const editPersonLink = makeEditIconLink(profile?.editUrl);
+    if (editPersonLink) rightTop.appendChild(editPersonLink);
     top.append(name, rightTop);
 
     card.appendChild(top);
@@ -1093,7 +1275,7 @@ function renderPeopleDirectory() {
     foot.append(spanEl, openLbl);
     card.appendChild(foot);
 
-    card.addEventListener("click", () => openPersonProfile(person));
+    card.addEventListener("click", () => openPersonPopup(person));
     grid.appendChild(card);
   }
 }
@@ -1138,10 +1320,9 @@ function renderEventDetailPage(eventId) {
   mapBtn.className = "step-btn step-btn-primary";
   mapBtn.textContent = t(state.lang, "viewOnMapBtn");
   mapBtn.addEventListener("click", () => jumpToEventOnMap(ev.id));
-  navRight.append(
-    makeEditIconBtn(() => openStudioModal({ type: "event", id: ev.id })),
-    mapBtn
-  );
+  const editDetailEventLink = makeEditIconLink(ev.editUrl);
+  if (editDetailEventLink) navRight.appendChild(editDetailEventLink);
+  navRight.appendChild(mapBtn);
 
   navBar.append(crumb, navRight);
   article.appendChild(navBar);
@@ -1172,11 +1353,8 @@ function renderEventDetailPage(eventId) {
       `⌖ ${ev.place} (${ev.origLat.toFixed(2)}°, ${ev.origLng.toFixed(2)}°)`
     )
   );
-  if (ev.placeId) {
-    facts.appendChild(
-      makeEditIconBtn(() => openStudioModal({ type: "place", id: ev.placeId }))
-    );
-  }
+  const editPlaceLink = makeEditIconLink(ev.placeEditUrl);
+  if (editPlaceLink) facts.appendChild(editPlaceLink);
 
   header.append(eyebrow, title, facts);
   article.appendChild(header);
@@ -1195,16 +1373,27 @@ function renderEventDetailPage(eventId) {
   const prose = document.createElement("section");
   prose.className = "reader-prose";
 
+  const storyEditLink = makeEditIconLink(
+    ev.storyEditUrls?.[state.lang],
+    t(state.lang, "editStoryTooltip")
+  );
+  if (storyEditLink) {
+    const proseBar = document.createElement("div");
+    proseBar.className = "reader-prose-toolbar";
+    proseBar.appendChild(storyEditLink);
+    prose.appendChild(proseBar);
+  }
+
   const lead = document.createElement("p");
   lead.className = "reader-lead";
-  lead.textContent = ev.summary;
+  appendLinkedProse(lead, ev.summary, ev.who);
   prose.appendChild(lead);
 
   if (ev.longStory && ev.longStory.length > 0) {
     for (const para of ev.longStory) {
       const p = document.createElement("p");
       p.className = "reader-paragraph";
-      p.textContent = para;
+      appendLinkedProse(p, para, ev.who);
       prose.appendChild(p);
     }
   }
@@ -1249,6 +1438,8 @@ function renderEventDetailPage(eventId) {
       jumpBtn.textContent = `${formatYearLocalized(other.year, state.lang)} · ${other.title}`;
       jumpBtn.addEventListener("click", () => openEventDetail(other.id));
       nodes.append(tag, jumpBtn);
+      const editRelLink = makeEditIconLink(l.editUrl);
+      if (editRelLink) nodes.appendChild(editRelLink);
       row.appendChild(nodes);
 
       if (l.note) {
@@ -1285,7 +1476,7 @@ function renderEventDetailPage(eventId) {
       pRole.className = "reader-person-role";
       pRole.textContent = prof?.role || t(state.lang, "openProfileBtn");
       pCard.append(pName, pRole);
-      pCard.addEventListener("click", () => openPersonProfile(person));
+      pCard.addEventListener("click", () => openPersonPopup(person));
       pGrid.appendChild(pCard);
     }
     sec.appendChild(pGrid);
@@ -1385,10 +1576,9 @@ function renderPersonProfilePage(personName) {
     showView("story", { pushHash: true });
     applyFilters({ fitMap: true });
   });
-  navRight.append(
-    makeEditIconBtn(() => openStudioModal({ type: "person", id: personName })),
-    traceBtn
-  );
+  const editProfileLink = makeEditIconLink(profile?.editUrl);
+  if (editProfileLink) navRight.appendChild(editProfileLink);
+  navRight.appendChild(traceBtn);
 
   navBar.append(backBtn, navRight);
   article.appendChild(navBar);
@@ -1465,21 +1655,27 @@ function renderPersonProfilePage(personName) {
   }
   article.appendChild(bioSec);
 
-  // Dedicated Biographical Books & References
-  if (profile?.references && profile.references.length > 0) {
-    const refSec = document.createElement("section");
-    refSec.className = "reader-section";
-    const h2 = document.createElement("h2");
-    h2.className = "reader-section-title";
-    h2.textContent = `${t(state.lang, "bioReferencesHeading")} (${profile.references.length})`;
+  // Dedicated Biographical Books & External Biography Reference
+  const refSec = document.createElement("section");
+  refSec.className = "reader-section";
+  const refCount = profile?.references?.length || 0;
+  const h2 = document.createElement("h2");
+  h2.className = "reader-section-title";
+  h2.textContent = refCount > 0
+    ? `${t(state.lang, "bioReferencesHeading")} (${refCount})`
+    : t(state.lang, "bioReferencesHeading");
+  refSec.appendChild(h2);
+
+  if (refCount > 0) {
     const refList = document.createElement("div");
     refList.className = "sources-list";
     for (const ref of profile.references) {
       refList.appendChild(buildSourceItemElement(ref));
     }
-    refSec.append(h2, refList);
-    article.appendChild(refSec);
+    refSec.appendChild(refList);
   }
+  refSec.appendChild(buildExternalBioBar(personName));
+  article.appendChild(refSec);
 
   // Compact Chronological Timeline of Events (each links to Dedicated Event Detail & Map)
   const chronSec = document.createElement("section");
@@ -1555,6 +1751,7 @@ function setLanguage(lang) {
 
   applyStaticTranslations();
   map2DView?.setLang(lang);
+  guidedTour?.refreshLang();
 
   if (state.baseDataset) {
     activateDataset(state.baseDataset, { resetFiltersState: false });
@@ -1643,113 +1840,201 @@ function closeGuideModal() {
   els["guide-modal"].classList.add("hidden");
 }
 
-function openStudioModal(target = null) {
-  if (!studioCtrl) {
-    studioCtrl = new StudioController(els["studio-modal-body"], {
-      getContext: () => ({
-        lang: state.lang,
-        baseDataset: state.baseDataset,
-        dataset: state.dataset,
-        idBundle: state.i18nBundles.id,
-        registry: state.registry
-      }),
-      onLivePreviewEvent: ({ evObj, placeObj, srcObj, peopleNames, enLong, idLong }) => {
-        const rawCopy = structuredClone({
-          ...state.baseDataset,
-          events: state.baseDataset.events.filter((e) => e.id !== evObj.id),
-          links: state.baseDataset.explicitLinks,
-          people: state.baseDataset.peopleProfiles
-        });
-        rawCopy.events.push({
-          id: evObj.id,
-          year: evObj.year,
-          placeId: evObj.placeId,
-          peopleIds: evObj.peopleIds,
-          displayDate: evObj.i18n.en.displayDate,
-          title: evObj.i18n.en.title,
-          place: placeObj?.names?.en || evObj.placeId,
-          lat: placeObj?.lat ?? 21.42,
-          lng: placeObj?.lng ?? 39.83,
-          who: peopleNames,
-          summary: evObj.i18n.en.summary,
-          longStory: enLong,
-          confidence: evObj.confidence,
-          disputed: evObj.i18n.en.disputed,
-          sources: [
-            {
-              sourceId: evObj.sources[0].sourceId,
-              kind: srcObj?.kind || "Source",
-              name: evObj.sources[0].section,
-              url: evObj.sources[0].url || srcObj?.url || null,
-              publisher: srcObj?.publisher || null,
-              century: srcObj?.century || null
-            }
-          ]
-        });
-        if (!state.i18nBundles.id) state.i18nBundles.id = {};
-        if (!state.i18nBundles.id[rawCopy.id]) state.i18nBundles.id[rawCopy.id] = { events: {} };
-        state.i18nBundles.id[rawCopy.id].events[evObj.id] = {
-          displayDate: evObj.i18n.id.displayDate,
-          title: evObj.i18n.id.title,
-          place: placeObj?.names?.id || placeObj?.names?.en || evObj.placeId,
-          summary: evObj.i18n.id.summary,
-          longStory: idLong,
-          disputed: evObj.i18n.id.disputed
-        };
-        const updated = normalizeDataset(rawCopy);
-        activateDataset(updated, { resetFiltersState: false });
-        closeStudioModal();
-        jumpToEventOnMap(evObj.id);
-        showToast(t(state.lang, "studioPreviewApplied"));
-      },
-      onLivePreviewPerson: (personObj) => {
-        if (!state.baseDataset.peopleProfiles) state.baseDataset.peopleProfiles = {};
-        state.baseDataset.peopleProfiles[personObj.name] = {
-          id: personObj.id,
-          role: personObj.role.en,
-          lifespan: personObj.lifespan.en,
-          bio: personObj.bio.en,
-          relations: [],
-          references: []
-        };
-        if (state.i18nBundles.id?.[state.baseDataset.id]) {
-          if (!state.i18nBundles.id[state.baseDataset.id].people) {
-            state.i18nBundles.id[state.baseDataset.id].people = {};
-          }
-          state.i18nBundles.id[state.baseDataset.id].people[personObj.name] = {
-            role: personObj.role.id,
-            lifespan: personObj.lifespan.id,
-            bio: personObj.bio.id
-          };
-        }
-        activateDataset(state.baseDataset, { resetFiltersState: false });
-        closeStudioModal();
-        showToast(t(state.lang, "studioPreviewApplied"));
-      },
-      onLivePreviewTopic: (topicObj) => {
-        state.baseDataset.title = topicObj.title.en;
-        state.baseDataset.subtitle = topicObj.subtitle.en;
-        state.baseDataset.disclaimer = topicObj.disclaimer.en;
-        if (state.i18nBundles.id?.[state.baseDataset.id]) {
-          state.i18nBundles.id[state.baseDataset.id].title = topicObj.title.id;
-          state.i18nBundles.id[state.baseDataset.id].subtitle = topicObj.subtitle.id;
-          state.i18nBundles.id[state.baseDataset.id].disclaimer = topicObj.disclaimer.id;
-        }
-        activateDataset(state.baseDataset, { resetFiltersState: false });
-        closeStudioModal();
-        showToast(t(state.lang, "studioPreviewApplied"));
-      },
-      onToast: showToast
-    });
+function openPersonPopup(personName, { pushStack = false } = {}) {
+  if (!personName || !state.dataset?.facets?.peopleCounts?.has(personName)) return;
+  if (pushStack && state.popupPersonName && state.popupPersonName !== personName) {
+    state.popupPersonStack.push(state.popupPersonName);
+  } else if (!pushStack) {
+    state.popupPersonStack = [];
   }
-  if (target) studioCtrl.openTarget(target);
-  else studioCtrl.render();
-  els["studio-modal"].classList.remove("hidden");
-  els["close-studio-btn"].focus();
+  state.popupPersonName = personName;
+  renderPersonPopup();
+  els["person-modal"].classList.remove("hidden");
+  els["person-modal-body"].scrollTop = 0;
+  els["close-person-modal-btn"].focus();
 }
 
-function closeStudioModal() {
-  els["studio-modal"].classList.add("hidden");
+function closePersonPopup() {
+  els["person-modal"].classList.add("hidden");
+  state.popupPersonName = null;
+  state.popupPersonStack = [];
+}
+
+function renderPersonPopup() {
+  const personName = state.popupPersonName;
+  if (!personName || !state.dataset) return;
+
+  const profile = state.dataset.peopleProfiles?.[personName] || null;
+  const personEvents = state.dataset.events.filter((e) => e.who.includes(personName));
+  const uniquePlaces = new Set(personEvents.map((e) => e.place));
+  const firstYear = personEvents[0]?.year;
+  const lastYear = personEvents[personEvents.length - 1]?.year;
+  const spanStr =
+    profile?.lifespan ||
+    (firstYear === lastYear
+      ? formatYearLocalized(firstYear, state.lang)
+      : `${formatYearLocalized(firstYear, state.lang)}–${formatYearLocalized(lastYear, state.lang)}`);
+  const cssVars = ["--conf-0", "--conf-1", "--conf-2"];
+
+  els["person-modal-back-btn"].classList.toggle("hidden", state.popupPersonStack.length === 0);
+  if (profile?.role) {
+    els["person-modal-role"].textContent = profile.role;
+    els["person-modal-role"].classList.remove("hidden");
+  } else {
+    els["person-modal-role"].classList.add("hidden");
+  }
+  els["person-modal-title"].textContent = personName;
+  syncEditLink(els["edit-person-modal-btn"], profile?.editUrl);
+  els["person-modal-meta"].textContent = t(state.lang, "personSpanLabel", {
+    span: spanStr,
+    count: personEvents.length,
+    eventNoun: t(state.lang, personEvents.length === 1 ? "eventSingular" : "eventPlural"),
+    places: uniquePlaces.size,
+    placeNoun: t(state.lang, uniquePlaces.size === 1 ? "placeSingular" : "placePlural")
+  });
+
+  const body = els["person-modal-body"];
+  body.innerHTML = "";
+
+  // Biography prose
+  const bioSec = document.createElement("section");
+  bioSec.className = "person-popup-section";
+  const bioLbl = document.createElement("h3");
+  bioLbl.className = "person-popup-section-title";
+  bioLbl.textContent = t(state.lang, "bioHeading");
+  const bioP = document.createElement("p");
+  bioP.className = "person-popup-bio";
+  bioP.textContent =
+    profile?.bio ||
+    t(state.lang, "bioFallbackText", {
+      count: personEvents.length,
+      eventNoun: t(state.lang, personEvents.length === 1 ? "eventSingular" : "eventPlural"),
+      span: spanStr
+    });
+  bioSec.append(bioLbl, bioP);
+
+  // Connected people (hop smoothly inside popup!)
+  const explicitRelations = (profile?.relations || []).filter((r) =>
+    state.dataset.facets.peopleCounts.has(r.name)
+  );
+  if (explicitRelations.length > 0) {
+    const relRow = document.createElement("div");
+    relRow.className = "person-co-row";
+    const lbl = document.createElement("span");
+    lbl.textContent = t(state.lang, "bioRelationsHeading");
+    relRow.appendChild(lbl);
+    for (const rel of explicitRelations) {
+      const chip = document.createElement("button");
+      chip.type = "button";
+      chip.className = "relation-chip";
+      const nSpan = document.createElement("span");
+      nSpan.textContent = rel.name;
+      const rSpan = document.createElement("span");
+      rSpan.className = "relation-tag";
+      rSpan.textContent = `· ${rel.relation}`;
+      chip.append(nSpan, rSpan);
+      chip.addEventListener("click", () => openPersonPopup(rel.name, { pushStack: true }));
+      relRow.appendChild(chip);
+    }
+    bioSec.appendChild(relRow);
+  }
+  body.appendChild(bioSec);
+
+  // Biographical sources & external biography link
+  const refSec = document.createElement("section");
+  refSec.className = "person-popup-section";
+  const refCount = profile?.references?.length || 0;
+  const refHead = document.createElement("h3");
+  refHead.className = "person-popup-section-title";
+  refHead.textContent = refCount > 0
+    ? `${t(state.lang, "bioReferencesHeading")} (${refCount})`
+    : t(state.lang, "bioReferencesHeading");
+  refSec.appendChild(refHead);
+
+  if (refCount > 0) {
+    const refList = document.createElement("div");
+    refList.className = "sources-list";
+    for (const ref of profile.references) {
+      refList.appendChild(buildSourceItemElement(ref));
+    }
+    refSec.appendChild(refList);
+  }
+  refSec.appendChild(buildExternalBioBar(personName));
+  body.appendChild(refSec);
+
+  // Chronological appearances (jump to detail or map right from popup)
+  if (personEvents.length > 0) {
+    const chronSec = document.createElement("section");
+    chronSec.className = "person-popup-section";
+    const cHead = document.createElement("h3");
+    cHead.className = "person-popup-section-title";
+    cHead.textContent = `${t(state.lang, "bioChronologyHeading")} (${personEvents.length})`;
+    chronSec.appendChild(cHead);
+
+    const list = document.createElement("div");
+    list.className = "tl-compact-list";
+    for (const ev of personEvents) {
+      const row = document.createElement("div");
+      row.className = "tl-row";
+      const main = document.createElement("div");
+      main.className = "tl-row-main";
+
+      const yr = document.createElement("span");
+      yr.className = "tl-row-year";
+      yr.textContent = formatYearLocalized(ev.year, state.lang);
+
+      const shapeWrap = document.createElement("span");
+      shapeWrap.className = "tl-row-shape";
+      const shape = document.createElement("span");
+      shape.className = `pill-shape shape-conf-${ev.confidence}`;
+      shape.style.setProperty("--shape-color", `var(${cssVars[ev.confidence]})`);
+      shapeWrap.appendChild(shape);
+
+      const rowBody = document.createElement("div");
+      rowBody.className = "tl-row-body";
+      const titleLine = document.createElement("div");
+      titleLine.className = "tl-row-title-line";
+      const titleBtn = document.createElement("button");
+      titleBtn.type = "button";
+      titleBtn.className = "tl-row-title-btn";
+      titleBtn.textContent = ev.title;
+      titleBtn.addEventListener("click", () => {
+        closePersonPopup();
+        openEventDetail(ev.id);
+      });
+      const placeSpan = document.createElement("span");
+      placeSpan.className = "tl-row-place";
+      placeSpan.textContent = `⌖ ${ev.place}`;
+      titleLine.append(titleBtn, placeSpan);
+      rowBody.appendChild(titleLine);
+
+      const actions = document.createElement("div");
+      actions.className = "tl-row-actions";
+      const detBtn = document.createElement("button");
+      detBtn.type = "button";
+      detBtn.className = "tl-mini-btn tl-mini-btn-accent";
+      detBtn.textContent = t(state.lang, "tlReadDetail");
+      detBtn.addEventListener("click", () => {
+        closePersonPopup();
+        openEventDetail(ev.id);
+      });
+      const mapBtn = document.createElement("button");
+      mapBtn.type = "button";
+      mapBtn.className = "tl-mini-btn";
+      mapBtn.textContent = t(state.lang, "tlJumpMap");
+      mapBtn.addEventListener("click", () => {
+        closePersonPopup();
+        jumpToEventOnMap(ev.id);
+      });
+      actions.append(detBtn, mapBtn);
+
+      main.append(yr, shapeWrap, rowBody, actions);
+      row.appendChild(main);
+      list.appendChild(row);
+    }
+    chronSec.appendChild(list);
+    body.appendChild(chronSec);
+  }
 }
 
 function bindEvents() {
@@ -1761,19 +2046,41 @@ function bindEvents() {
     els[`tab-${tab}`].addEventListener("click", () => showView(tab, { pushHash: true }));
   });
 
-  els["studio-btn"].addEventListener("click", () => openStudioModal());
-  els["edit-topic-btn"].addEventListener("click", () => openStudioModal({ type: "topic" }));
-  els["edit-active-place-btn"].addEventListener("click", () => {
-    const ev = state.dataset?.eventById.get(state.selectedId);
-    openStudioModal({ type: "place", id: ev?.placeId || null });
+  els["close-person-modal-btn"].addEventListener("click", closePersonPopup);
+  els["person-modal"].addEventListener("click", (e) => {
+    if (e.target === els["person-modal"]) closePersonPopup();
   });
-  els["close-studio-btn"].addEventListener("click", closeStudioModal);
-  els["studio-modal"].addEventListener("click", (e) => {
-    if (e.target === els["studio-modal"]) closeStudioModal();
+  els["person-modal-back-btn"].addEventListener("click", () => {
+    const prev = state.popupPersonStack.pop();
+    if (prev) {
+      state.popupPersonName = prev;
+      renderPersonPopup();
+      els["person-modal-body"].scrollTop = 0;
+    }
+  });
+  els["person-modal-trace-btn"].addEventListener("click", () => {
+    const name = state.popupPersonName;
+    if (!name) return;
+    closePersonPopup();
+    state.filters.person = name;
+    state.filters.confidence = "all";
+    renderConfidencePills();
+    showView("story", { pushHash: true });
+    applyFilters({ fitMap: true });
+  });
+  els["person-modal-full-btn"].addEventListener("click", () => {
+    const name = state.popupPersonName;
+    if (!name) return;
+    closePersonPopup();
+    openPersonProfile(name);
   });
 
   els["guide-btn"].addEventListener("click", openGuideModal);
   els["close-guide-btn"].addEventListener("click", closeGuideModal);
+  els["replay-tour-btn"].addEventListener("click", () => {
+    closeGuideModal();
+    guidedTour?.start();
+  });
   els["guide-modal"].addEventListener("click", (e) => {
     if (e.target === els["guide-modal"]) closeGuideModal();
   });
@@ -1788,10 +2095,7 @@ function bindEvents() {
 
   els["map-style-btn"].addEventListener("click", () => {
     state.mapStyle = state.mapStyle === "satellite" ? "atlas" : "satellite";
-    els["map-style-label"].textContent = t(
-      state.lang,
-      state.mapStyle === "satellite" ? "btnAtlas" : "btnSatellite"
-    );
+    syncMapControlTooltips();
     map2DView?.setMapStyle(state.mapStyle);
   });
 
@@ -1833,11 +2137,7 @@ function bindEvents() {
 
   els["route-toggle-btn"].addEventListener("click", () => {
     state.showFullRoute = !state.showFullRoute;
-    els["route-toggle-btn"].classList.toggle("is-active", state.showFullRoute);
-    els["route-toggle-label"].textContent = t(
-      state.lang,
-      state.showFullRoute ? "fullRouteOn" : "fullRouteOff"
-    );
+    syncMapControlTooltips();
     map2DView?.setShowFullRoute(state.showFullRoute);
   });
 
@@ -1859,8 +2159,8 @@ function bindEvents() {
 
   window.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
-      if (!els["studio-modal"].classList.contains("hidden")) {
-        closeStudioModal();
+      if (!els["person-modal"].classList.contains("hidden")) {
+        closePersonPopup();
         return;
       }
       if (!els["guide-modal"].classList.contains("hidden")) {
@@ -1912,6 +2212,14 @@ async function boot() {
     applyHashRoute();
 
     els["map-loading"].classList.add("hidden");
+
+    guidedTour = new GuidedTour({
+      getLang: () => state.lang,
+      onEnsureStoryView: () => showView("story", { pushHash: false })
+    });
+    if (guidedTour.shouldAutoStart() && state.activeView === "story") {
+      setTimeout(() => guidedTour.start(), 450);
+    }
   } catch (err) {
     console.error(err);
     els["map-loading"].textContent = `Error: ${err.message}`;

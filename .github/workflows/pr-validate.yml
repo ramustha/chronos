@@ -27,7 +27,7 @@ jobs:
           node --check js/schema-normalizer.js
           node --check js/i18n.js
           node --check js/map-2d-view.js
-          node --check js/studio.js
+          node --check js/tour.js
           node --check js/app.js
 
       - name: Ensure compiled public/data/ matches content/

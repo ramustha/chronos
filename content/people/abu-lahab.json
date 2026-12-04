@@ -39,7 +39,11 @@
   "references": [
     {
       "sourceId": "sahih-bukhari",
-      "section": "Sahih al-Bukhari — Book of Tafsir, Mount Safa narration (verify)"
+      "section": "Sahih al-Bukhari — Book of Tafsir, Mount Safa narration",
+      "locator": "Sahih al-Bukhari #4971",
+      "edition": "Sunnah.com",
+      "verified": true,
+      "url": "https://sunnah.com/bukhari:4971"
     }
   ]
 }

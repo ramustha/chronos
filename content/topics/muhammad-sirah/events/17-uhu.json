@@ -28,19 +28,29 @@
   "sources": [
     {
       "sourceId": "quran",
-      "section": "Qur'an, Surah Al 'Imran (verses reflecting on the setback at Uhud; verify)",
-      "url": "https://quran.com/3",
-      "reliabilityNote": "Contemporary scriptural reflection on the battle."
+      "section": "Qur'an, Surah Al 'Imran (verses reflecting on the setback at Uhud)",
+      "url": "https://quran.com/3/121",
+      "reliabilityNote": "Contemporary scriptural reflection on the battle.",
+      "locator": "QS 3:121–175",
+      "edition": "Quran.com",
+      "verified": true
     },
     {
       "sourceId": "sahih-bukhari",
-      "section": "Sahih al-Bukhari — Book of Maghazi, Battle of Uhud section (verify)",
-      "reliabilityNote": "Canonical narrations describing the archers' hill and aftermath."
+      "section": "Sahih al-Bukhari — Book of Maghazi, Battle of Uhud section",
+      "reliabilityNote": "Canonical narrations describing the archers' hill and aftermath.",
+      "locator": "Sahih al-Bukhari #4043",
+      "edition": "Sunnah.com",
+      "verified": true,
+      "url": "https://sunnah.com/bukhari:4043"
     },
     {
       "sourceId": "al-tabari-tarikh",
-      "section": "al-Tabari, Tarikh — Year 3 AH section (verify)",
-      "reliabilityNote": "Detailed annalistic reconstruction."
+      "section": "al-Tabari, Tarikh — Year 3 AH section",
+      "reliabilityNote": "Detailed annalistic reconstruction.",
+      "locator": "Year 3 AH section",
+      "edition": "Tarikh / SUNY Press History of al-Tabari",
+      "verified": false
     }
   ],
   "storyFiles": {

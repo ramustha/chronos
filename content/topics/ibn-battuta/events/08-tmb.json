@@ -27,7 +27,10 @@
     {
       "sourceId": "ibn-battuta-rihla",
       "section": "Ibn Battuta, The Rihla — Bilad al-Sudan (Mali) chapter",
-      "reliabilityNote": "Rich, consistent firsthand testimony of trans-Saharan trade and Malian court protocol."
+      "reliabilityNote": "Rich, consistent firsthand testimony of trans-Saharan trade and Malian court protocol.",
+      "locator": "Bilad al-Sudan (Mali) chapter",
+      "edition": "H.A.R. Gibb (trans.), Hakluyt Society",
+      "verified": false
     }
   ],
   "storyFiles": {

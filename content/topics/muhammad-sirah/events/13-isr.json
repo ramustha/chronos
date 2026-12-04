@@ -26,19 +26,29 @@
   "sources": [
     {
       "sourceId": "quran",
-      "section": "Qur'an, Surah al-Isra' (opening verse) & Surah al-Najm (verify)",
-      "url": "https://quran.com/17",
-      "reliabilityNote": "Primary scriptural basis for the Night Journey."
+      "section": "Qur'an, Surah al-Isra' (opening verse) & Surah al-Najm",
+      "url": "https://quran.com/17/1",
+      "reliabilityNote": "Primary scriptural basis for the Night Journey.",
+      "locator": "QS 17:1",
+      "edition": "Quran.com",
+      "verified": true
     },
     {
       "sourceId": "sahih-bukhari",
-      "section": "Sahih al-Bukhari & Sahih Muslim — Book of Faith / Prayer, Isra' & Mi'raj narrations (verify)",
-      "reliabilityNote": "Multiple canonical narrations with minor variations in sequence and dating."
+      "section": "Sahih al-Bukhari & Sahih Muslim — Book of Faith / Prayer, Isra' & Mi'raj narrations",
+      "reliabilityNote": "Multiple canonical narrations with minor variations in sequence and dating.",
+      "locator": "Sahih al-Bukhari #3887; #349",
+      "edition": "Sunnah.com",
+      "verified": true,
+      "url": "https://sunnah.com/bukhari:3887"
     },
     {
       "sourceId": "ibn-ishaq-sirah",
-      "section": "Ibn Ishaq / Ibn Hisham, Sirah — The Night Journey section (verify)",
-      "reliabilityNote": "Notes differing early opinions on physical vs. visionary experience."
+      "section": "Ibn Ishaq / Ibn Hisham, Sirah — The Night Journey section",
+      "reliabilityNote": "Notes differing early opinions on physical vs. visionary experience.",
+      "locator": "pp. 181–187",
+      "edition": "Oxford trans. A. Guillaume (1955)",
+      "verified": true
     }
   ]
 }

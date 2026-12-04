@@ -25,7 +25,10 @@
   "references": [
     {
       "sourceId": "ibn-battuta-rihla",
-      "section": "Ibn Battuta — The Rihla, Egypt chapter"
+      "section": "Ibn Battuta — The Rihla, Egypt chapter",
+      "locator": "The Rihla, Egypt chapter",
+      "edition": "H.A.R. Gibb (trans.), Hakluyt Society",
+      "verified": false
     }
   ]
 }

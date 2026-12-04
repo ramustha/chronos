@@ -27,7 +27,10 @@
     {
       "sourceId": "ibn-battuta-rihla",
       "section": "Ibn Battuta, The Rihla — al-Andalus chapter",
-      "reliabilityNote": "Ibn Juzayy personally corroborates their meeting in Granada."
+      "reliabilityNote": "Ibn Juzayy personally corroborates their meeting in Granada.",
+      "locator": "al-Andalus chapter",
+      "edition": "H.A.R. Gibb (trans.), Hakluyt Society",
+      "verified": false
     }
   ]
 }

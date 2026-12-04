@@ -25,7 +25,11 @@
   "references": [
     {
       "sourceId": "sahih-bukhari",
-      "section": "Sahih al-Bukhari — Book of Conditions, Hudaybiyyah (verify)"
+      "section": "Sahih al-Bukhari — Book of Conditions, Hudaybiyyah",
+      "locator": "Sahih al-Bukhari #2731–2732",
+      "edition": "Sunnah.com",
+      "verified": true,
+      "url": "https://sunnah.com/bukhari:2731"
     }
   ]
 }

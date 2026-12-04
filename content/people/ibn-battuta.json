@@ -39,11 +39,17 @@
   "references": [
     {
       "sourceId": "ross-dunn-ibn-battuta",
-      "section": "Ross E. Dunn — The Adventures of Ibn Battuta"
+      "section": "Ross E. Dunn — The Adventures of Ibn Battuta",
+      "locator": "Ch. 1–14",
+      "edition": "UC Press (2012)",
+      "verified": true
     },
     {
       "sourceId": "ibn-battuta-rihla",
-      "section": "H.A.R. Gibb (trans.) — The Travels of Ibn Battuta (Hakluyt Society)"
+      "section": "H.A.R. Gibb (trans.) — The Travels of Ibn Battuta (Hakluyt Society)",
+      "locator": "The Travels of Ibn Battuta (Hakluyt Society)",
+      "edition": "H.A.R. Gibb (trans.), Hakluyt Society",
+      "verified": false
     }
   ]
 }

@@ -28,14 +28,21 @@
   "sources": [
     {
       "sourceId": "quran",
-      "section": "Qur'an, Surah al-Tawbah (references to the Hour of Hardship; verify)",
-      "url": "https://quran.com/9",
-      "reliabilityNote": "Contemporary scriptural reflection on the expedition."
+      "section": "Qur'an, Surah al-Tawbah (references to the Hour of Hardship)",
+      "url": "https://quran.com/9/117",
+      "reliabilityNote": "Contemporary scriptural reflection on the expedition.",
+      "locator": "QS 9:117",
+      "edition": "Quran.com",
+      "verified": true
     },
     {
       "sourceId": "sahih-bukhari",
-      "section": "Sahih al-Bukhari & Sahih Muslim — Book of Maghazi, Tabuk expedition (verify)",
-      "reliabilityNote": "Includes the well-known account of Ka'b ibn Malik."
+      "section": "Sahih al-Bukhari & Sahih Muslim — Book of Maghazi, Tabuk expedition",
+      "reliabilityNote": "Includes the well-known account of Ka'b ibn Malik.",
+      "locator": "Sahih al-Bukhari #4416",
+      "edition": "Sunnah.com",
+      "verified": true,
+      "url": "https://sunnah.com/bukhari:4416"
     }
   ]
 }

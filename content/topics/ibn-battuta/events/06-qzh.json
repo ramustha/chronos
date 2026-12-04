@@ -26,12 +26,18 @@
     {
       "sourceId": "ibn-battuta-rihla",
       "section": "Ibn Battuta, The Rihla — China chapters",
-      "reliabilityNote": "Contains chronological compressions and place-name ambiguities."
+      "reliabilityNote": "Contains chronological compressions and place-name ambiguities.",
+      "locator": "China chapters",
+      "edition": "H.A.R. Gibb (trans.), Hakluyt Society",
+      "verified": false
     },
     {
       "sourceId": "ross-dunn-ibn-battuta",
       "section": "Ross E. Dunn, The Adventures of Ibn Battuta — China chapter",
-      "reliabilityNote": "Reviews arguments for and against the full China itinerary."
+      "reliabilityNote": "Reviews arguments for and against the full China itinerary.",
+      "locator": "Ch. 11 (China)",
+      "edition": "UC Press (2012)",
+      "verified": true
     }
   ],
   "storyFiles": {

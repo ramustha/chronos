@@ -35,8 +35,12 @@ function normalizeSource(src) {
   }
   return {
     sourceId: src?.sourceId || null,
+    editUrl: src?.editUrl || null,
     kind: String(src?.kind || src?.type || "Source"),
     name: String(src?.name || src?.title || "Unnamed source"),
+    locator: src?.locator || null,
+    edition: src?.edition || null,
+    verified: src?.verified !== undefined ? Boolean(src.verified) : null,
     url: src?.url || null,
     publisher: src?.publisher || null,
     century: src?.century || null,
@@ -62,6 +66,9 @@ function normalizeEvent(raw, index) {
   return {
     id: String(raw.id || `evt-${index + 1}`),
     sourceFile: raw.sourceFile || null,
+    editUrl: raw.editUrl || null,
+    placeEditUrl: raw.placeEditUrl || null,
+    storyEditUrls: raw.storyEditUrls || null,
     year,
     placeId: raw.placeId || null,
     peopleIds: Array.isArray(raw.peopleIds) ? raw.peopleIds.map(String) : [],
@@ -163,6 +170,7 @@ export function normalizeDataset(raw) {
           from: l.from,
           to: l.to,
           type: l.type === "cause" || l.type === "related" ? l.type : "sequence",
+          editUrl: l.editUrl || null,
           label: String(l.label || l.type || "linked to"),
           note: l.note ? String(l.note) : null,
           sources: Array.isArray(l.sources) ? l.sources.map(normalizeSource) : []
@@ -206,6 +214,7 @@ export function normalizeDataset(raw) {
       if (!p || typeof p !== "object") continue;
       peopleProfiles[name] = {
         id: p.id ? String(p.id) : null,
+        editUrl: p.editUrl ? String(p.editUrl) : null,
         role: p.role ? String(p.role) : "",
         lifespan: p.lifespan ? String(p.lifespan) : "",
         bio: p.bio ? String(p.bio) : "",
@@ -223,6 +232,8 @@ export function normalizeDataset(raw) {
 
   return {
     id: String(raw.id || "custom-dataset"),
+    editUrl: raw.editUrl || null,
+    contributeUrl: raw.contributeUrl || null,
     title: String(raw.title || "Custom Historical Timeline"),
     subtitle: String(raw.subtitle || `${events.length} geo-located events`),
     category: String(raw.category || "Custom Dataset"),

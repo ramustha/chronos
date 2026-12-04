@@ -26,7 +26,10 @@
     {
       "sourceId": "nasa-archives",
       "section": "NASA History — Sputnik & Korolev Biography",
-      "url": "https://www.nasa.gov/history/sputnik/"
+      "url": "https://www.nasa.gov/history/sputnik/",
+      "locator": "Sputnik & Korolev Biography",
+      "edition": "Official Agency Archive",
+      "verified": true
     }
   ]
 }

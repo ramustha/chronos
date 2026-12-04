@@ -32,7 +32,11 @@
   "references": [
     {
       "sourceId": "sahih-bukhari",
-      "section": "Sahih al-Bukhari & Sahih Muslim — Narrations of Aishah (verify)"
+      "section": "Sahih al-Bukhari & Sahih Muslim — Narrations of Aishah",
+      "locator": "Sahih al-Bukhari #3; #3231; #4449",
+      "edition": "Sunnah.com",
+      "verified": true,
+      "url": "https://sunnah.com/bukhari:3"
     }
   ]
 }
