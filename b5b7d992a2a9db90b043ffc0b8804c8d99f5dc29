@@ -1,0 +1,59 @@
+scripts/validate-content.mjs
+  d64b82b5f267598d 212-282
+index.html
+  d64b82b5f267598d 81,83-87,193-196,198,207
+package.json
+  d64b82b5f267598d 11
+js/schema-normalizer.js
+  d64b82b5f267598d 254-261
+schema/family-tree.schema.json
+  d64b82b5f267598d 1-140
+js/i18n.js
+  d64b82b5f267598d 115-123,242-250,339-365,379
+docs/SCHEMA.md
+  d64b82b5f267598d 120-122
+js/app.js
+  d64b82b5f267598d 6,31,33,50,76,82-83,564,566,572-581,609-610,666-670,677-716,1909-1911,1915,1918-1938,1947,1951-2021,2210-2222,2229-2240,2243
+public/data/i18n/id.json
+  d64b82b5f267598d 868-1447,1664-1665,1947-1948
+public/data/ibn-battuta.json
+  d64b82b5f267598d 707-708
+public/data/muhammad-sirah.json
+  d64b82b5f267598d 2956-4430
+public/data/spaceflight-milestones.json
+  d64b82b5f267598d 779-780
+.github/workflows/pr-validate.yml
+  d64b82b5f267598d 30
+css/styles.css
+  d64b82b5f267598d 2574-2859
+AGENTS.md
+  d64b82b5f267598d 30
+js/family-tree-view.js
+  d64b82b5f267598d 1-316
+content/topics/muhammad-sirah/family-tree.json
+  d64b82b5f267598d 1-513
+scripts/build-content.mjs
+  d64b82b5f267598d 230-302,329-330,356-357
+.agents/skills/chronos-content/SKILL.md
+  d64b82b5f267598d 157-159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.23",
+  "base_commit_sha": "b5b7d992a2a9db90b043ffc0b8804c8d99f5dc29",
+  "prompts": {
+    "d64b82b5f267598d": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "7a362629-854e-4bab-ae29-7df8991fe798",
+        "model": "unknown"
+      },
+      "human_author": "Ramadhani Musthofa <13850126+ramustha@users.noreply.github.com>",
+      "messages": [],
+      "total_additions": 3734,
+      "total_deletions": 18,
+      "accepted_lines": 3734,
+      "overriden_lines": 0
+    }
+  }
+}
