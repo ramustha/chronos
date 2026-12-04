@@ -1,7 +1,7 @@
 {
   "id": "muhammad-sirah",
-  "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/topic.json",
-  "contributeUrl": "https://github.com/ramustha/chronos/tree/feat/initial-chronos/content/topics/muhammad-sirah",
+  "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/topic.json",
+  "contributeUrl": "https://github.com/ramustha/chronos/tree/main/content/topics/muhammad-sirah",
   "title": "Life of Prophet Muhammad ﷺ",
   "subtitle": "Interactive geographic timeline of the Sirah — Mecca, Medina & Arabia",
   "category": "Classical Biography",
@@ -65,11 +65,11 @@
     {
       "id": "bir",
       "sourceFile": "01-bir.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/01-bir.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/mecca.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/01-bir.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/mecca.json",
       "storyEditUrls": {
-        "en": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/01-bir.en.md",
-        "id": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/01-bir.id.md"
+        "en": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/01-bir.en.md",
+        "id": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/01-bir.id.md"
       },
       "year": 570,
       "placeId": "mecca",
@@ -95,7 +95,7 @@
       "sources": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham, Sirah — Birth and Ancestry section",
           "locator": "pp. 69–71",
@@ -108,7 +108,7 @@
         },
         {
           "sourceId": "ibn-sad-tabaqat",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-sad-tabaqat.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-sad-tabaqat.json",
           "kind": "Early biography",
           "name": "Ibn Sa'd, Kitab al-Tabaqat al-Kabir — Early Life section",
           "locator": "Early Life section",
@@ -128,8 +128,8 @@
     {
       "id": "inf",
       "sourceFile": "02-inf.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/02-inf.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/territory-of-banu-sa-d.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/02-inf.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/territory-of-banu-sa-d.json",
       "storyEditUrls": {
         "en": null,
         "id": null
@@ -158,7 +158,7 @@
       "sources": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham, Sirah — Fosterage with Halimah section",
           "locator": "pp. 72–74",
@@ -171,7 +171,7 @@
         },
         {
           "sourceId": "ibn-sad-tabaqat",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-sad-tabaqat.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-sad-tabaqat.json",
           "kind": "Early biography",
           "name": "Ibn Sa'd, Tabaqat — Infancy section",
           "locator": "Infancy section",
@@ -187,8 +187,8 @@
     {
       "id": "abw",
       "sourceFile": "03-abw.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/03-abw.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/al-abwa.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/03-abw.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/al-abwa.json",
       "storyEditUrls": {
         "en": null,
         "id": null
@@ -217,7 +217,7 @@
       "sources": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham, Sirah — Death of Aminah section",
           "locator": "Death of Aminah section",
@@ -230,7 +230,7 @@
         },
         {
           "sourceId": "ibn-sad-tabaqat",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-sad-tabaqat.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-sad-tabaqat.json",
           "kind": "Early biography",
           "name": "Ibn Sa'd, Tabaqat — Orphanhood section",
           "locator": "Orphanhood section",
@@ -246,8 +246,8 @@
     {
       "id": "abd",
       "sourceFile": "04-abd.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/04-abd.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/mecca.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/04-abd.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/mecca.json",
       "storyEditUrls": {
         "en": null,
         "id": null
@@ -276,7 +276,7 @@
       "sources": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham, Sirah — Guardianship of Abu Talib section",
           "locator": "Guardianship of Abu Talib section",
@@ -289,7 +289,7 @@
         },
         {
           "sourceId": "quran",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/quran.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/quran.json",
           "kind": "Qur'an",
           "name": "Qur'an, Surah al-Duha (allusion to orphanhood and shelter)",
           "locator": "QS 93:6",
@@ -305,8 +305,8 @@
     {
       "id": "bah",
       "sourceFile": "05-bah.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/05-bah.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/busra.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/05-bah.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/busra.json",
       "storyEditUrls": {
         "en": null,
         "id": null
@@ -335,7 +335,7 @@
       "sources": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham, Sirah — Journey to Syria & Bahira section",
           "locator": "pp. 79–81",
@@ -348,7 +348,7 @@
         },
         {
           "sourceId": "jami-tirmidhi",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/jami-tirmidhi.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/jami-tirmidhi.json",
           "kind": "Hadith",
           "name": "Jami' al-Tirmidhi — Chapters on Virtues (Manaqib)",
           "locator": "Jami' at-Tirmidhi #3620",
@@ -361,7 +361,7 @@
         },
         {
           "sourceId": "al-tabari-tarikh",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/al-tabari-tarikh.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/al-tabari-tarikh.json",
           "kind": "Chronicle",
           "name": "al-Tabari, Tarikh al-Rusul wa'l-Muluk — Pre-prophetic era section",
           "locator": "Pre-prophetic era section",
@@ -377,8 +377,8 @@
     {
       "id": "kha",
       "sourceFile": "06-kha.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/06-kha.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/mecca.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/06-kha.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/mecca.json",
       "storyEditUrls": {
         "en": null,
         "id": null
@@ -405,7 +405,7 @@
       "sources": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham, Sirah — Marriage to Khadijah section",
           "locator": "p. 82",
@@ -418,7 +418,7 @@
         },
         {
           "sourceId": "ibn-sad-tabaqat",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-sad-tabaqat.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-sad-tabaqat.json",
           "kind": "Early biography",
           "name": "Ibn Sa'd, Tabaqat — Biography of Khadijah section",
           "locator": "Biography of Khadijah section",
@@ -434,8 +434,8 @@
     {
       "id": "bla",
       "sourceFile": "07-bla.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/07-bla.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/mecca.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/07-bla.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/mecca.json",
       "storyEditUrls": {
         "en": null,
         "id": null
@@ -462,7 +462,7 @@
       "sources": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham, Sirah — Rebuilding of the Ka'bah section",
           "locator": "pp. 84–87",
@@ -475,7 +475,7 @@
         },
         {
           "sourceId": "musnad-ahmad",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/musnad-ahmad.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/musnad-ahmad.json",
           "kind": "Hadith",
           "name": "Musnad Ahmad — Reports on rebuilding the Ka'bah",
           "locator": "Reports on rebuilding the Ka'bah",
@@ -491,11 +491,11 @@
     {
       "id": "hir",
       "sourceFile": "08-hir.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/08-hir.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/jabal-al-nur.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/08-hir.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/jabal-al-nur.json",
       "storyEditUrls": {
-        "en": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/08-hir.en.md",
-        "id": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/08-hir.id.md"
+        "en": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/08-hir.en.md",
+        "id": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/08-hir.id.md"
       },
       "year": 610,
       "placeId": "jabal-al-nur",
@@ -521,7 +521,7 @@
       "sources": [
         {
           "sourceId": "quran",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/quran.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/quran.json",
           "kind": "Qur'an",
           "name": "Qur'an, Surah al-'Alaq & Surah al-Qadr",
           "locator": "QS 96:1–5",
@@ -534,7 +534,7 @@
         },
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari & Sahih Muslim — Book of Revelation (Bad' al-Wahy)",
           "locator": "Sahih al-Bukhari #3",
@@ -547,7 +547,7 @@
         },
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham, Sirah — Beginning of Revelation section",
           "locator": "Beginning of Revelation section",
@@ -567,11 +567,11 @@
     {
       "id": "pre",
       "sourceFile": "09-pre.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/09-pre.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/mecca.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/09-pre.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/mecca.json",
       "storyEditUrls": {
-        "en": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/09-pre.en.md",
-        "id": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/09-pre.id.md"
+        "en": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/09-pre.en.md",
+        "id": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/09-pre.id.md"
       },
       "year": 613,
       "placeId": "mecca",
@@ -601,7 +601,7 @@
       "sources": [
         {
           "sourceId": "quran",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/quran.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/quran.json",
           "kind": "Qur'an",
           "name": "Qur'an, Surah al-Hijr & Surah al-Shu'ara' (command to proclaim openly)",
           "locator": "QS 15:94; 26:214",
@@ -614,7 +614,7 @@
         },
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari — Book of Tafsir, Mount Safa narration",
           "locator": "Sahih al-Bukhari #4971",
@@ -627,7 +627,7 @@
         },
         {
           "sourceId": "al-tabari-tarikh",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/al-tabari-tarikh.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/al-tabari-tarikh.json",
           "kind": "Chronicle",
           "name": "al-Tabari, Tarikh — Early Meccan Call section",
           "locator": "Early Meccan Call section",
@@ -647,11 +647,11 @@
     {
       "id": "aby",
       "sourceFile": "10-aby.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/10-aby.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/aksum.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/10-aby.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/aksum.json",
       "storyEditUrls": {
-        "en": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/10-aby.en.md",
-        "id": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/10-aby.id.md"
+        "en": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/10-aby.en.md",
+        "id": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/10-aby.id.md"
       },
       "year": 615,
       "placeId": "aksum",
@@ -679,7 +679,7 @@
       "sources": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham, Sirah — Migration to Abyssinia section",
           "locator": "Migration to Abyssinia section",
@@ -692,7 +692,7 @@
         },
         {
           "sourceId": "musnad-ahmad",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/musnad-ahmad.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/musnad-ahmad.json",
           "kind": "Hadith",
           "name": "Musnad Ahmad — Account of Umm Salamah on Abyssinia",
           "locator": "Account of Umm Salamah on Abyssinia",
@@ -712,8 +712,8 @@
     {
       "id": "boy",
       "sourceFile": "11-boy.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/11-boy.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/mecca.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/11-boy.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/mecca.json",
       "storyEditUrls": {
         "en": null,
         "id": null
@@ -746,7 +746,7 @@
       "sources": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham, Sirah — The Boycott Document section",
           "locator": "The Boycott Document section",
@@ -759,7 +759,7 @@
         },
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari — Book of Hajj / Campaigns (reference to the valley of Banu Kinanah)",
           "locator": "Sahih al-Bukhari #1590; #3882",
@@ -775,11 +775,11 @@
     {
       "id": "sor",
       "sourceFile": "12-sor.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/12-sor.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/ta-if.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/12-sor.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/ta-if.json",
       "storyEditUrls": {
-        "en": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/12-sor.en.md",
-        "id": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/12-sor.id.md"
+        "en": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/12-sor.en.md",
+        "id": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/12-sor.id.md"
       },
       "year": 619,
       "placeId": "ta-if",
@@ -807,7 +807,7 @@
       "sources": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham, Sirah — Deaths of Khadijah & Abu Talib; Journey to Ta'if",
           "locator": "p. 191",
@@ -820,7 +820,7 @@
         },
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari & Sahih Muslim — Narration on the hardest day at Ta'if",
           "locator": "Sahih al-Bukhari #3231",
@@ -840,8 +840,8 @@
     {
       "id": "isr",
       "sourceFile": "13-isr.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/13-isr.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/jerusalem.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/13-isr.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/jerusalem.json",
       "storyEditUrls": {
         "en": null,
         "id": null
@@ -868,7 +868,7 @@
       "sources": [
         {
           "sourceId": "quran",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/quran.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/quran.json",
           "kind": "Qur'an",
           "name": "Qur'an, Surah al-Isra' (opening verse) & Surah al-Najm",
           "locator": "QS 17:1",
@@ -881,7 +881,7 @@
         },
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari & Sahih Muslim — Book of Faith / Prayer, Isra' & Mi'raj narrations",
           "locator": "Sahih al-Bukhari #3887; #349",
@@ -894,7 +894,7 @@
         },
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham, Sirah — The Night Journey section",
           "locator": "pp. 181–187",
@@ -910,11 +910,11 @@
     {
       "id": "hij",
       "sourceFile": "14-hij.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/14-hij.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/medina.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/14-hij.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/medina.json",
       "storyEditUrls": {
-        "en": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/14-hij.en.md",
-        "id": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/14-hij.id.md"
+        "en": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/14-hij.en.md",
+        "id": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/14-hij.id.md"
       },
       "year": 622,
       "placeId": "medina",
@@ -942,7 +942,7 @@
       "sources": [
         {
           "sourceId": "quran",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/quran.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/quran.json",
           "kind": "Qur'an",
           "name": "Qur'an, Surah al-Tawbah (reference to the Cave during migration)",
           "locator": "QS 9:40",
@@ -955,7 +955,7 @@
         },
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari — Book of Virtues of the Ansar, Hijrah narrative",
           "locator": "Sahih al-Bukhari #3905–3906",
@@ -968,7 +968,7 @@
         },
         {
           "sourceId": "al-tabari-tarikh",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/al-tabari-tarikh.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/al-tabari-tarikh.json",
           "kind": "Chronicle",
           "name": "al-Tabari, Tarikh — Year 1 AH section",
           "locator": "Year 1 AH section",
@@ -988,11 +988,11 @@
     {
       "id": "con",
       "sourceFile": "15-con.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/15-con.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/medina.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/15-con.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/medina.json",
       "storyEditUrls": {
-        "en": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/15-con.en.md",
-        "id": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/15-con.id.md"
+        "en": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/15-con.en.md",
+        "id": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/15-con.id.md"
       },
       "year": 623,
       "placeId": "medina",
@@ -1020,7 +1020,7 @@
       "sources": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham, Sirah — Compact of Medina text",
           "locator": "pp. 231–233",
@@ -1033,7 +1033,7 @@
         },
         {
           "sourceId": "abu-ubayd-amwal",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/abu-ubayd-amwal.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/abu-ubayd-amwal.json",
           "kind": "Chronicle",
           "name": "Abu Ubayd, Kitab al-Amwal — Parallel version of the Medinan charter",
           "locator": "Parallel version of the Medinan charter",
@@ -1053,11 +1053,11 @@
     {
       "id": "bad",
       "sourceFile": "16-bad.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/16-bad.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/badr.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/16-bad.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/badr.json",
       "storyEditUrls": {
-        "en": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/16-bad.en.md",
-        "id": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/16-bad.id.md"
+        "en": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/16-bad.en.md",
+        "id": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/16-bad.id.md"
       },
       "year": 624,
       "placeId": "badr",
@@ -1089,7 +1089,7 @@
       "sources": [
         {
           "sourceId": "quran",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/quran.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/quran.json",
           "kind": "Qur'an",
           "name": "Qur'an, Surah Al 'Imran & Surah al-Anfal (explicit mention of Badr)",
           "locator": "QS 3:123; 8:5–19",
@@ -1102,7 +1102,7 @@
         },
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari & Sahih Muslim — Book of Maghazi (Military Expeditions), Badr",
           "locator": "Sahih al-Bukhari #3956",
@@ -1115,7 +1115,7 @@
         },
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham, Sirah — Battle of Badr section",
           "locator": "pp. 289–360",
@@ -1135,11 +1135,11 @@
     {
       "id": "uhu",
       "sourceFile": "17-uhu.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/17-uhu.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/mount-uhud.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/17-uhu.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/mount-uhud.json",
       "storyEditUrls": {
-        "en": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/17-uhu.en.md",
-        "id": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/17-uhu.id.md"
+        "en": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/17-uhu.en.md",
+        "id": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/17-uhu.id.md"
       },
       "year": 625,
       "placeId": "mount-uhud",
@@ -1167,7 +1167,7 @@
       "sources": [
         {
           "sourceId": "quran",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/quran.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/quran.json",
           "kind": "Qur'an",
           "name": "Qur'an, Surah Al 'Imran (verses reflecting on the setback at Uhud)",
           "locator": "QS 3:121–175",
@@ -1180,7 +1180,7 @@
         },
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari — Book of Maghazi, Battle of Uhud section",
           "locator": "Sahih al-Bukhari #4043",
@@ -1193,7 +1193,7 @@
         },
         {
           "sourceId": "al-tabari-tarikh",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/al-tabari-tarikh.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/al-tabari-tarikh.json",
           "kind": "Chronicle",
           "name": "al-Tabari, Tarikh — Year 3 AH section",
           "locator": "Year 3 AH section",
@@ -1213,11 +1213,11 @@
     {
       "id": "tre",
       "sourceFile": "18-tre.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/18-tre.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/medina.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/18-tre.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/medina.json",
       "storyEditUrls": {
-        "en": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/18-tre.en.md",
-        "id": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/18-tre.id.md"
+        "en": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/18-tre.en.md",
+        "id": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/18-tre.id.md"
       },
       "year": 627,
       "placeId": "medina",
@@ -1245,7 +1245,7 @@
       "sources": [
         {
           "sourceId": "quran",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/quran.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/quran.json",
           "kind": "Qur'an",
           "name": "Qur'an, Surah al-Ahzab (The Confederates)",
           "locator": "QS 33:9–27",
@@ -1258,7 +1258,7 @@
         },
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari & Sahih Muslim — Book of Maghazi, Battle of the Trench",
           "locator": "Sahih al-Bukhari #4100",
@@ -1278,11 +1278,11 @@
     {
       "id": "hud",
       "sourceFile": "19-hud.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/19-hud.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/al-hudaybiyyah.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/19-hud.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/al-hudaybiyyah.json",
       "storyEditUrls": {
-        "en": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/19-hud.en.md",
-        "id": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/19-hud.id.md"
+        "en": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/19-hud.en.md",
+        "id": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/19-hud.id.md"
       },
       "year": 628,
       "placeId": "al-hudaybiyyah",
@@ -1310,7 +1310,7 @@
       "sources": [
         {
           "sourceId": "quran",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/quran.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/quran.json",
           "kind": "Qur'an",
           "name": "Qur'an, Surah al-Fath (The Victory; associated with Hudaybiyyah)",
           "locator": "QS 48:1–29",
@@ -1323,7 +1323,7 @@
         },
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari — Book of Conditions (al-Shurut), Hudaybiyyah treaty",
           "locator": "Sahih al-Bukhari #2731–2732",
@@ -1343,11 +1343,11 @@
     {
       "id": "mec",
       "sourceFile": "20-mec.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/20-mec.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/mecca.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/20-mec.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/mecca.json",
       "storyEditUrls": {
-        "en": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/20-mec.en.md",
-        "id": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/20-mec.id.md"
+        "en": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/20-mec.en.md",
+        "id": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/20-mec.id.md"
       },
       "year": 630,
       "placeId": "mecca",
@@ -1375,7 +1375,7 @@
       "sources": [
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari & Sahih Muslim — Book of Maghazi, Conquest of Mecca",
           "locator": "Sahih al-Bukhari #4276; #4280; #4287",
@@ -1388,7 +1388,7 @@
         },
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham, Sirah — Conquest of Mecca section",
           "locator": "pp. 540–560",
@@ -1401,7 +1401,7 @@
         },
         {
           "sourceId": "al-tabari-tarikh",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/al-tabari-tarikh.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/al-tabari-tarikh.json",
           "kind": "Chronicle",
           "name": "al-Tabari, Tarikh — Year 8 AH section",
           "locator": "Year 8 AH section",
@@ -1421,8 +1421,8 @@
     {
       "id": "tab",
       "sourceFile": "21-tab.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/21-tab.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/tabuk.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/21-tab.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/tabuk.json",
       "storyEditUrls": {
         "en": null,
         "id": null
@@ -1453,7 +1453,7 @@
       "sources": [
         {
           "sourceId": "quran",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/quran.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/quran.json",
           "kind": "Qur'an",
           "name": "Qur'an, Surah al-Tawbah (references to the Hour of Hardship)",
           "locator": "QS 9:117",
@@ -1466,7 +1466,7 @@
         },
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari & Sahih Muslim — Book of Maghazi, Tabuk expedition",
           "locator": "Sahih al-Bukhari #4416",
@@ -1482,11 +1482,11 @@
     {
       "id": "far",
       "sourceFile": "22-far.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/22-far.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/plain-of-arafat.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/22-far.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/plain-of-arafat.json",
       "storyEditUrls": {
-        "en": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/22-far.en.md",
-        "id": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/22-far.id.md"
+        "en": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/22-far.en.md",
+        "id": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/22-far.id.md"
       },
       "year": 632,
       "placeId": "plain-of-arafat",
@@ -1516,7 +1516,7 @@
       "sources": [
         {
           "sourceId": "quran",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/quran.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/quran.json",
           "kind": "Qur'an",
           "name": "Qur'an, Surah al-Ma'idah (perfection of religion verse associated with Arafat)",
           "locator": "QS 5:3",
@@ -1529,7 +1529,7 @@
         },
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih Muslim — Book of Pilgrimage (Jabir's narration of the Hajj); Sahih al-Bukhari",
           "locator": "Sahih al-Bukhari #4406; #1741; Sahih Muslim #1218a",
@@ -1542,7 +1542,7 @@
         },
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham, Sirah — The Farewell Pilgrimage section",
           "locator": "pp. 649–651",
@@ -1562,11 +1562,11 @@
     {
       "id": "dea",
       "sourceFile": "23-dea.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/23-dea.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/medina.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/23-dea.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/medina.json",
       "storyEditUrls": {
-        "en": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/23-dea.en.md",
-        "id": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/events/23-dea.id.md"
+        "en": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/23-dea.en.md",
+        "id": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/events/23-dea.id.md"
       },
       "year": 632,
       "placeId": "medina",
@@ -1598,7 +1598,7 @@
       "sources": [
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari & Sahih Muslim — Book of Maghazi / Final Illness & Passing",
           "locator": "Sahih al-Bukhari #4449",
@@ -1611,7 +1611,7 @@
         },
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham, Sirah — Illness and Passing section",
           "locator": "pp. 679–689",
@@ -1624,7 +1624,7 @@
         },
         {
           "sourceId": "al-tabari-tarikh",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/al-tabari-tarikh.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/al-tabari-tarikh.json",
           "kind": "Chronicle",
           "name": "al-Tabari, Tarikh — Year 11 AH section",
           "locator": "Year 11 AH section",
@@ -1647,13 +1647,13 @@
       "from": "pre",
       "to": "hir",
       "type": "cause",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/links.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/links.json",
       "label": "built on",
       "note": "Public proclamation grew directly out of the Meccan revelations that began at Cave Hira.",
       "sources": [
         {
           "sourceId": "quran",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/quran.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/quran.json",
           "kind": "Qur'an",
           "name": "Surah al-'Alaq & Surah al-Hijr",
           "locator": "QS 96:1–5; 15:94",
@@ -1666,7 +1666,7 @@
         },
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari — Book of Revelation & Tafsir",
           "locator": "Sahih al-Bukhari #3; #4971",
@@ -1683,13 +1683,13 @@
       "from": "sor",
       "to": "hij",
       "type": "cause",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/links.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/links.json",
       "label": "persecution led to",
       "note": "Loss of Khadijah and Abu Talib plus rejection at Ta'if prompted outreach to Yathrib pilgrims and the Hijrah.",
       "sources": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham, Sirah — Ta'if & Aqabah sections",
           "locator": "Ta'if & Aqabah sections",
@@ -1702,7 +1702,7 @@
         },
         {
           "sourceId": "al-tabari-tarikh",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/al-tabari-tarikh.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/al-tabari-tarikh.json",
           "kind": "Chronicle",
           "name": "al-Tabari, Tarikh — Late Meccan & Year 1 AH",
           "locator": "Late Meccan & Year 1 AH",
@@ -1719,13 +1719,13 @@
       "from": "bad",
       "to": "uhu",
       "type": "cause",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/links.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/links.json",
       "label": "retaliation for",
       "note": "Quraysh launched the Uhud campaign explicitly to avenge their defeat and losses at Badr.",
       "sources": [
         {
           "sourceId": "quran",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/quran.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/quran.json",
           "kind": "Qur'an",
           "name": "Surah Al 'Imran (reflections linking Badr & Uhud)",
           "locator": "QS 3:121–123",
@@ -1738,7 +1738,7 @@
         },
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari — Book of Maghazi",
           "locator": "Sahih al-Bukhari #3956; #4043",
@@ -1755,13 +1755,13 @@
       "from": "hud",
       "to": "mec",
       "type": "cause",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/links.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/links.json",
       "label": "truce broken, led to",
       "note": "Violation of the Hudaybiyyah truce against Banu Khuza'ah triggered the march on Mecca.",
       "sources": [
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari — Book of Maghazi, Conquest of Mecca",
           "locator": "Sahih al-Bukhari #4276; #4280; #4287",
@@ -1774,7 +1774,7 @@
         },
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham, Sirah — Breach of Hudaybiyyah",
           "locator": "pp. 499–507; 540–560",
@@ -1791,7 +1791,7 @@
   "people": {
     "Muhammad ﷺ": {
       "id": "muhammad-pbuh",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/muhammad-pbuh.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/muhammad-pbuh.json",
       "role": "Prophet & Messenger of Islam",
       "lifespan": "c. 570–632 CE",
       "bio": "Born in Mecca into the Banu Hashim clan of Quraysh, Muhammad ﷺ was known for honesty (al-Amin) before receiving the first Qur'anic revelation around c. 610 CE. After years of Meccan opposition, he migrated to Medina in 622 CE, establishing a united community that reshaped Arabian society and world history.",
@@ -1824,7 +1824,7 @@
       "references": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham — al-Sirah al-Nabawiyyah (trans. A. Guillaume)",
           "locator": "pp. 69–689 (complete Sirah)",
@@ -1837,7 +1837,7 @@
         },
         {
           "sourceId": "martin-lings-muhammad",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/martin-lings-muhammad.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/martin-lings-muhammad.json",
           "kind": "Academic",
           "name": "Martin Lings — Muhammad: His Life Based on the Earliest Sources",
           "locator": "Muhammad: His Life Based on the Earliest Sources",
@@ -1852,7 +1852,7 @@
     },
     "Aminah bint Wahb": {
       "id": "aminah-bint-wahb",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/aminah-bint-wahb.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/aminah-bint-wahb.json",
       "role": "Mother of Prophet Muhammad ﷺ",
       "lifespan": "d. c. 576 CE (approximate)",
       "bio": "Daughter of Wahb ibn Abd Manaf of the Banu Zuhrah clan of Quraysh and wife of Abdullah ibn Abd al-Muttalib. After Abdullah passed away before or shortly after their son's birth, she raised young Muhammad ﷺ until falling ill and passing away at al-Abwa' on a return trip from Yathrib.",
@@ -1873,7 +1873,7 @@
       "references": [
         {
           "sourceId": "ibn-sad-tabaqat",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-sad-tabaqat.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-sad-tabaqat.json",
           "kind": "Early biography",
           "name": "Ibn Sa'd — Tabaqat, Early Life section",
           "locator": "Tabaqat, Early Life section",
@@ -1888,7 +1888,7 @@
     },
     "Abd al-Muttalib": {
       "id": "abd-al-muttalib",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/abd-al-muttalib.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/abd-al-muttalib.json",
       "role": "Paternal Grandfather & Elder of Quraysh",
       "lifespan": "c. 497–578 CE (approximate)",
       "bio": "Respected patriarch of Banu Hashim and custodian of the Zamzam well in Mecca. Following the deaths of Abdullah and Aminah, he lovingly cared for his orphaned grandson Muhammad ﷺ until passing away around c. 578 CE, entrusting guardianship to Abu Talib.",
@@ -1913,7 +1913,7 @@
       "references": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham — Sirah, Ancestry & Childhood",
           "locator": "pp. 69–71",
@@ -1928,7 +1928,7 @@
     },
     "Halimah al-Sa'diyyah": {
       "id": "halimah-al-sa-diyyah",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/halimah-al-sa-diyyah.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/halimah-al-sa-diyyah.json",
       "role": "Foster Mother (Wet-Nurse) from Banu Sa'd",
       "lifespan": "6th–7th c. CE",
       "bio": "A woman of the highland Banu Sa'd tribe who nursed and raised young Muhammad ﷺ in the clear desert air during his early childhood years. Classical biographies record lifelong affection and respect shown to her and her family by the Prophet ﷺ.",
@@ -1945,7 +1945,7 @@
       "references": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham — Sirah, Fosterage section",
           "locator": "pp. 72–74",
@@ -1960,7 +1960,7 @@
     },
     "Umm Ayman": {
       "id": "umm-ayman",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/umm-ayman.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/umm-ayman.json",
       "role": "Caretaker & Early Companion (Barakah)",
       "lifespan": "d. c. 645 CE (approximate)",
       "bio": "Abyssinian-born caretaker (Barakah) who served Abdullah and Aminah, brought the orphaned six-year-old Muhammad ﷺ safely back to Mecca from al-Abwa', and remained cherished like a second mother throughout his life. Later married Zayd ibn Harithah.",
@@ -1981,7 +1981,7 @@
       "references": [
         {
           "sourceId": "ibn-sad-tabaqat",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-sad-tabaqat.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-sad-tabaqat.json",
           "kind": "Early biography",
           "name": "Ibn Sa'd — Tabaqat, Women's Volume",
           "locator": "Tabaqat, Women's Volume",
@@ -1996,7 +1996,7 @@
     },
     "Abu Talib": {
       "id": "abu-talib",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/abu-talib.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/abu-talib.json",
       "role": "Paternal Uncle & Clan Leader of Banu Hashim",
       "lifespan": "c. 535–619 CE (approximate)",
       "bio": "Son of Abd al-Muttalib and father of Ali and Ja'far, Abu Talib became Muhammad's ﷺ guardian around c. 578 CE. As head of Banu Hashim, he staunchly protected his nephew throughout Meccan opposition and the clan boycott until his death in c. 619 CE.",
@@ -2021,7 +2021,7 @@
       "references": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham — Sirah, Guardianship & Boycott sections",
           "locator": "Sirah, Guardianship & Boycott sections",
@@ -2036,7 +2036,7 @@
     },
     "Bahira": {
       "id": "bahira",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/bahira.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/bahira.json",
       "role": "Christian Monk of Busra (Traditional Account)",
       "lifespan": "Late 6th c. CE (contested account)",
       "bio": "According to classical Sirah and chronicle narratives, a Christian monk living near Busra in Syria who hosted Abu Talib's caravan and noted signs of prophethood in young Muhammad ﷺ. Both classical hadith critics and modern historians debate the historicity and textual details of the story.",
@@ -2053,7 +2053,7 @@
       "references": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham — Sirah, Bahira section",
           "locator": "pp. 79–81",
@@ -2068,7 +2068,7 @@
     },
     "Khadijah bint Khuwaylid": {
       "id": "khadijah-bint-khuwaylid",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/khadijah-bint-khuwaylid.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/khadijah-bint-khuwaylid.json",
       "role": "First Wife & First Believer",
       "lifespan": "c. 555–619 CE (approximate)",
       "bio": "A prominent and independent Meccan merchant who employed Muhammad ﷺ to lead her trade caravans before marrying him around c. 595 CE. She stood by him at the moment of the first revelation, comforted him, and sustained the early community with her wealth and counsel until her passing in the Year of Sorrow.",
@@ -2093,7 +2093,7 @@
       "references": [
         {
           "sourceId": "ibn-sad-tabaqat",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-sad-tabaqat.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-sad-tabaqat.json",
           "kind": "Early biography",
           "name": "Ibn Sa'd — Kitab al-Tabaqat al-Kabir (Women's Volume)",
           "locator": "Kitab al-Tabaqat al-Kabir (Women's Volume)",
@@ -2106,7 +2106,7 @@
         },
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari — Book of Virtues of the Companions",
           "locator": "Sahih al-Bukhari #3816",
@@ -2121,7 +2121,7 @@
     },
     "Quraysh clans": {
       "id": "quraysh-clans",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/quraysh-clans.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/quraysh-clans.json",
       "role": "Ruling Tribal Confederation of Mecca",
       "lifespan": "6th–7th c. CE",
       "bio": "The dominant mercantile tribe of Mecca and custodians of the Ka'bah sanctuary, composed of multiple clans including Banu Hashim, Banu Umayyah, and Banu Makhzum. Leading factions initially resisted Muhammad's ﷺ monotheistic message before reconciling at the Conquest of Mecca in 630 CE.",
@@ -2142,7 +2142,7 @@
       "references": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham — Sirah",
           "locator": "Sirah",
@@ -2157,7 +2157,7 @@
     },
     "Waraqah ibn Nawfal": {
       "id": "waraqah-ibn-nawfal",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/waraqah-ibn-nawfal.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/waraqah-ibn-nawfal.json",
       "role": "Meccan Monotheist Scholar & Cousin of Khadijah",
       "lifespan": "d. c. 610–611 CE (approximate)",
       "bio": "An elderly, learned cousin of Khadijah bint Khuwaylid who studied earlier Jewish and Christian scriptures in Mecca. When Khadijah brought Muhammad ﷺ to him after the first revelation at Cave Hira, Waraqah affirmed the experience and foretold Meccan opposition before passing away soon after.",
@@ -2174,7 +2174,7 @@
       "references": [
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari — Book of Revelation",
           "locator": "Sahih al-Bukhari #3",
@@ -2189,7 +2189,7 @@
     },
     "Abu Bakr": {
       "id": "abu-bakr",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/abu-bakr.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/abu-bakr.json",
       "role": "Closest Companion & First Caliph",
       "lifespan": "c. 573–634 CE",
       "bio": "A respected Meccan merchant and genealogist known as al-Siddiq (the Truthful), Abu Bakr was among the earliest believers, freed enslaved converts, and accompanied Muhammad ﷺ during the perilous Hijrah to Medina. He stood beside him across the Medinan campaigns and became the first successor (Caliph) after 632 CE.",
@@ -2210,7 +2210,7 @@
       "references": [
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari — Book of Virtues of the Companions",
           "locator": "Sahih al-Bukhari #3654",
@@ -2223,7 +2223,7 @@
         },
         {
           "sourceId": "al-tabari-tarikh",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/al-tabari-tarikh.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/al-tabari-tarikh.json",
           "kind": "Chronicle",
           "name": "al-Tabari — Tarikh, Year 11 AH section",
           "locator": "Tarikh, Year 11 AH section",
@@ -2238,7 +2238,7 @@
     },
     "Ali ibn Abi Talib": {
       "id": "ali-ibn-abi-talib",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/ali-ibn-abi-talib.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/ali-ibn-abi-talib.json",
       "role": "Cousin, Son-in-Law & Fourth Caliph",
       "lifespan": "c. 600–661 CE",
       "bio": "Raised in Muhammad's ﷺ household from childhood, Ali was among the earliest youths to embrace Islam. Known for courage and learning, he stayed in Mecca during the Hijrah night to return entrusted goods, fought prominently at Badr and subsequent campaigns, married Fatimah, and later served as the fourth Caliph.",
@@ -2263,7 +2263,7 @@
       "references": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham — Sirah",
           "locator": "Sirah",
@@ -2276,7 +2276,7 @@
         },
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari & Sahih Muslim — Virtues of Ali",
           "locator": "Sahih al-Bukhari #3701",
@@ -2291,7 +2291,7 @@
     },
     "Abu Lahab": {
       "id": "abu-lahab",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/abu-lahab.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/abu-lahab.json",
       "role": "Paternal Uncle & Prominent Meccan Opponent",
       "lifespan": "d. c. 624 CE",
       "bio": "Abd al-Uzza ibn Abd al-Muttalib, an uncle of Muhammad ﷺ who became one of the most vocal opponents of his public preaching in Mecca and briefly withdrew Banu Hashim's clan protection after Abu Talib's death.",
@@ -2312,7 +2312,7 @@
       "references": [
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari — Book of Tafsir, Mount Safa narration",
           "locator": "Sahih al-Bukhari #4971",
@@ -2327,7 +2327,7 @@
     },
     "Ja'far ibn Abi Talib": {
       "id": "ja-far-ibn-abi-talib",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/ja-far-ibn-abi-talib.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/ja-far-ibn-abi-talib.json",
       "role": "Cousin & Spokesperson in Abyssinia",
       "lifespan": "c. 589–629 CE",
       "bio": "Elder brother of Ali and son of Abu Talib, celebrated for eloquence and compassion for the poor. He led the Muslim refugees in Aksum (Abyssinia) and eloquently presented Islam before the Negus, later returning to Medina before falling at the Battle of Mu'tah.",
@@ -2348,7 +2348,7 @@
       "references": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham — Sirah, Abyssinia section",
           "locator": "Sirah, Abyssinia section",
@@ -2363,7 +2363,7 @@
     },
     "Uthman ibn Affan": {
       "id": "uthman-ibn-affan",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/uthman-ibn-affan.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/uthman-ibn-affan.json",
       "role": "Senior Companion & Third Caliph",
       "lifespan": "c. 576–656 CE",
       "bio": "A wealthy Umayyad merchant and early convert who joined the migration to Abyssinia with his wife Ruqayyah bint Muhammad, served as envoy at Hudaybiyyah, and generously funded the Tabuk expedition. As third Caliph he oversaw the standard written compilation of the Qur'an.",
@@ -2380,7 +2380,7 @@
       "references": [
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari — Virtues of Uthman & Tabuk narrations",
           "locator": "Sahih al-Bukhari #3695",
@@ -2395,7 +2395,7 @@
     },
     "Ruqayyah bint Muhammad": {
       "id": "ruqayyah-bint-muhammad",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/ruqayyah-bint-muhammad.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/ruqayyah-bint-muhammad.json",
       "role": "Daughter of the Prophet ﷺ",
       "lifespan": "c. 601–624 CE (approximate)",
       "bio": "Daughter of Prophet Muhammad ﷺ and Khadijah bint Khuwaylid who married Uthman ibn Affan. She participated in both migrations—first to Abyssinia and later to Medina—and passed away from illness in Medina around the time of the Battle of Badr.",
@@ -2416,7 +2416,7 @@
       "references": [
         {
           "sourceId": "ibn-sad-tabaqat",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-sad-tabaqat.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-sad-tabaqat.json",
           "kind": "Early biography",
           "name": "Ibn Sa'd — Tabaqat, Women's Volume",
           "locator": "Tabaqat, Women's Volume",
@@ -2431,7 +2431,7 @@
     },
     "al-Najashi (Negus)": {
       "id": "al-najashi-negus",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/al-najashi-negus.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/al-najashi-negus.json",
       "role": "Christian King of Aksum (Abyssinia)",
       "lifespan": "Early 7th c. CE (Ashamah ibn Abjar in tradition)",
       "bio": "Ruler of the East African Kingdom of Aksum who granted safe haven to persecuted early Muslims fleeing Mecca around c. 615 CE, refusing Quraysh requests to hand them over after hearing Ja'far's address.",
@@ -2444,7 +2444,7 @@
       "references": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham — Sirah, Abyssinia section",
           "locator": "Sirah, Abyssinia section",
@@ -2459,7 +2459,7 @@
     },
     "Banu Hashim": {
       "id": "banu-hashim",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/banu-hashim.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/banu-hashim.json",
       "role": "Clan of Prophet Muhammad ﷺ within Quraysh",
       "lifespan": "6th–7th c. CE",
       "bio": "The Quraysh clan descended from Hashim ibn Abd Manaf. Bound by Arab norms of kinship solidarity under Abu Talib, most of the clan—believers and non-believers alike—endured the multi-year Meccan boycott to protect Muhammad ﷺ.",
@@ -2480,7 +2480,7 @@
       "references": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham — Sirah, Boycott section",
           "locator": "Sirah, Boycott section",
@@ -2495,7 +2495,7 @@
     },
     "Zayd ibn Harithah": {
       "id": "zayd-ibn-harithah",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/zayd-ibn-harithah.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/zayd-ibn-harithah.json",
       "role": "Adopted Son & Close Companion",
       "lifespan": "c. 581–629 CE",
       "bio": "Freed and adopted by Muhammad ﷺ in Mecca, Zayd was among the earliest Muslims and the only companion explicitly mentioned by name in the Qur'an. He accompanied the Prophet ﷺ on the arduous journey to Ta'if and commanded several Medinan expeditions.",
@@ -2512,7 +2512,7 @@
       "references": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham — Sirah, Ta'if section",
           "locator": "p. 191",
@@ -2527,7 +2527,7 @@
     },
     "Ansar of Yathrib": {
       "id": "ansar-of-yathrib",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/ansar-of-yathrib.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/ansar-of-yathrib.json",
       "role": "Medinan Helpers (Aws & Khazraj Tribes)",
       "lifespan": "7th c. CE",
       "bio": "The Arab tribes of Aws and Khazraj in Yathrib (Medina) who pledged support at al-Aqabah, welcomed the Meccan emigrants (Muhajirun) into their homes in 622 CE, and formed the backbone of the Medinan community.",
@@ -2544,7 +2544,7 @@
       "references": [
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari — Book of Virtues of the Ansar",
           "locator": "Sahih al-Bukhari #3783",
@@ -2559,7 +2559,7 @@
     },
     "Muhajirun": {
       "id": "muhajirun",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/muhajirun.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/muhajirun.json",
       "role": "Early Meccan Emigrants to Medina",
       "lifespan": "7th c. CE",
       "bio": "The early Meccan Muslims who left behind homes, property, and clan ties to migrate to Medina in 622 CE, establishing the founding community alongside the Ansar under the Constitution of Medina.",
@@ -2576,7 +2576,7 @@
       "references": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham — Sirah, Hijrah & Medina Charter",
           "locator": "pp. 221–233",
@@ -2591,7 +2591,7 @@
     },
     "Medinan Jewish tribes": {
       "id": "medinan-jewish-tribes",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/medinan-jewish-tribes.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/medinan-jewish-tribes.json",
       "role": "Jewish Clans of Oasis Yathrib (Medina)",
       "lifespan": "7th c. CE",
       "bio": "Several established Jewish tribes—including Banu Qaynuqa', Banu al-Nadir, and Banu Qurayzah, along with smaller client clans—lived in the Yathrib oasis prior to the Hijrah and appear in the clauses of the Constitution of Medina.",
@@ -2604,7 +2604,7 @@
       "references": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham — Compact of Medina text",
           "locator": "pp. 231–233",
@@ -2619,7 +2619,7 @@
     },
     "Umar ibn al-Khattab": {
       "id": "umar-ibn-al-khattab",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/umar-ibn-al-khattab.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/umar-ibn-al-khattab.json",
       "role": "Senior Companion & Second Caliph",
       "lifespan": "c. 584–644 CE",
       "bio": "Initially a fierce opponent of early Muslims in Mecca, Umar's conversion strengthened the nascent community. In Medina he served as one of Muhammad's ﷺ closest counselors across Badr, Hudaybiyyah, and the Farewell Pilgrimage, later leading major institutional expansion as the second Caliph.",
@@ -2636,7 +2636,7 @@
       "references": [
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari — Book of Virtues of the Companions",
           "locator": "Sahih al-Bukhari #3679",
@@ -2651,7 +2651,7 @@
     },
     "Hamzah ibn Abd al-Muttalib": {
       "id": "hamzah-ibn-abd-al-muttalib",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/hamzah-ibn-abd-al-muttalib.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/hamzah-ibn-abd-al-muttalib.json",
       "role": "Paternal Uncle & Veteran of Badr and Uhud",
       "lifespan": "c. 568–625 CE (approximate)",
       "bio": "Uncle and foster-brother of Muhammad ﷺ, renowned for strength and bravery in Mecca. His conversion provided vital protection to early Muslims; he fought heroically at Badr and was killed at the Battle of Uhud.",
@@ -2672,7 +2672,7 @@
       "references": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham — Sirah, Badr & Uhud sections",
           "locator": "pp. 289–360; 370–426",
@@ -2687,7 +2687,7 @@
     },
     "Abu Jahl": {
       "id": "abu-jahl",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/abu-jahl.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/abu-jahl.json",
       "role": "Leading Meccan Adversary (Amr ibn Hisham)",
       "lifespan": "d. 624 CE",
       "bio": "Influential leader of the Banu Makhzum clan in Mecca and one of the fiercest opponents of Muhammad ﷺ and early Muslims. He insisted on marching to confront Medina at the Battle of Badr, where he was killed in 624 CE.",
@@ -2700,7 +2700,7 @@
       "references": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham — Sirah, Battle of Badr section",
           "locator": "pp. 289–360",
@@ -2715,7 +2715,7 @@
     },
     "Abu Sufyan": {
       "id": "abu-sufyan",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/abu-sufyan.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/abu-sufyan.json",
       "role": "Quraysh Leader & Later Companion",
       "lifespan": "c. 565–653 CE",
       "bio": "Head of the Umayyad clan who led Meccan opposition against Medina at Uhud and the Trench following Badr. Prior to the 630 CE Conquest of Mecca he embraced Islam, received assurances of safety for Meccans who entered his house, and became part of the unified community.",
@@ -2728,7 +2728,7 @@
       "references": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham — Sirah, Uhud to Conquest of Mecca",
           "locator": "Sirah, Uhud to Conquest of Mecca",
@@ -2743,7 +2743,7 @@
     },
     "Khalid ibn al-Walid": {
       "id": "khalid-ibn-al-walid",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/khalid-ibn-al-walid.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/khalid-ibn-al-walid.json",
       "role": "Cavalry Commander",
       "lifespan": "c. 585–642 CE",
       "bio": "Brilliant Meccan cavalry tactician whose flanking maneuver turned the tide for Quraysh at Uhud. He embraced Islam around 629 CE after Hudaybiyyah and later led a column during the peaceful entry into Mecca and subsequent campaigns.",
@@ -2756,7 +2756,7 @@
       "references": [
         {
           "sourceId": "al-tabari-tarikh",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/al-tabari-tarikh.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/al-tabari-tarikh.json",
           "kind": "Chronicle",
           "name": "al-Tabari — Tarikh, Years 3–8 AH",
           "locator": "Tarikh, Years 3–8 AH",
@@ -2771,7 +2771,7 @@
     },
     "Salman al-Farisi": {
       "id": "salman-al-farisi",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/salman-al-farisi.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/salman-al-farisi.json",
       "role": "Persian Companion & Strategist of the Trench",
       "lifespan": "d. c. 656 CE",
       "bio": "A Persian seeker who journeyed across Syria and Arabia before embracing Islam in Medina. During the 627 CE coalition siege, he famously proposed digging a defensive trench—a Persian military tactic unfamiliar to Meccan cavalry.",
@@ -2784,7 +2784,7 @@
       "references": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham — Sirah, Story of Salman & Trench",
           "locator": "Sirah, Story of Salman & Trench",
@@ -2799,7 +2799,7 @@
     },
     "Confederate tribes (al-Ahzab)": {
       "id": "confederate-tribes-al-ahzab",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/confederate-tribes-al-ahzab.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/confederate-tribes-al-ahzab.json",
       "role": "Coalition Besieging Medina in 627 CE",
       "lifespan": "627 CE",
       "bio": "An unprecedented alliance of Meccan Quraysh, Ghatafan, and allied Arabian tribes mobilized to besiege Medina during the Battle of the Trench (al-Khandaq). Stalled by the defensive trench and harsh weather, the coalition splintered and withdrew.",
@@ -2812,7 +2812,7 @@
       "references": [
         {
           "sourceId": "quran",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/quran.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/quran.json",
           "kind": "Qur'an",
           "name": "Qur'an, Surah al-Ahzab",
           "locator": "QS 33:9–27",
@@ -2827,7 +2827,7 @@
     },
     "Suhayl ibn Amr": {
       "id": "suhayl-ibn-amr",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/suhayl-ibn-amr.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/suhayl-ibn-amr.json",
       "role": "Quraysh Negotiator at Hudaybiyyah",
       "lifespan": "d. c. 639 CE",
       "bio": "Renowned Meccan orator who negotiated the ten-year Treaty of Hudaybiyyah on behalf of Quraysh in 628 CE. After embracing Islam following the Conquest of Mecca, he played a stabilizing role in keeping Mecca firm after the Prophet's ﷺ passing.",
@@ -2840,7 +2840,7 @@
       "references": [
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari — Book of Conditions, Hudaybiyyah",
           "locator": "Sahih al-Bukhari #2731–2732",
@@ -2855,7 +2855,7 @@
     },
     "Bilal ibn Rabah": {
       "id": "bilal-ibn-rabah",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/bilal-ibn-rabah.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/bilal-ibn-rabah.json",
       "role": "First Mu'adhdhin (Caller to Prayer)",
       "lifespan": "c. 580–640 CE",
       "bio": "Abyssinian-born former slave in Mecca who endured severe torture for embracing Islam before being freed by Abu Bakr. Appointed the first mu'adhdhin in Medina, he famously ascended the Ka'bah to sound the call to prayer at the Conquest of Mecca in 630 CE.",
@@ -2872,7 +2872,7 @@
       "references": [
         {
           "sourceId": "ibn-ishaq-sirah",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
           "kind": "Early biography",
           "name": "Ibn Ishaq / Ibn Hisham — Sirah, Conquest of Mecca",
           "locator": "pp. 540–560",
@@ -2887,7 +2887,7 @@
     },
     "Aishah bint Abi Bakr": {
       "id": "aishah-bint-abi-bakr",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/aishah-bint-abi-bakr.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/aishah-bint-abi-bakr.json",
       "role": "Wife of the Prophet ﷺ & Major Scholar",
       "lifespan": "c. 613–678 CE (approximate)",
       "bio": "Daughter of Abu Bakr and wife of Prophet Muhammad ﷺ in Medina, Aishah became one of the foremost transmitters of hadith, legal reasoning, and personal accounts of the Prophet's ﷺ household and final illness.",
@@ -2904,7 +2904,7 @@
       "references": [
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari & Sahih Muslim — Narrations of Aishah",
           "locator": "Sahih al-Bukhari #3; #3231; #4449",
@@ -2919,7 +2919,7 @@
     },
     "Fatimah bint Muhammad": {
       "id": "fatimah-bint-muhammad",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/fatimah-bint-muhammad.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/fatimah-bint-muhammad.json",
       "role": "Daughter of the Prophet ﷺ",
       "lifespan": "c. 605–632 CE (approximate)",
       "bio": "Daughter of Muhammad ﷺ and Khadijah bint Khuwaylid, married to Ali ibn Abi Talib in Medina and mother of Hasan and Husayn. Deeply revered across Islamic traditions for her devotion and closeness to her father, she passed away roughly six months after him.",
@@ -2940,7 +2940,7 @@
       "references": [
         {
           "sourceId": "sahih-bukhari",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
           "kind": "Hadith",
           "name": "Sahih al-Bukhari — Virtues of Fatimah",
           "locator": "Sahih al-Bukhari #3767",
@@ -2955,7 +2955,7 @@
     }
   },
   "familyTree": {
-    "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/muhammad-sirah/family-tree.json",
+    "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/muhammad-sirah/family-tree.json",
     "rootNodeId": "muhammad-pbuh",
     "title": "Prophetic Lineage & Family Tree (Adam AS → Muhammad ﷺ)",
     "subtitle": "Full classical genealogy from Adam AS through Nuh AS, Ibrahim AS, Isma'il AS, Adnan, and Hashim down to Muhammad ﷺ, his spouses, children, and grandchildren.",
@@ -4364,7 +4364,7 @@
     "sources": [
       {
         "sourceId": "quran",
-        "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/quran.json",
+        "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/quran.json",
         "kind": "Qur'an",
         "name": "Surah al-Baqarah (Ibrahim & Isma'il raising the Ka'bah) & Surah Ali 'Imran (Lineage of Adam, Nuh & Ibrahim)",
         "locator": "QS 2:127; 3:33–34",
@@ -4377,7 +4377,7 @@
       },
       {
         "sourceId": "sahih-bukhari",
-        "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/sahih-bukhari.json",
+        "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json",
         "kind": "Hadith",
         "name": "Book of Virtues of the Ansar — Preserved Prophetic Lineage up to Adnan",
         "locator": "Sahih al-Bukhari #3851",
@@ -4390,7 +4390,7 @@
       },
       {
         "sourceId": "ibn-ishaq-sirah",
-        "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-ishaq-sirah.json",
+        "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-ishaq-sirah.json",
         "kind": "Early biography",
         "name": "Ibn Hisham & Ibn Ishaq, Genealogy of the Prophet back to Adam, Hashim, Abd al-Muttalib & Khadijah",
         "locator": "pp. 3–4; 58–69; 82",
@@ -4403,7 +4403,7 @@
       },
       {
         "sourceId": "al-tabari-tarikh",
-        "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/al-tabari-tarikh.json",
+        "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/al-tabari-tarikh.json",
         "kind": "Chronicle",
         "name": "Tarikh al-Rusul wa'l-Muluk — Prophets from Adam to Ibrahim and Meccan Ancestry",
         "locator": "Vol. 1 (Prophets & Patriarchs) & Vol. 6 (Muhammad at Mecca)",
@@ -4416,7 +4416,7 @@
       },
       {
         "sourceId": "ibn-sad-tabaqat",
-        "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-sad-tabaqat.json",
+        "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-sad-tabaqat.json",
         "kind": "Early biography",
         "name": "Kitab al-Tabaqat al-Kabir — Genealogy, Wives & Children of the Prophet",
         "locator": "Genealogy, Wives & Children sections",

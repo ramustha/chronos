@@ -1,7 +1,7 @@
 {
   "id": "ibn-battuta",
-  "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/ibn-battuta/topic.json",
-  "contributeUrl": "https://github.com/ramustha/chronos/tree/feat/initial-chronos/content/topics/ibn-battuta",
+  "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/topic.json",
+  "contributeUrl": "https://github.com/ramustha/chronos/tree/main/content/topics/ibn-battuta",
   "title": "Travels of Ibn Battuta",
   "subtitle": "29-year Afro-Eurasian journey documented in the Rihla",
   "category": "Historical Travelogue",
@@ -58,11 +58,11 @@
     {
       "id": "tan",
       "sourceFile": "01-tan.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/ibn-battuta/events/01-tan.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/tangier.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/events/01-tan.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/tangier.json",
       "storyEditUrls": {
-        "en": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/ibn-battuta/events/01-tan.en.md",
-        "id": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/ibn-battuta/events/01-tan.id.md"
+        "en": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/events/01-tan.en.md",
+        "id": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/events/01-tan.id.md"
       },
       "year": 1325,
       "placeId": "tangier",
@@ -84,7 +84,7 @@
       "sources": [
         {
           "sourceId": "ibn-battuta-rihla",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-battuta-rihla.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-battuta-rihla.json",
           "kind": "Travelogue",
           "name": "Ibn Battuta & Ibn Juzayy, Tuhfat al-Nuzzar (The Rihla) — Opening chapter",
           "locator": "Opening chapter",
@@ -104,8 +104,8 @@
     {
       "id": "cai",
       "sourceFile": "02-cai.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/ibn-battuta/events/02-cai.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/cairo.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/events/02-cai.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/cairo.json",
       "storyEditUrls": {
         "en": null,
         "id": null
@@ -132,7 +132,7 @@
       "sources": [
         {
           "sourceId": "ibn-battuta-rihla",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-battuta-rihla.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-battuta-rihla.json",
           "kind": "Travelogue",
           "name": "Ibn Battuta, The Rihla — Egypt & Cairo chapters",
           "locator": "Egypt & Cairo chapters",
@@ -148,8 +148,8 @@
     {
       "id": "mkk",
       "sourceFile": "03-mkk.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/ibn-battuta/events/03-mkk.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/mecca.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/events/03-mkk.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/mecca.json",
       "storyEditUrls": {
         "en": null,
         "id": null
@@ -174,7 +174,7 @@
       "sources": [
         {
           "sourceId": "ibn-battuta-rihla",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-battuta-rihla.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-battuta-rihla.json",
           "kind": "Travelogue",
           "name": "Ibn Battuta, The Rihla — Damascus & Hijaz chapters",
           "locator": "Damascus & Hijaz chapters",
@@ -190,11 +190,11 @@
     {
       "id": "del",
       "sourceFile": "04-del.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/ibn-battuta/events/04-del.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/delhi.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/events/04-del.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/delhi.json",
       "storyEditUrls": {
-        "en": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/ibn-battuta/events/04-del.en.md",
-        "id": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/ibn-battuta/events/04-del.id.md"
+        "en": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/events/04-del.en.md",
+        "id": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/events/04-del.id.md"
       },
       "year": 1334,
       "placeId": "delhi",
@@ -218,7 +218,7 @@
       "sources": [
         {
           "sourceId": "ibn-battuta-rihla",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-battuta-rihla.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-battuta-rihla.json",
           "kind": "Travelogue",
           "name": "Ibn Battuta, The Rihla — India & Delhi Sultanate volumes",
           "locator": "India & Delhi Sultanate volumes",
@@ -231,7 +231,7 @@
         },
         {
           "sourceId": "ross-dunn-ibn-battuta",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ross-dunn-ibn-battuta.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ross-dunn-ibn-battuta.json",
           "kind": "Academic",
           "name": "Ross E. Dunn, The Adventures of Ibn Battuta",
           "locator": "Ch. 9 (Delhi)",
@@ -251,8 +251,8 @@
     {
       "id": "mld",
       "sourceFile": "05-mld.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/ibn-battuta/events/05-mld.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/male.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/events/05-mld.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/male.json",
       "storyEditUrls": {
         "en": null,
         "id": null
@@ -279,7 +279,7 @@
       "sources": [
         {
           "sourceId": "ibn-battuta-rihla",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-battuta-rihla.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-battuta-rihla.json",
           "kind": "Travelogue",
           "name": "Ibn Battuta, The Rihla — Maldives section",
           "locator": "Maldives section",
@@ -295,11 +295,11 @@
     {
       "id": "qzh",
       "sourceFile": "06-qzh.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/ibn-battuta/events/06-qzh.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/quanzhou.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/events/06-qzh.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/quanzhou.json",
       "storyEditUrls": {
-        "en": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/ibn-battuta/events/06-qzh.en.md",
-        "id": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/ibn-battuta/events/06-qzh.id.md"
+        "en": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/events/06-qzh.en.md",
+        "id": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/events/06-qzh.id.md"
       },
       "year": 1346,
       "placeId": "quanzhou",
@@ -321,7 +321,7 @@
       "sources": [
         {
           "sourceId": "ibn-battuta-rihla",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-battuta-rihla.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-battuta-rihla.json",
           "kind": "Travelogue",
           "name": "Ibn Battuta, The Rihla — China chapters",
           "locator": "China chapters",
@@ -334,7 +334,7 @@
         },
         {
           "sourceId": "ross-dunn-ibn-battuta",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ross-dunn-ibn-battuta.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ross-dunn-ibn-battuta.json",
           "kind": "Academic",
           "name": "Ross E. Dunn, The Adventures of Ibn Battuta — China chapter",
           "locator": "Ch. 11 (China)",
@@ -354,8 +354,8 @@
     {
       "id": "grn",
       "sourceFile": "07-grn.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/ibn-battuta/events/07-grn.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/granada.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/events/07-grn.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/granada.json",
       "storyEditUrls": {
         "en": null,
         "id": null
@@ -382,7 +382,7 @@
       "sources": [
         {
           "sourceId": "ibn-battuta-rihla",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-battuta-rihla.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-battuta-rihla.json",
           "kind": "Travelogue",
           "name": "Ibn Battuta, The Rihla — al-Andalus chapter",
           "locator": "al-Andalus chapter",
@@ -398,10 +398,10 @@
     {
       "id": "tmb",
       "sourceFile": "08-tmb.json",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/ibn-battuta/events/08-tmb.json",
-      "placeEditUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/places/timbuktu.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/events/08-tmb.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/timbuktu.json",
       "storyEditUrls": {
-        "en": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/ibn-battuta/events/08-tmb.en.md",
+        "en": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/events/08-tmb.en.md",
         "id": null
       },
       "year": 1353,
@@ -426,7 +426,7 @@
       "sources": [
         {
           "sourceId": "ibn-battuta-rihla",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-battuta-rihla.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-battuta-rihla.json",
           "kind": "Travelogue",
           "name": "Ibn Battuta, The Rihla — Bilad al-Sudan (Mali) chapter",
           "locator": "Bilad al-Sudan (Mali) chapter",
@@ -448,13 +448,13 @@
       "from": "del",
       "to": "qzh",
       "type": "cause",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/ibn-battuta/links.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/links.json",
       "label": "appointed envoy to",
       "note": null,
       "sources": [
         {
           "sourceId": "ross-dunn-ibn-battuta",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ross-dunn-ibn-battuta.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ross-dunn-ibn-battuta.json",
           "kind": "Academic",
           "name": "Ross E. Dunn — The Adventures of Ibn Battuta",
           "locator": "Ch. 9 & Ch. 11",
@@ -471,13 +471,13 @@
       "from": "del",
       "to": "mld",
       "type": "cause",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/ibn-battuta/links.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/links.json",
       "label": "shipwreck diverted to",
       "note": null,
       "sources": [
         {
           "sourceId": "ross-dunn-ibn-battuta",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ross-dunn-ibn-battuta.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ross-dunn-ibn-battuta.json",
           "kind": "Academic",
           "name": "Ross E. Dunn — The Adventures of Ibn Battuta",
           "locator": "Ch. 9 & Ch. 10",
@@ -494,13 +494,13 @@
       "from": "grn",
       "to": "tan",
       "type": "related",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/topics/ibn-battuta/links.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/links.json",
       "label": "later recorded Rihla",
       "note": null,
       "sources": [
         {
           "sourceId": "ross-dunn-ibn-battuta",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ross-dunn-ibn-battuta.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ross-dunn-ibn-battuta.json",
           "kind": "Academic",
           "name": "Ross E. Dunn — The Adventures of Ibn Battuta",
           "locator": "Ch. 12 & Ch. 14",
@@ -517,7 +517,7 @@
   "people": {
     "Ibn Battuta": {
       "id": "ibn-battuta",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/ibn-battuta.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/ibn-battuta.json",
       "role": "Moroccan Jurist & World Traveler",
       "lifespan": "1304–c. 1369 CE",
       "bio": "Born in Tangier to a family of Maliki jurists, Shams al-Din Abu Abdullah Muhammad ibn Battuta traveled roughly 117,000 km across North and West Africa, the Middle East, Central Asia, India, Southeast Asia, and China over 29 years before dictating his Rihla in Fez.",
@@ -538,7 +538,7 @@
       "references": [
         {
           "sourceId": "ross-dunn-ibn-battuta",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ross-dunn-ibn-battuta.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ross-dunn-ibn-battuta.json",
           "kind": "Academic",
           "name": "Ross E. Dunn — The Adventures of Ibn Battuta",
           "locator": "Ch. 1–14",
@@ -551,7 +551,7 @@
         },
         {
           "sourceId": "ibn-battuta-rihla",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-battuta-rihla.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-battuta-rihla.json",
           "kind": "Travelogue",
           "name": "H.A.R. Gibb (trans.) — The Travels of Ibn Battuta (Hakluyt Society)",
           "locator": "The Travels of Ibn Battuta (Hakluyt Society)",
@@ -566,7 +566,7 @@
     },
     "al-Nasir Muhammad": {
       "id": "al-nasir-muhammad",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/al-nasir-muhammad.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/al-nasir-muhammad.json",
       "role": "Mamluk Sultan of Egypt & Syria",
       "lifespan": "1285–1341 CE",
       "bio": "Long-reigning Bahri Mamluk Sultan whose third reign (1310–1341) marked the architectural and commercial golden age of Cairo visited by Ibn Battuta in 1326 CE.",
@@ -579,7 +579,7 @@
       "references": [
         {
           "sourceId": "ibn-battuta-rihla",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-battuta-rihla.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-battuta-rihla.json",
           "kind": "Travelogue",
           "name": "Ibn Battuta — The Rihla, Egypt chapter",
           "locator": "The Rihla, Egypt chapter",
@@ -594,7 +594,7 @@
     },
     "Muhammad bin Tughluq": {
       "id": "muhammad-bin-tughluq",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/muhammad-bin-tughluq.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/muhammad-bin-tughluq.json",
       "role": "Sultan of Delhi",
       "lifespan": "c. 1290–1351 CE",
       "bio": "Ruler of the Delhi Sultanate from 1325 to 1351 CE, remembered for ambitious intellectual patronage alongside controversial policies such as transferring his capital to Daulatabad and issuing token copper currency.",
@@ -607,7 +607,7 @@
       "references": [
         {
           "sourceId": "ross-dunn-ibn-battuta",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ross-dunn-ibn-battuta.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ross-dunn-ibn-battuta.json",
           "kind": "Academic",
           "name": "Ross E. Dunn — The Adventures of Ibn Battuta (Delhi chapters)",
           "locator": "Ch. 9 (Delhi)",
@@ -622,7 +622,7 @@
     },
     "Sultana Khadijah of Maldives": {
       "id": "sultana-khadijah-of-maldives",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/sultana-khadijah-of-maldives.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/sultana-khadijah-of-maldives.json",
       "role": "Ruling Queen (Sultana) of the Maldives",
       "lifespan": "r. 1347–1380 CE (Rehendi Khadijah)",
       "bio": "Female monarch of the Maldives dynasty during the mid-14th century whose island realm, administration, and royal court were documented vividly by Ibn Battuta during his tenure as chief judge.",
@@ -635,7 +635,7 @@
       "references": [
         {
           "sourceId": "ibn-battuta-rihla",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-battuta-rihla.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-battuta-rihla.json",
           "kind": "Travelogue",
           "name": "Ibn Battuta — The Rihla, Maldives chapter",
           "locator": "The Rihla, Maldives chapter",
@@ -650,7 +650,7 @@
     },
     "Ibn Juzayy": {
       "id": "ibn-juzayy",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/ibn-juzayy.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/ibn-juzayy.json",
       "role": "Andalusian Scholar & Compiler of the Rihla",
       "lifespan": "1321–1357 CE",
       "bio": "A young literary scholar from Granada whom Ibn Battuta met in al-Andalus and later worked with in Fez under the Marinid sultan to compose and polish the Rihla (Tuhfat al-Nuzzar) in 1355 CE.",
@@ -663,7 +663,7 @@
       "references": [
         {
           "sourceId": "ibn-battuta-rihla",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-battuta-rihla.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-battuta-rihla.json",
           "kind": "Travelogue",
           "name": "Tuhfat al-Nuzzar (The Rihla) — Introduction & Epilogue",
           "locator": "Introduction & Epilogue",
@@ -678,7 +678,7 @@
     },
     "Mansa Sulayman": {
       "id": "mansa-sulayman",
-      "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/people/mansa-sulayman.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/mansa-sulayman.json",
       "role": "Mansa (Emperor) of Mali",
       "lifespan": "r. 1341–1360 CE",
       "bio": "Brother of the famed Mansa Musa who governed the wealthy West African Mali Empire during Ibn Battuta's trans-Saharan visit in 1352–1353 CE, maintaining secure trade corridors and diplomatic links with Morocco.",
@@ -691,7 +691,7 @@
       "references": [
         {
           "sourceId": "ibn-battuta-rihla",
-          "editUrl": "https://github.com/ramustha/chronos/edit/feat/initial-chronos/content/sources/ibn-battuta-rihla.json",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/ibn-battuta-rihla.json",
           "kind": "Travelogue",
           "name": "Ibn Battuta — The Rihla, Mali chapter",
           "locator": "The Rihla, Mali chapter",
