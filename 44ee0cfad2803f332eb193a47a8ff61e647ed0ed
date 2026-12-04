@@ -1,0 +1,249 @@
+content/topics/ibn-battuta/links.json
+  d64b82b5f267598d 14-17,33-36,52-55
+content/topics/muhammad-sirah/events/18-tre.json
+  d64b82b5f267598d 31-36,40-45
+public/data/muhammad-sirah.json
+  d64b82b5f267598d 3-4,68-73,98,100-103,111,113-116,131-136,161,163-166,174,176-179,190-195,220,222-225,233,235-238,249-254,279,281-284,292,294-298,308-313,338,340-343,351,353-357,364,366-369,380-385,408,410-413,421,423-426,437-442,465,467-470,478,480-483,494-499,524,526-530,537,539-543,550,552-555,570-575,604,606-610,617,619-623,630,632-635,650-655,682,684-687,695,697-700,715-720,749,751-754,762,764-768,778-783,810,812-815,823,825-829,843-848,871,873-877,884,886-890,897,899-902,913-918,945,947-951,958,960-964,971,973-976,991-996,1023,1025-1028,1036,1038-1041,1056-1061,1092,1094-1098,1105,1107-1111,1118,1120-1123,1138-1143,1170,1172-1176,1183,1185-1189,1196,1198-1201,1216-1221,1248,1250-1254,1261,1263-1267,1281-1286,1313,1315-1319,1326,1328-1332,1346-1351,1378,1380-1384,1391,1393-1396,1404,1406-1409,1424-1429,1456,1458-1462,1469,1471-1475,1485-1490,1519,1521-1525,1532,1534-1538,1545,1547-1550,1565-1570,1601,1603-1607,1614,1616-1619,1627,1629-1632,1650,1656,1658-1662,1669,1671-1675,1686,1692,1694-1697,1705,1707-1710,1722,1728,1730-1734,1741,1743-1747,1758,1764,1766-1770,1777,1779-1782,1794,1827,1830-1832,1840,1843-1845,1855,1876,1878-1881,1891,1916,1918-1921,1931,1948,1950-1953,1963,1984,1986-1989,1999,2024,2026-2029,2039,2056,2058-2061,2071,2096,2098-2101,2109,2111-2115,2124,2145,2147-2150,2160,2177,2179-2183,2192,2213,2215-2219,2226,2228-2231,2241,2266,2268-2271,2279,2281-2285,2294,2315,2317-2321,2330,2351,2353-2356,2366,2383,2385-2389,2398,2419,2421-2424,2434,2447,2449-2452,2462,2483,2485-2488,2498,2515,2517-2520,2530,2547,2549-2553,2562,2579,2581-2584,2594,2607,2609-2612,2622,2639,2641-2645,2654,2675,2677-2680,2690,2703,2705-2708,2718,2731,2733-2736,2746,2759,2761-2764,2774,2787,2789-2792,2802,2815,2817-2821,2830,2843,2845-2849,2858,2875,2877-2880,2890,2907,2909-2913,2922,2943,2945-2949
+content/people/nasa.json
+  d64b82b5f267598d 36-39
+content/people/bilal-ibn-rabah.json
+  d64b82b5f267598d 35-38
+content/people/umm-ayman.json
+  d64b82b5f267598d 42-45
+content/people/michael-collins.json
+  d64b82b5f267598d 36-39
+.agents/skills/chronos-content/SKILL.md
+  d64b82b5f267598d 1-186
+js/i18n.js
+  d64b82b5f267598d 10-11,26-48,81,87-90,128-129,144-166,199,205-208
+public/data/registry.json
+  d64b82b5f267598d 2-6,15-16,25-26,35-36,45-46,55-56,65-66,75-76,85-86,95-96,105-106,115-116,125-126,135-136,145-146,155-156,165-166,175-176,185-186,195-196,205-206,215-216,225-226,235-236,245-246,255-256,266-267,275-276,284-285,293-294,302-303,311-312,320-321,329-330,338-339,347-348,356-357,365-366,374-375,383-384,398-399,411-412,424-425,437-438,450-451,463-464,476-477,489-490,502-503,515-516,528-529,541-542,554-555,567-568,580-581,593-594,606-607,619-620,632-633,645-646,658-659,671-672,684-685,697-698,710-711,723-724,736-737,749-750,762-763,775-776,788-789,801-802,814-815,827-828,840-841,853-854,866-867,879-880,892-893,905-906,918-919,931-932,944-945,957-958,970-971,983-984,996-997,1009-1010,1022-1023,1035-1036,1048-1049,1061-1062
+README.md
+  d64b82b5f267598d 18-21
+content/people/bahira.json
+  d64b82b5f267598d 35-38
+content/people/quraysh-clans.json
+  d64b82b5f267598d 42-45
+content/people/suhayl-ibn-amr.json
+  d64b82b5f267598d 28-32
+content/topics/ibn-battuta/events/01-tan.json
+  d64b82b5f267598d 29-32
+content/topics/ibn-battuta/events/03-mkk.json
+  d64b82b5f267598d 29-32
+public/data/spaceflight-milestones.json
+  d64b82b5f267598d 3-4,54-59,82,85-87,102-107,132,135-137,148-153,180,183-185,200-205,234,237-239,250-255,280,283-285,296-301,324,327-329,347,353,356-358,370,376,379-381,393,406,409-411,421,438,441-443,453,466,469-471,481,498,501-503,513,530,533-535,545,562,565-567,577,594,597-599,609,622,625-627,637,650,653-655,665,678,681-683,693,710,713-715,725,738,741-743,753,766,769-771
+content/topics/muhammad-sirah/events/15-con.json
+  d64b82b5f267598d 31-35,39-43
+content/people/ansar-of-yathrib.json
+  d64b82b5f267598d 35-39
+content/topics/ibn-battuta/events/07-grn.json
+  d64b82b5f267598d 30-33
+.github/workflows/pr-validate.yml
+  d64b82b5f267598d 30
+content/people/fatimah-bint-muhammad.json
+  d64b82b5f267598d 42-46
+content/people/roscosmos.json
+  d64b82b5f267598d 29-32
+content/topics/muhammad-sirah/events/08-hir.json
+  d64b82b5f267598d 30-35,39-44,48-52
+content/people/khalid-ibn-al-walid.json
+  d64b82b5f267598d 28-31
+content/people/aminah-bint-wahb.json
+  d64b82b5f267598d 42-45
+content/topics/muhammad-sirah/events/22-far.json
+  d64b82b5f267598d 32-37,41-46,50-54
+content/people/neil-armstrong.json
+  d64b82b5f267598d 36-39
+content/people/umar-ibn-al-khattab.json
+  d64b82b5f267598d 35-39
+content/people/ibn-juzayy.json
+  d64b82b5f267598d 28-31
+content/people/medinan-jewish-tribes.json
+  d64b82b5f267598d 28-31
+content/topics/muhammad-sirah/events/10-aby.json
+  d64b82b5f267598d 31-35,39-43
+content/topics/muhammad-sirah/events/06-kha.json
+  d64b82b5f267598d 29-33,37-41
+schema/person.schema.json
+  d64b82b5f267598d 55,59-61
+content/topics/muhammad-sirah/events/23-dea.json
+  d64b82b5f267598d 33-38,42-46,50-54
+content/topics/muhammad-sirah/events/03-abw.json
+  d64b82b5f267598d 30-34,38-42
+content/topics/muhammad-sirah/events/05-bah.json
+  d64b82b5f267598d 30-34,38-43,47-51
+content/topics/spaceflight-milestones/links.json
+  d64b82b5f267598d 14-17,33-36
+index.html
+  d64b82b5f267598d 76,123,125-130,132-146,154,219-222,261-263,265-271,273-281
+content/topics/spaceflight-milestones/events/01-spu.json
+  d64b82b5f267598d 31-34
+content/topics/muhammad-sirah/events/11-boy.json
+  d64b82b5f267598d 32-36,40-45
+content/people/ibn-battuta.json
+  d64b82b5f267598d 42-45,49-52
+content/topics/muhammad-sirah/events/21-tab.json
+  d64b82b5f267598d 31-36,40-45
+content/topics/ibn-battuta/events/05-mld.json
+  d64b82b5f267598d 30-33
+content/people/abu-jahl.json
+  d64b82b5f267598d 28-31
+content/topics/ibn-battuta/events/08-tmb.json
+  d64b82b5f267598d 30-33
+content/topics/muhammad-sirah/events/17-uhu.json
+  d64b82b5f267598d 31-36,40-45,49-53
+content/people/sergei-korolev.json
+  d64b82b5f267598d 29-32
+content/topics/spaceflight-milestones/events/04-iss.json
+  d64b82b5f267598d 33-36
+content/topics/spaceflight-milestones/events/06-ch3.json
+  d64b82b5f267598d 31-34
+content/topics/muhammad-sirah/events/20-mec.json
+  d64b82b5f267598d 31-36,40-44,48-52
+js/schema-normalizer.js
+  d64b82b5f267598d 38,41-43,69-71,173,217,235-236
+js/tour.js
+  d64b82b5f267598d 1-304
+content/topics/muhammad-sirah/events/12-sor.json
+  d64b82b5f267598d 31-35,39-44
+content/topics/muhammad-sirah/events/09-pre.json
+  d64b82b5f267598d 32-37,41-46,50-54
+content/topics/ibn-battuta/events/06-qzh.json
+  d64b82b5f267598d 29-32,37-40
+content/topics/muhammad-sirah/events/04-abd.json
+  d64b82b5f267598d 30-34,38-43
+content/people/sultana-khadijah-of-maldives.json
+  d64b82b5f267598d 28-31
+content/people/abu-bakr.json
+  d64b82b5f267598d 42-46,50-53
+content/people/confederate-tribes-al-ahzab.json
+  d64b82b5f267598d 28-32
+content/topics/muhammad-sirah/events/07-bla.json
+  d64b82b5f267598d 29-33,37-41
+content/people/halimah-al-sa-diyyah.json
+  d64b82b5f267598d 35-38
+content/topics/spaceflight-milestones/events/03-a11.json
+  d64b82b5f267598d 33-36
+content/people/ruqayyah-bint-muhammad.json
+  d64b82b5f267598d 42-45
+content/people/al-najashi-negus.json
+  d64b82b5f267598d 28-31
+content/people/uthman-ibn-affan.json
+  d64b82b5f267598d 35-39
+content/people/banu-hashim.json
+  d64b82b5f267598d 42-45
+content/people/abu-lahab.json
+  d64b82b5f267598d 42-46
+content/topics/muhammad-sirah/links.json
+  d64b82b5f267598d 17-21,25-29,48-51,55-58,77-81,85-89,108-112,116-119
+content/people/abu-talib.json
+  d64b82b5f267598d 49-52
+content/people/salman-al-farisi.json
+  d64b82b5f267598d 28-31
+content/topics/muhammad-sirah/events/13-isr.json
+  d64b82b5f267598d 29-34,38-43,47-51
+content/people/al-nasir-muhammad.json
+  d64b82b5f267598d 28-31
+content/people/mansa-sulayman.json
+  d64b82b5f267598d 28-31
+content/people/yuri-gagarin.json
+  d64b82b5f267598d 29-32
+content/topics/ibn-battuta/events/02-cai.json
+  d64b82b5f267598d 30-33
+content/people/ali-ibn-abi-talib.json
+  d64b82b5f267598d 49-52,56-60
+scripts/build-content.mjs
+  d64b82b5f267598d 3,6-36,39-48,83,86-88,139-148,187,219,232-233,295,297-309,314-315
+content/topics/muhammad-sirah/events/16-bad.json
+  d64b82b5f267598d 33-38,42-47,51-55
+docs/CONTRIBUTING.md
+  d64b82b5f267598d 26,28-33
+content/people/s-somanath.json
+  d64b82b5f267598d 28-31
+content/topics/muhammad-sirah/events/01-bir.json
+  d64b82b5f267598d 30-34,38-42
+scripts/validate-content.mjs
+  d64b82b5f267598d 41-58,109,192,207
+content/people/aishah-bint-abi-bakr.json
+  d64b82b5f267598d 35-39
+content/people/soviet-space-program.json
+  d64b82b5f267598d 36-39
+AGENTS.md
+  d64b82b5f267598d 1-92
+content/people/abd-al-muttalib.json
+  d64b82b5f267598d 49-52
+content/people/ja-far-ibn-abi-talib.json
+  d64b82b5f267598d 42-45
+content/topics/spaceflight-milestones/events/05-jwt.json
+  d64b82b5f267598d 32-35
+content/people/muhammad-pbuh.json
+  d64b82b5f267598d 63-66,70-73
+content/topics/ibn-battuta/events/04-del.json
+  d64b82b5f267598d 30-33,38-41
+content/people/isro.json
+  d64b82b5f267598d 28-31
+docs/SCHEMA.md
+  d64b82b5f267598d 42-49,86-90,108-115
+content/topics/spaceflight-milestones/events/02-vos.json
+  d64b82b5f267598d 32-35
+js/app.js
+  d64b82b5f267598d 6,29-30,47,59-63,65,75,93-99,101-119,134,168,176-194,222-223,227-234,237-242,247-249,266-268,283,290,297,302-434,437-455,549,560,566-567,884-886,892,898,901,911,1006,1023,1076-1078,1093,1165,1181-1183,1242-1244,1278,1323-1325,1356-1357,1376-1386,1389,1396,1441-1442,1479,1579-1581,1658-1669,1675,1677-1678,1754,1843-1848,1850-1854,1857-1894,1896-2037,2049-2059,2061-2069,2071-2075,2080-2083,2098,2140,2162-2163,2215-2222
+schema/event.schema.json
+  d64b82b5f267598d 56,60-62
+schema/links.schema.json
+  d64b82b5f267598d 23-32
+content/people/csa.json
+  d64b82b5f267598d 36-39
+content/people/abu-sufyan.json
+  d64b82b5f267598d 28-31
+content/people/muhajirun.json
+  d64b82b5f267598d 35-38
+public/data/ibn-battuta.json
+  d64b82b5f267598d 3-4,61-66,87,90-92,107-112,135,138-140,151-156,177,180-182,193-198,221,224-226,234,237-239,254-259,282,285-287,298-303,324,327-329,337,340-342,357-362,385,388-390,401-406,429,432-434,451,457,460-462,474,480,483-485,497,503,506-508,520,541,544-546,554,557-559,569,582,585-587,597,610,613-615,625,638,641-643,653,666,669-671,681,694,697-699
+content/people/muhammad-bin-tughluq.json
+  d64b82b5f267598d 28-31
+css/styles.css
+  d64b82b5f267598d 212,300,1031-1052,1239-1242,1245-1248,1251-1260,1263,1265,2464-2467,2470-2472,2475,2477-2479,2482-2486,2489,2491-2492,2494-2497,2500-2504,2507,2510-2518,2522-2530,2534-2545,2548-2571,2574-2604,2607-2608,2611,2617-2620,2624-2635,2638,2643,2646-2648,2651,2654,2657-2664,2667-2718
+content/people/esa.json
+  d64b82b5f267598d 29-32
+content/people/jaxa.json
+  d64b82b5f267598d 29-32
+content/people/buzz-aldrin.json
+  d64b82b5f267598d 36-39
+content/topics/muhammad-sirah/events/14-hij.json
+  d64b82b5f267598d 31-36,40-45,49-53
+content/people/waraqah-ibn-nawfal.json
+  d64b82b5f267598d 35-39
+content/people/khadijah-bint-khuwaylid.json
+  d64b82b5f267598d 49-52,56-60
+content/topics/muhammad-sirah/events/02-inf.json
+  d64b82b5f267598d 30-34,38-42
+package.json
+  d64b82b5f267598d 11
+content/people/hamzah-ibn-abd-al-muttalib.json
+  d64b82b5f267598d 42-45
+content/topics/muhammad-sirah/events/19-hud.json
+  d64b82b5f267598d 31-36,40-45
+content/people/zayd-ibn-harithah.json
+  d64b82b5f267598d 35-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.23",
+  "base_commit_sha": "44ee0cfad2803f332eb193a47a8ff61e647ed0ed",
+  "prompts": {
+    "d64b82b5f267598d": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "7a362629-854e-4bab-ae29-7df8991fe798",
+        "model": "unknown"
+      },
+      "human_author": "Ramadhani Musthofa <13850126+ramustha@users.noreply.github.com>",
+      "messages": [],
+      "total_additions": 3490,
+      "total_deletions": 1838,
+      "accepted_lines": 3490,
+      "overriden_lines": 0
+    }
+  }
+}
