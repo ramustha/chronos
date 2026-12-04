@@ -1,7 +1,4 @@
-import {
-  normalizeDataset,
-  createStarterTemplate
-} from "./schema-normalizer.js";
+import { normalizeDataset } from "./schema-normalizer.js";
 import { Map2DView } from "./map-2d-view.js";
 import { FamilyTreeView } from "./family-tree-view.js";
 import { GuidedTour } from "./tour.js";
@@ -18,19 +15,18 @@ const state = {
   manifest: null,
   registry: null,
   i18nBundles: {},
-  customDatasets: new Map(),
   baseDataset: null,
   dataset: null,
   filteredEvents: [],
   selectedId: null,
-  activeView: "story", // "story" | "timeline" | "people" | "event-detail" | "person-profile"
+  activeView: "story", // "story" | "timeline" | "people" | "event-detail" | "family-tree"
   returnTab: "story",
   detailEventId: null,
-  profilePersonName: null,
+  selectedPersonName: null,
+  selectedTreeNode: null,
   popupPersonName: null,
   popupTreeNode: null,
   popupPersonStack: [],
-  peopleSubMode: "list", // "list" | "tree"
   peopleSearchQuery: "",
   theme: "dark",
   mapStyle: "satellite",
@@ -63,24 +59,22 @@ function cacheDom() {
     "person-modal", "person-modal-back-btn", "person-modal-role",
     "person-modal-title", "person-modal-meta", "edit-person-modal-btn",
     "close-person-modal-btn", "person-modal-body", "person-modal-trace-btn",
-    "person-modal-full-btn",
+    "person-modal-tree-btn", "person-modal-full-btn",
     "guide-btn", "guide-modal", "close-guide-btn", "replay-tour-btn",
     "lang-toggle-btn", "lang-label", "theme-toggle-btn", "theme-label",
     "map-style-btn",
-    "import-json-btn", "import-json-input", "download-template-btn",
     "view-story", "view-timeline", "view-people",
     "view-event-detail", "event-detail-article",
-    "view-person-profile", "person-profile-article",
+    "view-family-tree", "family-tree-back-btn", "family-tree-panel",
     "search-input", "confidence-pills", "who-banner", "who-banner-text",
     "clear-who-btn", "story-scroll", "topic-category", "era-badge",
-    "edit-topic-btn", "topic-title", "topic-subtitle", "chapter-nav", "open-family-tree-btn", "dataset-disclaimer",
+    "edit-topic-btn", "topic-title", "topic-subtitle", "chapter-nav", "dataset-disclaimer",
     "dataset-date-note", "story-feed", "prev-btn", "play-btn", "play-icon",
     "pause-icon", "next-btn", "step-status", "progress-fill",
     "map2d-container", "map-loading", "route-toggle-btn",
     "reset-view-btn", "map-active-place", "edit-active-place-btn",
     "causes-section", "causes-grid", "timeline-chapters",
-    "people-subtabs", "subtab-people-list", "subtab-family-tree", "people-search-wrap",
-    "people-search-input", "people-grid", "family-tree-panel", "toast"
+    "people-search-input", "people-list", "people-detail", "toast"
   ].forEach((id) => {
     els[id] = $(id);
   });
@@ -492,24 +486,11 @@ function renderTopicSelector() {
     select.appendChild(opt);
   }
 
-  for (const [id, ds] of state.customDatasets.entries()) {
-    const opt = document.createElement("option");
-    opt.value = id;
-    const localized = getLocalizedDataset(ds, state.lang, state.i18nBundles[state.lang]);
-    opt.textContent = `${t(state.lang, "customPrefix")} ${localized.title}`;
-    select.appendChild(opt);
-  }
-
   if (state.dataset) select.value = state.dataset.id;
 }
 
 async function loadTopicById(id) {
   stopPlayback();
-  if (state.customDatasets.has(id)) {
-    activateDataset(state.customDatasets.get(id), { resetFiltersState: true });
-    return;
-  }
-
   const entry = state.manifest.datasets.find((d) => d.id === id) || state.manifest.datasets[0];
   const res = await fetch(entry.file);
   if (!res.ok) throw new Error(`Failed to fetch ${entry.file}`);
@@ -538,9 +519,11 @@ function activateDataset(baseDataset, { resetFiltersState = true } = {}) {
     state.peopleSearchQuery = "";
     els["search-input"].value = "";
     els["people-search-input"].value = "";
-    if (state.activeView === "event-detail" || state.activeView === "person-profile") {
+    if (state.activeView === "event-detail" || state.activeView === "family-tree") {
       showView("story", { pushHash: true });
     }
+    state.selectedPersonName = null;
+    state.selectedTreeNode = null;
   }
 
   renderTopicSelector();
@@ -563,11 +546,19 @@ function activateDataset(baseDataset, { resetFiltersState = true } = {}) {
   renderPeopleDirectory();
   syncFamilyTreeAvailability();
 
-  // Keep dedicated open page & open person/tree popup refreshed on language switch
+  // Keep dedicated open page, People detail pane, & open popup refreshed on language switch
   if (state.activeView === "event-detail" && state.detailEventId) {
     renderEventDetailPage(state.detailEventId);
-  } else if (state.activeView === "person-profile" && state.profilePersonName) {
-    renderPersonProfilePage(state.profilePersonName);
+  } else if (state.activeView === "people") {
+    if (state.selectedTreeNode && state.dataset.familyTree) {
+      const latestNode = state.dataset.familyTree.nodes.find((n) => n.id === state.selectedTreeNode.id);
+      if (latestNode) {
+        state.selectedTreeNode = latestNode;
+        renderTreeNodeDetailPane(latestNode);
+      }
+    } else {
+      renderPeopleDetailPane();
+    }
   }
   if (!els["person-modal"].classList.contains("hidden")) {
     if (state.popupPersonName) {
@@ -585,13 +576,13 @@ function activateDataset(baseDataset, { resetFiltersState = true } = {}) {
 /* NAVIGATION & HASH ROUTING */
 function showView(viewName, { pushHash = false, hashValue = null } = {}) {
   state.activeView = viewName;
-  const allViews = ["story", "timeline", "people", "event-detail", "person-profile"];
+  const allViews = ["story", "timeline", "people", "event-detail", "family-tree"];
   for (const v of allViews) {
     els[`view-${v}`].classList.toggle("hidden", v !== viewName);
   }
 
   const activeTabHighlight =
-    viewName === "person-profile"
+    viewName === "family-tree"
       ? "people"
       : viewName === "event-detail"
         ? state.returnTab
@@ -606,12 +597,11 @@ function showView(viewName, { pushHash = false, hashValue = null } = {}) {
 
   if (viewName === "story") {
     requestAnimationFrame(() => map2DView?.invalidate());
-  } else if (viewName === "people" && state.peopleSubMode === "tree") {
+  } else if (viewName === "family-tree") {
+    els["view-family-tree"].scrollTop = 0;
     requestAnimationFrame(() => familyTreeView?.drawEdges());
   } else if (viewName === "event-detail") {
     els["view-event-detail"].scrollTop = 0;
-  } else if (viewName === "person-profile") {
-    els["view-person-profile"].scrollTop = 0;
   }
 
   if (pushHash) {
@@ -636,12 +626,11 @@ function openEventDetail(eventId, { pushHash = true } = {}) {
 function openPersonProfile(personName, { pushHash = true } = {}) {
   if (!state.dataset?.facets.peopleCounts.has(personName)) return;
   stopPlayback();
-  if (["story", "timeline", "people"].includes(state.activeView)) {
-    state.returnTab = state.activeView;
+  if (!els["person-modal"].classList.contains("hidden")) {
+    closePersonPopup();
   }
-  state.profilePersonName = personName;
-  renderPersonProfilePage(personName);
-  showView("person-profile", { pushHash, hashValue: `#person/${encodeURIComponent(personName)}` });
+  selectPersonInDirectory(personName, { pushHash: false });
+  showView("people", { pushHash, hashValue: `#person/${encodeURIComponent(personName)}` });
 }
 
 function applyHashRoute() {
@@ -663,25 +652,102 @@ function applyHashRoute() {
     showView("timeline", { pushHash: false });
     return;
   } else if (h === "#people") {
-    setPeopleSubMode("list");
     showView("people", { pushHash: false });
     return;
   } else if (h === "#family" && state.dataset.familyTree) {
-    setPeopleSubMode("tree");
-    showView("people", { pushHash: false });
+    openFamilyTreeForNode(null, { pushHash: false });
+    return;
+  } else if (h.startsWith("#family/") && state.dataset.familyTree) {
+    const nodeId = decodeURIComponent(h.slice(8));
+    openFamilyTreeForNode(nodeId, { pushHash: false });
     return;
   }
   showView("story", { pushHash: false });
 }
 
+function findTreeNodeForPerson(personName) {
+  const tree = state.dataset?.familyTree;
+  if (!tree || !personName) return null;
+  const profile = state.dataset.peopleProfiles?.[personName];
+  return (
+    (tree.nodes || []).find(
+      (n) => n.personName === personName || (profile?.id && n.personId === profile.id)
+    ) || null
+  );
+}
+
+function openFamilyTreeForNode(nodeId = null, { pushHash = true } = {}) {
+  if (!state.dataset?.familyTree) return;
+  if (["story", "timeline", "people"].includes(state.activeView)) {
+    state.returnTab = state.activeView;
+  }
+  if (!els["person-modal"].classList.contains("hidden")) {
+    closePersonPopup();
+  }
+  const hashValue = nodeId ? `#family/${encodeURIComponent(nodeId)}` : "#family";
+  showView("family-tree", { pushHash, hashValue });
+  requestAnimationFrame(() => familyTreeView?.focusNode(nodeId, { scroll: Boolean(nodeId) }));
+}
+
+function formatTreeEdgeLabel(edge, isOutgoing) {
+  if (edge.label) return edge.label;
+  if (edge.type === "parent") return t(state.lang, isOutgoing ? "ftRelChild" : "ftRelParent");
+  if (edge.type === "spouse") return t(state.lang, "ftRelSpouse");
+  if (edge.type === "foster") return t(state.lang, "ftRelFoster");
+  return t(state.lang, "ftRelKin");
+}
+
+function getConnectedRelations(personName) {
+  const results = [];
+  const seenKeys = new Set();
+  const addRel = ({ personName: targetPerson = null, treeNode = null, displayName, relation }) => {
+    const key = (targetPerson || treeNode?.id || displayName || "").toLowerCase();
+    if (!key || key === personName.toLowerCase() || seenKeys.has(key)) return;
+    seenKeys.add(key);
+    results.push({ personName: targetPerson, treeNode, displayName, relation });
+  };
+
+  const profile = state.dataset?.peopleProfiles?.[personName] || null;
+  for (const r of profile?.relations || []) {
+    if (state.dataset.facets.peopleCounts.has(r.name)) {
+      addRel({ personName: r.name, displayName: r.name, relation: r.relation });
+    }
+  }
+
+  // Reverse relations across peopleProfiles so links are always bidirectional
+  for (const [otherName, otherProf] of Object.entries(state.dataset?.peopleProfiles || {})) {
+    if (otherName === personName || !state.dataset.facets.peopleCounts.has(otherName)) continue;
+    const back = (otherProf?.relations || []).find((r) => r.name === personName);
+    if (back) {
+      addRel({ personName: otherName, displayName: otherName, relation: back.relation });
+    }
+  }
+
+  // Merge direct familyTree links (including tree-only relatives like parents/children)
+  const tree = state.dataset?.familyTree;
+  const selfNode = findTreeNodeForPerson(personName);
+  if (tree && selfNode) {
+    const nodeById = new Map((tree.nodes || []).map((n) => [n.id, n]));
+    for (const edge of tree.edges || []) {
+      const isOut = edge.from === selfNode.id;
+      const isIn = edge.to === selfNode.id;
+      if (!isOut && !isIn) continue;
+      const other = nodeById.get(isOut ? edge.to : edge.from);
+      if (!other) continue;
+      addRel({
+        personName: other.personName && state.dataset.facets.peopleCounts.has(other.personName) ? other.personName : null,
+        treeNode: other,
+        displayName: other.name,
+        relation: formatTreeEdgeLabel(edge, isOut)
+      });
+    }
+  }
+
+  return results;
+}
+
 function syncFamilyTreeAvailability() {
   const hasTree = Boolean(state.dataset?.familyTree);
-  els["open-family-tree-btn"].classList.toggle("hidden", !hasTree);
-  els["people-subtabs"].classList.toggle("hidden", !hasTree);
-  if (!hasTree && state.peopleSubMode === "tree") {
-    state.peopleSubMode = "list";
-  }
-  setPeopleSubMode(state.peopleSubMode);
   if (hasTree) {
     if (!familyTreeView) {
       familyTreeView = new FamilyTreeView(els["family-tree-panel"], {
@@ -694,25 +760,9 @@ function syncFamilyTreeAvailability() {
     familyTreeView.render(state.dataset.familyTree, state.lang, state.dataset.confidenceLevels);
   } else {
     els["family-tree-panel"].innerHTML = "";
-  }
-}
-
-function setPeopleSubMode(mode) {
-  const hasTree = Boolean(state.dataset?.familyTree);
-  state.peopleSubMode = mode === "tree" && hasTree ? "tree" : "list";
-  const isTree = state.peopleSubMode === "tree";
-
-  els["subtab-people-list"].classList.toggle("is-active", !isTree);
-  els["subtab-people-list"].setAttribute("aria-selected", String(!isTree));
-  els["subtab-family-tree"].classList.toggle("is-active", isTree);
-  els["subtab-family-tree"].setAttribute("aria-selected", String(isTree));
-
-  els["people-search-wrap"].classList.toggle("hidden", isTree);
-  els["people-grid"].classList.toggle("hidden", isTree);
-  els["family-tree-panel"].classList.toggle("hidden", !isTree);
-
-  if (isTree) {
-    requestAnimationFrame(() => familyTreeView?.drawEdges());
+    if (state.activeView === "family-tree") {
+      showView("story", { pushHash: true });
+    }
   }
 }
 
@@ -1254,10 +1304,21 @@ function renderTimelineBoard() {
   });
 }
 
-/* VIEW 3: SEARCHABLE PEOPLE DIRECTORY (CLICKS INTO DEDICATED BIOGRAPHY PROFILE PAGE) */
+/* VIEW 3: 2-COLUMN SIDEBAR PEOPLE DIRECTORY (CONTENT IN-PLACE, NO POPUP) */
+function selectPersonInDirectory(personName, { pushHash = false } = {}) {
+  state.selectedTreeNode = null;
+  state.selectedPersonName = personName;
+  renderPeopleDirectory();
+  renderPeopleDetailPane();
+  if (pushHash && personName) {
+    const nextHash = `#person/${encodeURIComponent(personName)}`;
+    if (window.location.hash !== nextHash) history.pushState(null, "", nextHash);
+  }
+}
+
 function renderPeopleDirectory() {
-  const grid = els["people-grid"];
-  grid.innerHTML = "";
+  const listEl = els["people-list"];
+  listEl.innerHTML = "";
 
   const q = state.peopleSearchQuery.trim().toLowerCase();
   const allPeople = state.dataset.facets.people;
@@ -1269,8 +1330,16 @@ function renderPeopleDirectory() {
       })
     : allPeople;
 
+  if (
+    !state.selectedTreeNode &&
+    (!state.selectedPersonName || !state.dataset.facets.peopleCounts.has(state.selectedPersonName))
+  ) {
+    state.selectedPersonName = allPeople[0]?.[0] || null;
+  }
+
   if (filtered.length === 0) {
-    grid.innerHTML = `<div class="empty-card"><strong>${t(state.lang, "noMatchTitle")}</strong></div>`;
+    listEl.innerHTML = `<div class="empty-card"><strong>${t(state.lang, "noMatchTitle")}</strong></div>`;
+    if (!state.selectedTreeNode) renderPeopleDetailPane();
     return;
   }
 
@@ -1285,62 +1354,118 @@ function renderPeopleDirectory() {
         ? formatYearLocalized(minY, state.lang)
         : `${formatYearLocalized(minY, state.lang)}–${formatYearLocalized(maxY, state.lang)}`);
 
-    const card = document.createElement("button");
-    card.type = "button";
-    card.className = "person-dir-card";
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = `person-row-btn ${!state.selectedTreeNode && state.selectedPersonName === person ? "is-active" : ""}`;
 
-    const top = document.createElement("div");
-    top.className = "person-dir-top";
-    const name = document.createElement("h3");
-    name.className = "person-dir-name";
-    name.textContent = person;
-    const rightTop = document.createElement("div");
-    rightTop.className = "card-top-right";
-    const countBadge = document.createElement("span");
-    countBadge.className = "person-count-badge";
-    countBadge.textContent = `${count} ${t(
-      state.lang,
-      count === 1 ? "eventSingular" : "eventPlural"
-    )}`;
-    rightTop.appendChild(countBadge);
-    const editPersonLink = makeEditIconLink(profile?.editUrl);
-    if (editPersonLink) rightTop.appendChild(editPersonLink);
-    top.append(name, rightTop);
-
-    card.appendChild(top);
-
-    if (profile?.role) {
-      const role = document.createElement("div");
-      role.className = "person-dir-role";
-      role.textContent = profile.role;
-      card.appendChild(role);
-    }
-
-    const snippet = document.createElement("p");
-    snippet.className = "person-dir-snippet";
-    snippet.textContent =
-      profile?.bio ||
-      t(state.lang, "bioFallbackText", {
-        count,
-        eventNoun: t(state.lang, count === 1 ? "eventSingular" : "eventPlural"),
-        span
-      });
-    card.appendChild(snippet);
-
-    const foot = document.createElement("div");
-    foot.className = "person-dir-foot";
+    const main = document.createElement("div");
+    main.className = "person-row-main";
+    const nameEl = document.createElement("span");
+    nameEl.className = "person-row-name";
+    nameEl.textContent = person;
     const spanEl = document.createElement("span");
-    spanEl.textContent = span;
-    const openLbl = document.createElement("span");
-    openLbl.style.color = "var(--accent)";
-    openLbl.style.fontWeight = "700";
-    openLbl.textContent = t(state.lang, "openProfileBtn");
-    foot.append(spanEl, openLbl);
-    card.appendChild(foot);
+    spanEl.className = "person-row-span";
+    spanEl.textContent = profile?.role ? `${span} · ${profile.role}` : span;
+    main.append(nameEl, spanEl);
 
-    card.addEventListener("click", () => openPersonPopup(person));
-    grid.appendChild(card);
+    const badge = document.createElement("span");
+    badge.className = "person-count-badge";
+    badge.textContent = String(count);
+
+    btn.append(main, badge);
+    btn.addEventListener("click", () => selectPersonInDirectory(person, { pushHash: true }));
+    listEl.appendChild(btn);
   }
+
+  if (!state.selectedTreeNode) renderPeopleDetailPane();
+}
+
+function renderTreeNodeDetailPane(node) {
+  const detail = els["people-detail"];
+  const tree = state.dataset?.familyTree;
+  detail.innerHTML = "";
+  if (!node || !tree) return;
+
+  const head = document.createElement("div");
+  head.className = "people-detail-head";
+  const headLeft = document.createElement("div");
+  if (node.role) {
+    const roleEl = document.createElement("span");
+    roleEl.className = "people-role-badge";
+    roleEl.textContent = node.role;
+    headLeft.appendChild(roleEl);
+  }
+  const h3 = document.createElement("h3");
+  h3.textContent = node.name;
+  const meta = document.createElement("div");
+  meta.className = "people-detail-meta";
+  meta.textContent = node.lifespan || tree.title;
+  headLeft.append(h3, meta);
+
+  const headRight = document.createElement("div");
+  headRight.className = "card-top-right";
+  const editLink = makeEditIconLink(tree.editUrl, t(state.lang, "ftEditTooltip"));
+  if (editLink) headRight.appendChild(editLink);
+  const treeBtn = document.createElement("button");
+  treeBtn.type = "button";
+  treeBtn.className = "step-btn step-btn-primary";
+  treeBtn.textContent = t(state.lang, "viewInFamilyTreeBtn");
+  treeBtn.addEventListener("click", () => openFamilyTreeForNode(node.id));
+  headRight.appendChild(treeBtn);
+
+  head.append(headLeft, headRight);
+  detail.appendChild(head);
+
+  const bioBox = document.createElement("div");
+  bioBox.className = "person-bio-box";
+  if (node.note) {
+    const bioP = document.createElement("p");
+    bioP.className = "person-bio-text";
+    bioP.textContent = node.note;
+    bioBox.appendChild(bioP);
+  }
+
+  const nodeById = new Map((tree.nodes || []).map((n) => [n.id, n]));
+  const relItems = [];
+  for (const e of tree.edges || []) {
+    if (e.from === node.id && nodeById.has(e.to)) {
+      relItems.push({ other: nodeById.get(e.to), label: formatTreeEdgeLabel(e, true) });
+    } else if (e.to === node.id && nodeById.has(e.from)) {
+      relItems.push({ other: nodeById.get(e.from), label: formatTreeEdgeLabel(e, false) });
+    }
+  }
+  if (relItems.length > 0) {
+    const relRow = document.createElement("div");
+    relRow.className = "person-co-row";
+    const lbl = document.createElement("span");
+    lbl.textContent = t(state.lang, "bioRelationsHeading");
+    relRow.appendChild(lbl);
+    for (const { other, label } of relItems) {
+      const chip = document.createElement("button");
+      chip.type = "button";
+      chip.className = "relation-chip";
+      const nSpan = document.createElement("span");
+      nSpan.textContent = other.name;
+      const rSpan = document.createElement("span");
+      rSpan.className = "relation-tag";
+      rSpan.textContent = `· ${label}`;
+      chip.append(nSpan, rSpan);
+      chip.addEventListener("click", () => {
+        if (other.personName && state.dataset.facets.peopleCounts.has(other.personName)) {
+          selectPersonInDirectory(other.personName, { pushHash: true });
+        } else {
+          state.selectedTreeNode = other;
+          state.selectedPersonName = null;
+          renderPeopleDirectory();
+          renderTreeNodeDetailPane(other);
+        }
+      });
+      relRow.appendChild(chip);
+    }
+    bioBox.appendChild(relRow);
+  }
+  detail.appendChild(bioBox);
+  detail.appendChild(buildExternalBioBar(node.name));
 }
 
 /* VIEW 4: DEDICATED FULL-PAGE HISTORY DETAIL READER (FOR LONG PARAGRAPHS & FULL REFERENCES) */
@@ -1598,10 +1723,11 @@ function renderEventDetailPage(eventId) {
   article.appendChild(pager);
 }
 
-/* VIEW 5: DEDICATED FULL-PAGE PERSON BIOGRAPHY PROFILE */
-function renderPersonProfilePage(personName) {
-  const article = els["person-profile-article"];
-  article.innerHTML = "";
+/* RENDER SELECTED PERSON BIOGRAPHY INSIDE #people-detail (NO POPUP) */
+function renderPeopleDetailPane() {
+  const personName = state.selectedPersonName;
+  const detail = els["people-detail"];
+  detail.innerHTML = "";
   if (!personName || !state.dataset) return;
 
   const profile = state.dataset.peopleProfiles?.[personName] || null;
@@ -1616,18 +1742,44 @@ function renderPersonProfilePage(personName) {
       : `${formatYearLocalized(firstYear, state.lang)}–${formatYearLocalized(lastYear, state.lang)}`);
   const cssVars = ["--conf-0", "--conf-1", "--conf-2"];
 
-  // Top Back / Trace on Map bar
-  const navBar = document.createElement("div");
-  navBar.className = "reader-nav-bar";
+  const head = document.createElement("div");
+  head.className = "people-detail-head";
 
-  const backBtn = document.createElement("button");
-  backBtn.type = "button";
-  backBtn.className = "bar-btn";
-  backBtn.textContent = t(state.lang, "backToPeopleBtn");
-  backBtn.addEventListener("click", () => showView("people", { pushHash: true }));
+  const headLeft = document.createElement("div");
+  if (profile?.role) {
+    const roleEl = document.createElement("span");
+    roleEl.className = "people-role-badge";
+    roleEl.textContent = profile.role;
+    headLeft.appendChild(roleEl);
+  }
+  const h3 = document.createElement("h3");
+  h3.textContent = personName;
+  const meta = document.createElement("div");
+  meta.className = "people-detail-meta";
+  meta.textContent = t(state.lang, "personSpanLabel", {
+    span: spanStr,
+    count: personEvents.length,
+    eventNoun: t(state.lang, personEvents.length === 1 ? "eventSingular" : "eventPlural"),
+    places: uniquePlaces.size,
+    placeNoun: t(state.lang, uniquePlaces.size === 1 ? "placeSingular" : "placePlural")
+  });
+  headLeft.append(h3, meta);
 
-  const navRight = document.createElement("div");
-  navRight.className = "card-top-right";
+  const headRight = document.createElement("div");
+  headRight.className = "card-top-right";
+  const editProfileLink = makeEditIconLink(profile?.editUrl);
+  if (editProfileLink) headRight.appendChild(editProfileLink);
+
+  const treeNode = findTreeNodeForPerson(personName);
+  if (treeNode) {
+    const treeBtn = document.createElement("button");
+    treeBtn.type = "button";
+    treeBtn.className = "step-btn";
+    treeBtn.textContent = t(state.lang, "viewInFamilyTreeBtn");
+    treeBtn.addEventListener("click", () => openFamilyTreeForNode(treeNode.id));
+    headRight.appendChild(treeBtn);
+  }
+
   const traceBtn = document.createElement("button");
   traceBtn.type = "button";
   traceBtn.className = "step-btn step-btn-primary";
@@ -1639,50 +1791,18 @@ function renderPersonProfilePage(personName) {
     showView("story", { pushHash: true });
     applyFilters({ fitMap: true });
   });
-  const editProfileLink = makeEditIconLink(profile?.editUrl);
-  if (editProfileLink) navRight.appendChild(editProfileLink);
-  navRight.appendChild(traceBtn);
+  headRight.appendChild(traceBtn);
 
-  navBar.append(backBtn, navRight);
-  article.appendChild(navBar);
+  head.append(headLeft, headRight);
+  detail.appendChild(head);
 
-  // Profile Header
-  const header = document.createElement("header");
-  header.className = "reader-header";
-
-  if (profile?.role) {
-    const roleEl = document.createElement("span");
-    roleEl.className = "people-role-badge";
-    roleEl.style.alignSelf = "flex-start";
-    roleEl.textContent = profile.role;
-    header.appendChild(roleEl);
-  }
-
-  const title = document.createElement("h1");
-  title.className = "reader-title";
-  title.textContent = personName;
-
-  const meta = document.createElement("div");
-  meta.className = "reader-facts";
-  meta.textContent = t(state.lang, "personSpanLabel", {
-    span: spanStr,
-    count: personEvents.length,
-    eventNoun: t(state.lang, personEvents.length === 1 ? "eventSingular" : "eventPlural"),
-    places: uniquePlaces.size,
-    placeNoun: t(state.lang, uniquePlaces.size === 1 ? "placeSingular" : "placePlural")
-  });
-
-  header.append(title, meta);
-  article.appendChild(header);
-
-  // Dedicated Biography Prose + Connected Relations
-  const bioSec = document.createElement("section");
-  bioSec.className = "reader-prose";
+  const bioBox = document.createElement("section");
+  bioBox.className = "person-bio-box";
   const bioLbl = document.createElement("div");
   bioLbl.className = "reader-section-title";
   bioLbl.textContent = t(state.lang, "bioHeading");
   const bioP = document.createElement("p");
-  bioP.className = "reader-lead";
+  bioP.className = "person-bio-text";
   bioP.textContent =
     profile?.bio ||
     t(state.lang, "bioFallbackText", {
@@ -1690,39 +1810,49 @@ function renderPersonProfilePage(personName) {
       eventNoun: t(state.lang, personEvents.length === 1 ? "eventSingular" : "eventPlural"),
       span: spanStr
     });
-  bioSec.append(bioLbl, bioP);
+  bioBox.append(bioLbl, bioP);
 
-  const explicitRelations = (profile?.relations || []).filter((r) =>
-    state.dataset.facets.peopleCounts.has(r.name)
-  );
-  if (explicitRelations.length > 0) {
+  const connectedRelations = getConnectedRelations(personName);
+  if (connectedRelations.length > 0) {
     const relRow = document.createElement("div");
     relRow.className = "person-co-row";
     const lbl = document.createElement("span");
     lbl.textContent = t(state.lang, "bioRelationsHeading");
     relRow.appendChild(lbl);
-    for (const rel of explicitRelations) {
+    for (const rel of connectedRelations) {
       const chip = document.createElement("button");
       chip.type = "button";
       chip.className = "relation-chip";
       const nSpan = document.createElement("span");
-      nSpan.textContent = rel.name;
-      const rSpan = document.createElement("span");
-      rSpan.className = "relation-tag";
-      rSpan.textContent = `· ${rel.relation}`;
-      chip.append(nSpan, rSpan);
-      chip.addEventListener("click", () => openPersonProfile(rel.name));
+      nSpan.textContent = rel.displayName;
+      if (rel.relation) {
+        const rSpan = document.createElement("span");
+        rSpan.className = "relation-tag";
+        rSpan.textContent = `· ${rel.relation}`;
+        chip.append(nSpan, rSpan);
+      } else {
+        chip.appendChild(nSpan);
+      }
+      chip.addEventListener("click", () => {
+        if (rel.personName) {
+          selectPersonInDirectory(rel.personName, { pushHash: true });
+        } else if (rel.treeNode) {
+          state.selectedTreeNode = rel.treeNode;
+          state.selectedPersonName = null;
+          renderPeopleDirectory();
+          renderTreeNodeDetailPane(rel.treeNode);
+        }
+      });
       relRow.appendChild(chip);
     }
-    bioSec.appendChild(relRow);
+    bioBox.appendChild(relRow);
   }
-  article.appendChild(bioSec);
+  detail.appendChild(bioBox);
 
-  // Dedicated Biographical Books & External Biography Reference
   const refSec = document.createElement("section");
-  refSec.className = "reader-section";
+  refSec.className = "person-popup-section";
   const refCount = profile?.references?.length || 0;
-  const h2 = document.createElement("h2");
+  const h2 = document.createElement("h4");
   h2.className = "reader-section-title";
   h2.textContent = refCount > 0
     ? `${t(state.lang, "bioReferencesHeading")} (${refCount})`
@@ -1738,12 +1868,11 @@ function renderPersonProfilePage(personName) {
     refSec.appendChild(refList);
   }
   refSec.appendChild(buildExternalBioBar(personName));
-  article.appendChild(refSec);
+  detail.appendChild(refSec);
 
-  // Compact Chronological Timeline of Events (each links to Dedicated Event Detail & Map)
   const chronSec = document.createElement("section");
-  chronSec.className = "reader-section";
-  const cHead = document.createElement("h2");
+  chronSec.className = "person-popup-section";
+  const cHead = document.createElement("h4");
   cHead.className = "reader-section-title";
   cHead.textContent = `${t(state.lang, "bioChronologyHeading")} (${personEvents.length})`;
   chronSec.appendChild(cHead);
@@ -1803,7 +1932,7 @@ function renderPersonProfilePage(personName) {
   }
 
   chronSec.appendChild(list);
-  article.appendChild(chronSec);
+  detail.appendChild(chronSec);
 }
 
 /* PLAYBACK, LANGUAGE & EVENTS */
@@ -1862,38 +1991,6 @@ function togglePlayback() {
   }
 }
 
-async function handleJsonFile(file) {
-  try {
-    const text = await file.text();
-    const raw = JSON.parse(text);
-    const dataset = normalizeDataset(raw);
-    if (!raw.id) dataset.id = `custom-${Date.now()}`;
-    state.customDatasets.set(dataset.id, dataset);
-    activateDataset(dataset, { resetFiltersState: true });
-    showToast(
-      t(state.lang, "toastLoadedCustom", {
-        title: state.dataset.title,
-        count: state.dataset.events.length
-      })
-    );
-  } catch (err) {
-    showToast(t(state.lang, "toastInvalidJson", { error: err.message }));
-  }
-}
-
-function downloadStarterTemplate() {
-  const blob = new Blob([JSON.stringify(createStarterTemplate(), null, 2)], {
-    type: "application/json"
-  });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = "topic-template.json";
-  a.click();
-  URL.revokeObjectURL(url);
-  showToast(t(state.lang, "toastTemplateDownloaded"));
-}
-
 function openGuideModal() {
   els["guide-modal"].classList.remove("hidden");
   els["close-guide-btn"].focus();
@@ -1915,6 +2012,9 @@ function openPersonPopup(personName, { pushStack = false } = {}) {
   state.popupTreeNode = null;
   state.popupPersonName = personName;
   renderPersonPopup();
+  const treeNode = findTreeNodeForPerson(personName);
+  els["person-modal-tree-btn"].dataset.nodeId = treeNode?.id || "";
+  els["person-modal-tree-btn"].classList.toggle("hidden", !treeNode);
   els["person-modal-trace-btn"].classList.remove("hidden");
   els["person-modal-full-btn"].classList.remove("hidden");
   els["person-modal"].classList.remove("hidden");
@@ -1934,6 +2034,8 @@ function openTreeNodePopup(node, { pushStack = false } = {}) {
   state.popupPersonName = null;
   state.popupTreeNode = node;
   renderTreeNodePopup();
+  els["person-modal-tree-btn"].dataset.nodeId = node.id;
+  els["person-modal-tree-btn"].classList.remove("hidden");
   els["person-modal-trace-btn"].classList.add("hidden");
   els["person-modal-full-btn"].classList.add("hidden");
   els["person-modal"].classList.remove("hidden");
@@ -1980,14 +2082,14 @@ function renderTreeNodePopup() {
     body.appendChild(bioSec);
   }
 
-  // Connected relatives in the family tree
+  // Connected relatives in the family tree (localized directional labels)
   const nodeById = new Map((tree.nodes || []).map((n) => [n.id, n]));
   const relItems = [];
   for (const e of tree.edges || []) {
     if (e.from === node.id && nodeById.has(e.to)) {
-      relItems.push({ other: nodeById.get(e.to), edge: e });
+      relItems.push({ other: nodeById.get(e.to), label: formatTreeEdgeLabel(e, true) });
     } else if (e.to === node.id && nodeById.has(e.from)) {
-      relItems.push({ other: nodeById.get(e.from), edge: e });
+      relItems.push({ other: nodeById.get(e.from), label: formatTreeEdgeLabel(e, false) });
     }
   }
   if (relItems.length > 0) {
@@ -1996,7 +2098,7 @@ function renderTreeNodePopup() {
     const lbl = document.createElement("span");
     lbl.textContent = t(state.lang, "bioRelationsHeading");
     relRow.appendChild(lbl);
-    for (const { other, edge } of relItems) {
+    for (const { other, label } of relItems) {
       const chip = document.createElement("button");
       chip.type = "button";
       chip.className = "relation-chip";
@@ -2004,7 +2106,7 @@ function renderTreeNodePopup() {
       nSpan.textContent = other.name;
       const rSpan = document.createElement("span");
       rSpan.className = "relation-tag";
-      rSpan.textContent = edge.label ? `· ${edge.label}` : `· ${edge.type}`;
+      rSpan.textContent = `· ${label}`;
       chip.append(nSpan, rSpan);
       chip.addEventListener("click", () => {
         if (other.personName) openPersonPopup(other.personName, { pushStack: true });
@@ -2074,27 +2176,32 @@ function renderPersonPopup() {
     });
   bioSec.append(bioLbl, bioP);
 
-  // Connected people (hop smoothly inside popup!)
-  const explicitRelations = (profile?.relations || []).filter((r) =>
-    state.dataset.facets.peopleCounts.has(r.name)
-  );
-  if (explicitRelations.length > 0) {
+  // Connected people (merged from profile relations, reverse links, and family tree)
+  const connectedRelations = getConnectedRelations(personName);
+  if (connectedRelations.length > 0) {
     const relRow = document.createElement("div");
     relRow.className = "person-co-row";
     const lbl = document.createElement("span");
     lbl.textContent = t(state.lang, "bioRelationsHeading");
     relRow.appendChild(lbl);
-    for (const rel of explicitRelations) {
+    for (const rel of connectedRelations) {
       const chip = document.createElement("button");
       chip.type = "button";
       chip.className = "relation-chip";
       const nSpan = document.createElement("span");
-      nSpan.textContent = rel.name;
-      const rSpan = document.createElement("span");
-      rSpan.className = "relation-tag";
-      rSpan.textContent = `· ${rel.relation}`;
-      chip.append(nSpan, rSpan);
-      chip.addEventListener("click", () => openPersonPopup(rel.name, { pushStack: true }));
+      nSpan.textContent = rel.displayName;
+      if (rel.relation) {
+        const rSpan = document.createElement("span");
+        rSpan.className = "relation-tag";
+        rSpan.textContent = `· ${rel.relation}`;
+        chip.append(nSpan, rSpan);
+      } else {
+        chip.appendChild(nSpan);
+      }
+      chip.addEventListener("click", () => {
+        if (rel.personName) openPersonPopup(rel.personName, { pushStack: true });
+        else if (rel.treeNode) openTreeNodePopup(rel.treeNode, { pushStack: true });
+      });
       relRow.appendChild(chip);
     }
     bioSec.appendChild(relRow);
@@ -2207,17 +2314,13 @@ function bindEvents() {
     els[`tab-${tab}`].addEventListener("click", () => showView(tab, { pushHash: true }));
   });
 
-  els["open-family-tree-btn"].addEventListener("click", () => {
-    setPeopleSubMode("tree");
-    showView("people", { pushHash: true, hashValue: "#family" });
+  els["family-tree-back-btn"].addEventListener("click", () => {
+    showView(state.returnTab || "people", { pushHash: true });
   });
-  els["subtab-people-list"].addEventListener("click", () => {
-    setPeopleSubMode("list");
-    if (window.location.hash === "#family") history.pushState(null, "", "#people");
-  });
-  els["subtab-family-tree"].addEventListener("click", () => {
-    setPeopleSubMode("tree");
-    if (window.location.hash !== "#family") history.pushState(null, "", "#family");
+
+  els["person-modal-tree-btn"].addEventListener("click", () => {
+    const nodeId = els["person-modal-tree-btn"].dataset.nodeId || null;
+    openFamilyTreeForNode(nodeId);
   });
 
   els["close-person-modal-btn"].addEventListener("click", closePersonPopup);
@@ -2283,17 +2386,6 @@ function bindEvents() {
     map2DView?.setMapStyle(state.mapStyle);
   });
 
-  els["import-json-btn"].addEventListener("click", () => els["import-json-input"].click());
-  els["import-json-input"].addEventListener("change", (e) => {
-    const file = e.target.files?.[0];
-    if (file) {
-      closeGuideModal();
-      handleJsonFile(file);
-    }
-    e.target.value = "";
-  });
-  els["download-template-btn"].addEventListener("click", downloadStarterTemplate);
-
   els["search-input"].addEventListener("input", (e) => {
     state.filters.query = e.target.value;
     applyFilters({ fitMap: false });
@@ -2333,13 +2425,6 @@ function bindEvents() {
 
   window.addEventListener("popstate", applyHashRoute);
   window.addEventListener("hashchange", applyHashRoute);
-
-  window.addEventListener("dragover", (e) => e.preventDefault());
-  window.addEventListener("drop", (e) => {
-    e.preventDefault();
-    const file = e.dataTransfer?.files?.[0];
-    if (file && file.name.endsWith(".json")) handleJsonFile(file);
-  });
 
   window.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {

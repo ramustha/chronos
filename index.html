@@ -44,7 +44,6 @@
         <button id="theme-toggle-btn" class="bar-btn" type="button" title="Toggle theme">
           <span id="theme-label">Light</span>
         </button>
-        <input id="import-json-input" type="file" accept=".json,application/json" class="sr-only" />
       </div>
     </header>
 
@@ -78,13 +77,8 @@
             <h1 id="topic-title" class="hero-title"></h1>
             <p id="topic-subtitle" class="hero-subtitle"></p>
 
-            <!-- Chapter Quick-Jump Strip + Optional Family Tree Shortcut -->
+            <!-- Chapter Quick-Jump Strip -->
             <div id="chapter-nav" class="chapter-nav" aria-label="Jump to chapter"></div>
-            <div class="hero-shortcuts">
-              <button id="open-family-tree-btn" class="chapter-chip hero-tree-chip hidden" type="button" data-i18n="openFamilyTreeBtn">
-                Family Tree
-              </button>
-            </div>
 
             <!-- Visible Editorial Disclaimer -->
             <div class="disclaimer-box" role="note">
@@ -183,28 +177,26 @@
       </div>
     </main>
 
-    <!-- VIEW 3: PEOPLE (WHO) DIRECTORY -->
+    <!-- VIEW 3: PEOPLE (WHO) 2-COLUMN SIDEBAR DIRECTORY -->
     <main id="view-people" class="board-workspace hidden" aria-label="Historical people directory">
       <div class="board-inner">
-        <div class="board-header people-dir-header">
-          <div>
-            <h2 class="board-title" data-i18n="peopleBoardTitle">Historical Figures — Story by Person</h2>
-            <p class="board-subtitle" data-i18n="peopleBoardSubtitle"></p>
-            <div id="people-subtabs" class="segmented-toggle hidden" role="tablist" aria-label="People views">
-              <button id="subtab-people-list" class="seg-btn is-active" type="button" role="tab" aria-selected="true" data-i18n="subtabPeopleList">People List</button>
-              <button id="subtab-family-tree" class="seg-btn" type="button" role="tab" aria-selected="false" data-i18n="subtabFamilyTree">Family Tree</button>
-            </div>
-          </div>
-          <div id="people-search-wrap" class="search-box people-dir-search">
-            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <circle cx="11" cy="11" r="7"></circle>
-              <path d="M20 20l-3.5-3.5"></path>
-            </svg>
-            <input id="people-search-input" type="search" placeholder="Filter people by name…" aria-label="Filter people" />
-          </div>
+        <div class="board-header">
+          <h2 class="board-title" data-i18n="peopleBoardTitle">Historical Figures — Story by Person</h2>
+          <p class="board-subtitle" data-i18n="peopleBoardSubtitle"></p>
         </div>
-        <div id="people-grid" class="people-grid"></div>
-        <section id="family-tree-panel" class="family-tree-panel hidden" aria-label="Interactive family tree"></section>
+        <div class="people-layout">
+          <aside class="people-sidebar">
+            <div class="search-box">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="M20 20l-3.5-3.5"></path>
+              </svg>
+              <input id="people-search-input" type="search" placeholder="Filter people by name…" aria-label="Filter people" />
+            </div>
+            <div id="people-list" class="people-list"></div>
+          </aside>
+          <section id="people-detail" class="people-detail" aria-live="polite"></section>
+        </div>
       </div>
     </main>
 
@@ -213,14 +205,19 @@
       <article id="event-detail-article" class="reader-article"></article>
     </main>
 
-    <!-- VIEW 5: DEDICATED FULL-PAGE PERSON BIOGRAPHY PROFILE -->
-    <main id="view-person-profile" class="reader-workspace hidden" aria-label="Dedicated person biography">
-      <article id="person-profile-article" class="reader-article"></article>
+    <!-- VIEW 5: DEDICATED FULL-PAGE FAMILY TREE -->
+    <main id="view-family-tree" class="board-workspace hidden" aria-label="Interactive family tree">
+      <div class="board-inner">
+        <div class="reader-nav-bar">
+          <button id="family-tree-back-btn" class="bar-btn" type="button" data-i18n="backBtn">← Back</button>
+        </div>
+        <section id="family-tree-panel" class="family-tree-panel"></section>
+      </div>
     </main>
 
-    <!-- HOW TO USE / GUIDE MODAL (Also hosts Load Custom JSON & Template) -->
+    <!-- HOW TO USE / GUIDE MODAL -->
     <div id="guide-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="guide-modal-title">
-      <div class="modal-card">
+      <div class="modal-card modal-card-guide">
         <div class="modal-header">
           <div>
             <h2 id="guide-modal-title" class="modal-title" data-i18n="guideTitle">How to Study with Chronos</h2>
@@ -233,37 +230,135 @@
         </div>
 
         <div class="modal-body">
-          <div class="guide-steps">
-            <div class="guide-step">
-              <h3 data-i18n="guideStep1Title"></h3>
-              <p data-i18n="guideStep1Body"></p>
-            </div>
-            <div class="guide-step">
-              <h3 data-i18n="guideStep2Title"></h3>
-              <p data-i18n="guideStep2Body"></p>
-            </div>
-            <div class="guide-step">
-              <h3 data-i18n="guideStep3Title"></h3>
-              <p data-i18n="guideStep3Body"></p>
-            </div>
-            <div class="guide-step">
-              <h3 data-i18n="guideStep4Title"></h3>
-              <p data-i18n="guideStep4Body"></p>
-            </div>
-            <div class="guide-step">
-              <h3 data-i18n="guideStep5Title"></h3>
-              <p data-i18n="guideStep5Body"></p>
-            </div>
-          </div>
+          <section class="guide-section">
+            <h3 class="guide-section-title" data-i18n="guideLegendHeading">How to Read Symbols &amp; Colors</h3>
+            <div class="guide-legend-grid">
+              <div class="guide-legend-card">
+                <h4 data-i18n="guideLegendConfTitle">Source Confidence</h4>
+                <div class="guide-legend-list">
+                  <div class="guide-legend-row">
+                    <span class="guide-conf-chip guide-conf-0"><i class="pill-shape shape-conf-0" style="--shape-color: var(--conf-0)"></i><span data-i18n="guideLegendConf0Label">Well-attested</span></span>
+                    <span class="guide-legend-desc" data-i18n="guideLegendConf0Desc"></span>
+                  </div>
+                  <div class="guide-legend-row">
+                    <span class="guide-conf-chip guide-conf-1"><i class="pill-shape shape-conf-1" style="--shape-color: var(--conf-1)"></i><span data-i18n="guideLegendConf1Label">Traditional</span></span>
+                    <span class="guide-legend-desc" data-i18n="guideLegendConf1Desc"></span>
+                  </div>
+                  <div class="guide-legend-row">
+                    <span class="guide-conf-chip guide-conf-2"><i class="pill-shape shape-conf-2" style="--shape-color: var(--conf-2)"></i><span data-i18n="guideLegendConf2Label">Contested</span></span>
+                    <span class="guide-legend-desc" data-i18n="guideLegendConf2Desc"></span>
+                  </div>
+                </div>
+              </div>
 
-          <div class="guide-custom-box">
-            <h3 data-i18n="guideCustomHeading"></h3>
-            <p data-i18n="guideCustomBody"></p>
-            <div class="guide-custom-actions">
-              <button id="import-json-btn" class="step-btn step-btn-primary" type="button" data-i18n="btnLoadJson">Load custom JSON</button>
-              <button id="download-template-btn" class="step-btn" type="button" data-i18n="btnTemplate">Download template JSON</button>
+              <div class="guide-legend-card">
+                <h4 data-i18n="guideLegendMapTitle">Map Lines &amp; Markers</h4>
+                <div class="guide-legend-list">
+                  <div class="guide-legend-row">
+                    <span class="guide-legend-key"><i class="key-swatch key-active"></i></span>
+                    <span class="guide-legend-desc" data-i18n="guideLegendMapActive"></span>
+                  </div>
+                  <div class="guide-legend-row">
+                    <span class="guide-legend-key"><i class="key-swatch key-cause"></i></span>
+                    <span class="guide-legend-desc" data-i18n="guideLegendMapCause"></span>
+                  </div>
+                  <div class="guide-legend-row">
+                    <span class="guide-legend-key"><i class="key-swatch key-related"></i></span>
+                    <span class="guide-legend-desc" data-i18n="guideLegendMapRelated"></span>
+                  </div>
+                  <div class="guide-legend-row">
+                    <span class="guide-legend-key"><span class="guide-city-sample" aria-hidden="true">10</span></span>
+                    <span class="guide-legend-desc" data-i18n="guideLegendMapCity"></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="guide-legend-card">
+                <h4 data-i18n="guideLegendSrcTitle">Sources, Citations &amp; Links</h4>
+                <div class="guide-badge-row" aria-hidden="true">
+                  <span class="source-kind-badge src-quran">✦ Qur'an</span>
+                  <span class="source-kind-badge src-hadith">◈ Hadith</span>
+                  <span class="source-kind-badge src-bio">■ Biography</span>
+                  <span class="source-kind-badge src-chronicle">● Chronicle</span>
+                  <span class="source-kind-badge src-travel">▲ Travelogue</span>
+                  <span class="source-kind-badge src-archive">▣ Archive</span>
+                </div>
+                <p class="guide-legend-note" data-i18n="guideLegendSrcKindsDesc"></p>
+                <div class="guide-legend-list">
+                  <div class="guide-legend-row">
+                    <span class="guide-legend-key"><span class="source-locator-badge">QS 96:1–5</span></span>
+                    <span class="guide-legend-desc" data-i18n="guideLegendSrcLocator"></span>
+                  </div>
+                  <div class="guide-legend-row">
+                    <span class="guide-legend-key"><span class="source-verify-tag" data-i18n="sourceNeedsVerify">verify page</span></span>
+                    <span class="guide-legend-desc" data-i18n="guideLegendSrcVerify"></span>
+                  </div>
+                  <div class="guide-legend-row">
+                    <span class="guide-legend-key"><span class="guide-inline-sample" data-i18n="guideLegendInlineSample">Khadijah</span></span>
+                    <span class="guide-legend-desc" data-i18n="guideLegendInlineDesc"></span>
+                  </div>
+                  <div class="guide-legend-row">
+                    <span class="guide-legend-key"><span class="guide-edit-sample" aria-hidden="true">✎</span></span>
+                    <span class="guide-legend-desc" data-i18n="guideLegendEditDesc"></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="guide-legend-card">
+                <h4 data-i18n="guideLegendTreeTitle">Family Tree Lines</h4>
+                <div class="guide-legend-list">
+                  <div class="guide-legend-row">
+                    <span class="guide-legend-key"><i class="ft-swatch ft-swatch-parent"></i></span>
+                    <span class="guide-legend-desc" data-i18n="guideLegendTreeParent"></span>
+                  </div>
+                  <div class="guide-legend-row">
+                    <span class="guide-legend-key"><i class="ft-swatch ft-swatch-spouse"></i></span>
+                    <span class="guide-legend-desc" data-i18n="guideLegendTreeSpouse"></span>
+                  </div>
+                  <div class="guide-legend-row">
+                    <span class="guide-legend-key"><i class="ft-swatch ft-swatch-kin"></i></span>
+                    <span class="guide-legend-desc" data-i18n="guideLegendTreeKin"></span>
+                  </div>
+                </div>
+              </div>
             </div>
-          </div>
+          </section>
+
+          <section class="guide-section">
+            <h3 class="guide-section-title" data-i18n="guideStepsHeading">Step-by-Step Study Guide</h3>
+            <div class="guide-steps">
+              <div class="guide-step">
+                <h4 data-i18n="guideStep1Title"></h4>
+                <p data-i18n="guideStep1Body"></p>
+              </div>
+              <div class="guide-step">
+                <h4 data-i18n="guideStep2Title"></h4>
+                <p data-i18n="guideStep2Body"></p>
+              </div>
+              <div class="guide-step">
+                <h4 data-i18n="guideStep3Title"></h4>
+                <p data-i18n="guideStep3Body"></p>
+              </div>
+              <div class="guide-step">
+                <h4 data-i18n="guideStep4Title"></h4>
+                <p data-i18n="guideStep4Body"></p>
+              </div>
+              <div class="guide-step">
+                <h4 data-i18n="guideStep5Title"></h4>
+                <p data-i18n="guideStep5Body"></p>
+              </div>
+            </div>
+          </section>
+
+          <section class="guide-section">
+            <h3 class="guide-section-title" data-i18n="guideShortcutsHeading">Keyboard Shortcuts</h3>
+            <div class="guide-shortcuts">
+              <div class="guide-shortcut-item"><kbd>←</kbd> <kbd>→</kbd> <span data-i18n="guideKeyNav"></span></div>
+              <div class="guide-shortcut-item"><kbd>Space</kbd> <span data-i18n="guideKeyPlay"></span></div>
+              <div class="guide-shortcut-item"><kbd>/</kbd> <span data-i18n="guideKeySearch"></span></div>
+              <div class="guide-shortcut-item"><kbd>Esc</kbd> <span data-i18n="guideKeyEsc"></span></div>
+            </div>
+          </section>
         </div>
       </div>
     </div>
@@ -287,8 +382,11 @@
         </div>
         <div id="person-modal-body" class="modal-body"></div>
         <div class="person-modal-footer">
-          <button id="person-modal-trace-btn" class="step-btn step-btn-primary" type="button" data-i18n="studyOnMapBtn">Trace on Map →</button>
-          <button id="person-modal-full-btn" class="step-btn" type="button" data-i18n="openFullProfileBtn">Full Biography Page ↗</button>
+          <div class="person-modal-actions">
+            <button id="person-modal-trace-btn" class="step-btn step-btn-primary" type="button" data-i18n="studyOnMapBtn">Trace on Map →</button>
+            <button id="person-modal-tree-btn" class="step-btn hidden" type="button" data-i18n="viewInFamilyTreeBtn">View in Family Tree ↗</button>
+          </div>
+          <button id="person-modal-full-btn" class="text-btn person-modal-full-link" type="button" data-i18n="openFullProfileBtn">Full Biography ↗</button>
         </div>
       </div>
     </div>

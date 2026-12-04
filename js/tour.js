@@ -5,13 +5,83 @@ const STORAGE_KEY = "chronos-tour-seen-v1";
 const TOUR_STEPS = [
   { selector: "#topic-select", titleKey: "tour1Title", bodyKey: "tour1Body" },
   { selector: ".mode-tabs", titleKey: "tour2Title", bodyKey: "tour2Body" },
-  { selector: "#confidence-pills", titleKey: "tour3Title", bodyKey: "tour3Body" },
-  { selector: "#story-feed .story-card", titleKey: "tour4Title", bodyKey: "tour4Body" },
+  { selector: "#confidence-pills", titleKey: "tour3Title", bodyKey: "tour3Body", visualType: "confidence" },
+  { selector: "#story-feed .story-card", titleKey: "tour4Title", bodyKey: "tour4Body", visualType: "story" },
   { selector: ".story-footer-controls", titleKey: "tour5Title", bodyKey: "tour5Body" },
-  { selector: "#map2d-container", titleKey: "tour6Title", bodyKey: "tour6Body" },
+  { selector: "#map2d-container", titleKey: "tour6Title", bodyKey: "tour6Body", visualType: "map" },
   { selector: ".map-corner-controls", titleKey: "tour7Title", bodyKey: "tour7Body" },
-  { selector: "#edit-topic-btn", titleKey: "tour8Title", bodyKey: "tour8Body" }
+  { selector: "#edit-topic-btn", titleKey: "tour8Title", bodyKey: "tour8Body" },
+  { selector: "#guide-btn", titleKey: "tour9Title", bodyKey: "tour9Body" }
 ];
+
+function buildStepVisual(visualType, lang) {
+  if (!visualType) return null;
+
+  const wrap = document.createElement("div");
+  wrap.className = "tour-visual";
+
+  if (visualType === "confidence") {
+    const items = [
+      { cls: "shape-conf-0", color: "var(--conf-0)", labelKey: "guideLegendConf0Label" },
+      { cls: "shape-conf-1", color: "var(--conf-1)", labelKey: "guideLegendConf1Label" },
+      { cls: "shape-conf-2", color: "var(--conf-2)", labelKey: "guideLegendConf2Label" }
+    ];
+    for (const item of items) {
+      const chip = document.createElement("span");
+      chip.className = "tour-visual-chip";
+      const shape = document.createElement("i");
+      shape.className = `pill-shape ${item.cls}`;
+      shape.style.setProperty("--shape-color", item.color);
+      const label = document.createElement("span");
+      label.textContent = t(lang, item.labelKey);
+      chip.append(shape, label);
+      wrap.appendChild(chip);
+    }
+    return wrap;
+  }
+
+  if (visualType === "story") {
+    const person = document.createElement("span");
+    person.className = "guide-inline-sample";
+    person.textContent = t(lang, "guideLegendInlineSample");
+
+    const locator = document.createElement("span");
+    locator.className = "source-locator-badge";
+    locator.textContent = "QS 96:1–5";
+
+    const verify = document.createElement("span");
+    verify.className = "source-verify-tag";
+    verify.textContent = t(lang, "sourceNeedsVerify");
+
+    wrap.append(person, locator, verify);
+    return wrap;
+  }
+
+  if (visualType === "map") {
+    const lines = [
+      { cls: "key-active", labelKey: "lineTimeline" },
+      { cls: "key-cause", labelKey: "lineCause" },
+      { cls: "key-related", labelKey: "lineRelated" }
+    ];
+    for (const line of lines) {
+      const chip = document.createElement("span");
+      chip.className = "tour-visual-chip";
+      const swatch = document.createElement("i");
+      swatch.className = `key-swatch ${line.cls}`;
+      const label = document.createElement("span");
+      label.textContent = t(lang, line.labelKey);
+      chip.append(swatch, label);
+      wrap.appendChild(chip);
+    }
+    const city = document.createElement("span");
+    city.className = "guide-city-sample";
+    city.textContent = "10";
+    wrap.appendChild(city);
+    return wrap;
+  }
+
+  return null;
+}
 
 function clamp(val, min, max) {
   return Math.max(min, Math.min(max, val));
@@ -216,6 +286,8 @@ export class GuidedTour {
     body.className = "tour-body";
     body.textContent = t(lang, step.bodyKey);
 
+    const visual = buildStepVisual(step.visualType, lang);
+
     const dots = document.createElement("div");
     dots.className = "tour-dots";
     TOUR_STEPS.forEach((_, idx) => {
@@ -246,7 +318,11 @@ export class GuidedTour {
     nextBtn.addEventListener("click", () => this.next());
 
     footer.append(backBtn, dots, nextBtn);
-    this.popover.append(top, title, body, footer);
+    if (visual) {
+      this.popover.append(top, title, body, visual, footer);
+    } else {
+      this.popover.append(top, title, body, footer);
+    }
 
     this.positionStep();
     nextBtn.focus();
@@ -278,7 +354,7 @@ export class GuidedTour {
     this.spotlight.style.width = `${sw}px`;
     this.spotlight.style.height = `${sh}px`;
 
-    const popW = Math.min(350, vw - 28);
+    const popW = Math.min(380, vw - 28);
     this.popover.style.width = `${popW}px`;
     const popH = this.popover.offsetHeight || 200;
 

@@ -13,7 +13,9 @@ export class FamilyTreeView {
     this.nodeEls = new Map();
     this.canvasEl = null;
     this.svgEl = null;
+    this.focusBarEl = null;
     this.focusedId = null;
+    this.pinnedId = null;
     this.resizeObs = null;
   }
 
@@ -23,6 +25,8 @@ export class FamilyTreeView {
     this.confidenceLevels = confidenceLevels || [];
     this.nodeEls.clear();
     this.focusedId = null;
+    this.pinnedId = null;
+    this.focusBarEl = null;
     this.container.innerHTML = "";
 
     if (this.resizeObs) {
@@ -67,6 +71,11 @@ export class FamilyTreeView {
     hint.className = "ft-hint";
     hint.textContent = t(this.lang, "ftHint");
     this.container.appendChild(hint);
+
+    const focusBar = document.createElement("div");
+    focusBar.className = "ft-focus-bar hidden";
+    this.focusBarEl = focusBar;
+    this.container.appendChild(focusBar);
 
     // Scrollable tree canvas with SVG connector overlay behind generation bands
     const scrollWrap = document.createElement("div");
@@ -214,9 +223,9 @@ export class FamilyTreeView {
     }
 
     btn.addEventListener("mouseenter", () => this.setFocus(node.id));
-    btn.addEventListener("mouseleave", () => this.setFocus(null));
+    btn.addEventListener("mouseleave", () => this.setFocus(this.pinnedId));
     btn.addEventListener("focus", () => this.setFocus(node.id));
-    btn.addEventListener("blur", () => this.setFocus(null));
+    btn.addEventListener("blur", () => this.setFocus(this.pinnedId));
     btn.addEventListener("click", () => {
       if (node.personName && this.onOpenPerson) {
         this.onOpenPerson(node.personName);
@@ -226,6 +235,38 @@ export class FamilyTreeView {
     });
 
     return btn;
+  }
+
+  focusNode(nodeId, { scroll = true } = {}) {
+    if (!this.tree) return;
+    const node = nodeId ? (this.tree.nodes || []).find((n) => n.id === nodeId) : null;
+    this.pinnedId = node ? node.id : null;
+
+    if (this.focusBarEl) {
+      this.focusBarEl.innerHTML = "";
+      if (node) {
+        const msg = document.createElement("span");
+        msg.textContent = t(this.lang, "ftFocusedBanner", { name: node.name });
+        const clearBtn = document.createElement("button");
+        clearBtn.type = "button";
+        clearBtn.className = "text-btn";
+        clearBtn.textContent = t(this.lang, "ftClearFocus");
+        clearBtn.addEventListener("click", () => this.focusNode(null, { scroll: false }));
+        this.focusBarEl.append(msg, clearBtn);
+        this.focusBarEl.classList.remove("hidden");
+      } else {
+        this.focusBarEl.classList.add("hidden");
+      }
+    }
+
+    this.setFocus(this.pinnedId);
+    if (node && scroll) {
+      const targetEl = this.nodeEls.get(node.id);
+      requestAnimationFrame(() => {
+        this.drawEdges();
+        targetEl?.scrollIntoView({ behavior: "smooth", block: "center", inline: "center" });
+      });
+    }
   }
 
   setFocus(nodeId) {
