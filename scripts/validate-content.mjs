@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { UI_STRINGS } from "../js/i18n.js";
+import { checkSchemaDocsSync } from "./sync-schema-docs.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
 const contentDir = path.join(root, "content");
@@ -287,6 +288,17 @@ const enKeys = Object.keys(UI_STRINGS.en).sort();
 const idKeys = Object.keys(UI_STRINGS.id).sort();
 if (JSON.stringify(enKeys) !== JSON.stringify(idKeys)) {
   fail(path.join(root, "js/i18n.js"), "UI_STRINGS.en and UI_STRINGS.id keys do not match");
+}
+
+// 6. Validate AGENTS.md & SKILL.md schema sync
+const schemaSync = checkSchemaDocsSync();
+if (!schemaSync.ok) {
+  for (const item of schemaSync.outOfSync) {
+    fail(
+      path.join(root, item.file),
+      `SCHEMA SYNC REMINDER — ${item.reason}. Run \`npm run sync:docs\` and review prose examples.`
+    );
+  }
 }
 
 if (errors.length > 0) {
