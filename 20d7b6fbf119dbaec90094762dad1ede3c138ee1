@@ -1,0 +1,41 @@
+js/schema-normalizer.js
+  ff6ef516aee2a805 37,64,66-67,208
+css/styles.css
+  ff6ef516aee2a805 193-240
+js/app.js
+  ff6ef516aee2a805 67,71,86-102,104-105,109-110,113-114,123,194-195,199-205,676-681,683,888-893,996-1000,1051-1052,1059-1063,1134-1135,1141-1144,1146,1170-1179,1375-1376,1388-1391,1393,1554,1646,1651,1653,1729-1736,1745-1746,1764-1769
+public/data/ibn-battuta.json
+  ff6ef516aee2a805 58,94,128,160,207,241,286,320
+js/studio.js
+  ff6ef516aee2a805 4,26-31,35-38,43,45-52,56-57,67-69,78,95,97-102,177,180-183,197,306-310,312,325,332,355-356,361-362,368-369,390-409,411-413,415-419,441-442,451-456,459,481-484,519,524-525,551-556,559-563,565-581,583-587,596-597,609-614,617-628,636,641,649,661,666-675,677-681,684,692-697,700-711,729,740,745-755,757-761,764,766,773-957
+public/data/spaceflight-milestones.json
+  ff6ef516aee2a805 51,89,125,167,207,243
+public/data/muhammad-sirah.json
+  ff6ef516aee2a805 65,114,159,204,249,303,346,389,447,509,560,609,660,712,772,823,887,947,998,1049,1109,1156,1218
+js/i18n.js
+  ff6ef516aee2a805 17-18,22-24,29-30,33,35,48,131-132,136-138,143-144,147,149,162
+scripts/build-content.mjs
+  ff6ef516aee2a805 92
+index.html
+  ff6ef516aee2a805 6,19,80,140-143,204
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.23",
+  "base_commit_sha": "20d7b6fbf119dbaec90094762dad1ede3c138ee1",
+  "prompts": {
+    "ff6ef516aee2a805": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "9067c400-5ca4-4313-b2f3-f4f323c95fb8",
+        "model": "unknown"
+      },
+      "human_author": "Ramadhani Musthofa <13850126+ramustha@users.noreply.github.com>",
+      "messages": [],
+      "total_additions": 632,
+      "total_deletions": 163,
+      "accepted_lines": 632,
+      "overriden_lines": 0
+    }
+  }
+}
