@@ -34,6 +34,7 @@ function normalizeSource(src) {
     };
   }
   return {
+    sourceId: src?.sourceId || null,
     kind: String(src?.kind || src?.type || "Source"),
     name: String(src?.name || src?.title || "Unnamed source"),
     url: src?.url || null,
@@ -60,7 +61,10 @@ function normalizeEvent(raw, index) {
 
   return {
     id: String(raw.id || `evt-${index + 1}`),
+    sourceFile: raw.sourceFile || null,
     year,
+    placeId: raw.placeId || null,
+    peopleIds: Array.isArray(raw.peopleIds) ? raw.peopleIds.map(String) : [],
     displayDate: String(raw.displayDate ?? raw.d ?? formatYear(year)),
     title: String(raw.title ?? raw.t ?? `Event ${index + 1}`),
     place: String(raw.place ?? raw.w ?? "Unknown location"),
@@ -201,6 +205,7 @@ export function normalizeDataset(raw) {
     for (const [name, p] of Object.entries(raw.people)) {
       if (!p || typeof p !== "object") continue;
       peopleProfiles[name] = {
+        id: p.id ? String(p.id) : null,
         role: p.role ? String(p.role) : "",
         lifespan: p.lifespan ? String(p.lifespan) : "",
         bio: p.bio ? String(p.bio) : "",

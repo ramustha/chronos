@@ -64,11 +64,11 @@ function cacheDom() {
     "view-person-profile", "person-profile-article",
     "search-input", "confidence-pills", "who-banner", "who-banner-text",
     "clear-who-btn", "story-scroll", "topic-category", "era-badge",
-    "topic-title", "topic-subtitle", "chapter-nav", "dataset-disclaimer",
+    "edit-topic-btn", "topic-title", "topic-subtitle", "chapter-nav", "dataset-disclaimer",
     "dataset-date-note", "story-feed", "prev-btn", "play-btn", "play-icon",
     "pause-icon", "next-btn", "step-status", "progress-fill",
     "map2d-container", "map-loading", "route-toggle-btn", "route-toggle-label",
-    "reset-view-btn", "map-active-place",
+    "reset-view-btn", "map-active-place", "edit-active-place-btn",
     "causes-section", "causes-grid", "timeline-chapters",
     "people-search-input", "people-grid", "toast"
   ].forEach((id) => {
@@ -83,13 +83,35 @@ function showToast(message) {
   toastTimer = setTimeout(() => els.toast.classList.add("hidden"), 3200);
 }
 
+const EDIT_ICON_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>`;
+
+function makeEditIconBtn(onClick, tooltip = "") {
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "edit-icon-btn";
+  const label = tooltip || t(state.lang, "editItemTooltip");
+  btn.title = label;
+  btn.setAttribute("aria-label", label);
+  btn.innerHTML = EDIT_ICON_SVG;
+  btn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    onClick();
+  });
+  return btn;
+}
+
 function initPreferences() {
-  const savedTheme = localStorage.getItem("chronostory-theme");
+  const savedTheme =
+    localStorage.getItem("chronos-theme") || localStorage.getItem("chronostory-theme");
   const prefersLight = window.matchMedia?.("(prefers-color-scheme: light)").matches;
   state.theme = savedTheme || (prefersLight ? "light" : "dark");
 
-  const savedLang = localStorage.getItem("chronostory-lang-v2");
+  const savedLang =
+    localStorage.getItem("chronos-lang") || localStorage.getItem("chronostory-lang-v2");
   state.lang = SUPPORTED_LANGS.includes(savedLang) ? savedLang : "id";
+
+  els["edit-topic-btn"].innerHTML = EDIT_ICON_SVG;
+  els["edit-active-place-btn"].innerHTML = EDIT_ICON_SVG;
 
   applyTheme(state.theme, false);
   applyStaticTranslations();
@@ -98,7 +120,7 @@ function initPreferences() {
 function applyTheme(theme, notifyMap = true) {
   state.theme = theme;
   document.documentElement.setAttribute("data-theme", theme);
-  localStorage.setItem("chronostory-theme", theme);
+  localStorage.setItem("chronos-theme", theme);
   els["theme-label"].textContent = t(
     state.lang,
     theme === "dark" ? "btnLight" : "btnDark"
@@ -169,10 +191,18 @@ function buildSourceItemElement(src) {
   const kind = document.createElement("span");
   kind.className = `source-kind-badge ${srcStyle.cls}`;
   kind.textContent = `${srcStyle.glyph} ${src.kind}`;
+  const rightMeta = document.createElement("div");
+  rightMeta.className = "card-top-right";
   const century = document.createElement("span");
   century.className = "source-century";
   century.textContent = src.century || "";
-  top.append(kind, century);
+  rightMeta.appendChild(century);
+  if (src.sourceId) {
+    rightMeta.appendChild(
+      makeEditIconBtn(() => openStudioModal({ type: "source", id: src.sourceId }))
+    );
+  }
+  top.append(kind, rightMeta);
 
   const name = document.createElement("div");
   name.className = "source-name";
@@ -643,7 +673,14 @@ function buildStoryCard(ev, stepNum, cssVars) {
   confBadge.className = `confidence-badge conf-${ev.confidence}`;
   confBadge.textContent = confMeta.label;
 
-  topRow.append(stepDate, confBadge);
+  const topRight = document.createElement("div");
+  topRight.className = "card-top-right";
+  topRight.append(
+    confBadge,
+    makeEditIconBtn(() => openStudioModal({ type: "event", id: ev.id }))
+  );
+
+  topRow.append(stepDate, topRight);
 
   const titleEl = document.createElement("h3");
   titleEl.className = "card-title";
@@ -848,7 +885,12 @@ function renderTimelineBoard() {
       btnTo.textContent = `${formatYearLocalized(toEv.year, state.lang)} · ${toEv.title}`;
       btnTo.addEventListener("click", () => openEventDetail(toEv.id));
 
-      nodes.append(btnFrom, arrow, btnTo);
+      nodes.append(
+        btnFrom,
+        arrow,
+        btnTo,
+        makeEditIconBtn(() => openStudioModal({ type: "link", id: `${link.from}->${link.to}` }))
+      );
       card.appendChild(nodes);
 
       const linkSources =
@@ -951,7 +993,11 @@ function renderTimelineBoard() {
       mapBtn.textContent = t(state.lang, "tlJumpMap");
       mapBtn.addEventListener("click", () => jumpToEventOnMap(ev.id));
 
-      actions.append(detBtn, mapBtn);
+      actions.append(
+        detBtn,
+        mapBtn,
+        makeEditIconBtn(() => openStudioModal({ type: "event", id: ev.id }))
+      );
       main.append(yr, shapeWrap, body, actions);
       row.appendChild(main);
       list.appendChild(row);
@@ -1002,13 +1048,19 @@ function renderPeopleDirectory() {
     const name = document.createElement("h3");
     name.className = "person-dir-name";
     name.textContent = person;
+    const rightTop = document.createElement("div");
+    rightTop.className = "card-top-right";
     const countBadge = document.createElement("span");
     countBadge.className = "person-count-badge";
     countBadge.textContent = `${count} ${t(
       state.lang,
       count === 1 ? "eventSingular" : "eventPlural"
     )}`;
-    top.append(name, countBadge);
+    rightTop.append(
+      countBadge,
+      makeEditIconBtn(() => openStudioModal({ type: "person", id: person }))
+    );
+    top.append(name, rightTop);
 
     card.appendChild(top);
 
@@ -1079,13 +1131,19 @@ function renderEventDetailPage(eventId) {
     crumb.appendChild(chTag);
   }
 
+  const navRight = document.createElement("div");
+  navRight.className = "card-top-right";
   const mapBtn = document.createElement("button");
   mapBtn.type = "button";
   mapBtn.className = "step-btn step-btn-primary";
   mapBtn.textContent = t(state.lang, "viewOnMapBtn");
   mapBtn.addEventListener("click", () => jumpToEventOnMap(ev.id));
+  navRight.append(
+    makeEditIconBtn(() => openStudioModal({ type: "event", id: ev.id })),
+    mapBtn
+  );
 
-  navBar.append(crumb, mapBtn);
+  navBar.append(crumb, navRight);
   article.appendChild(navBar);
 
   // Header
@@ -1109,7 +1167,16 @@ function renderEventDetailPage(eventId) {
 
   const facts = document.createElement("div");
   facts.className = "reader-facts";
-  facts.textContent = `⌖ ${ev.place} (${ev.origLat.toFixed(2)}°, ${ev.origLng.toFixed(2)}°)`;
+  facts.appendChild(
+    document.createTextNode(
+      `⌖ ${ev.place} (${ev.origLat.toFixed(2)}°, ${ev.origLng.toFixed(2)}°)`
+    )
+  );
+  if (ev.placeId) {
+    facts.appendChild(
+      makeEditIconBtn(() => openStudioModal({ type: "place", id: ev.placeId }))
+    );
+  }
 
   header.append(eyebrow, title, facts);
   article.appendChild(header);
@@ -1305,6 +1372,8 @@ function renderPersonProfilePage(personName) {
   backBtn.textContent = t(state.lang, "backToPeopleBtn");
   backBtn.addEventListener("click", () => showView("people", { pushHash: true }));
 
+  const navRight = document.createElement("div");
+  navRight.className = "card-top-right";
   const traceBtn = document.createElement("button");
   traceBtn.type = "button";
   traceBtn.className = "step-btn step-btn-primary";
@@ -1316,8 +1385,12 @@ function renderPersonProfilePage(personName) {
     showView("story", { pushHash: true });
     applyFilters({ fitMap: true });
   });
+  navRight.append(
+    makeEditIconBtn(() => openStudioModal({ type: "person", id: personName })),
+    traceBtn
+  );
 
-  navBar.append(backBtn, traceBtn);
+  navBar.append(backBtn, navRight);
   article.appendChild(navBar);
 
   // Profile Header
@@ -1478,7 +1551,7 @@ function renderPersonProfilePage(personName) {
 function setLanguage(lang) {
   if (!SUPPORTED_LANGS.includes(lang)) return;
   state.lang = lang;
-  localStorage.setItem("chronostory-lang-v2", lang);
+  localStorage.setItem("chronos-lang", lang);
 
   applyStaticTranslations();
   map2DView?.setLang(lang);
@@ -1570,12 +1643,14 @@ function closeGuideModal() {
   els["guide-modal"].classList.add("hidden");
 }
 
-function openStudioModal() {
+function openStudioModal(target = null) {
   if (!studioCtrl) {
     studioCtrl = new StudioController(els["studio-modal-body"], {
       getContext: () => ({
         lang: state.lang,
+        baseDataset: state.baseDataset,
         dataset: state.dataset,
+        idBundle: state.i18nBundles.id,
         registry: state.registry
       }),
       onLivePreviewEvent: ({ evObj, placeObj, srcObj, peopleNames, enLong, idLong }) => {
@@ -1651,10 +1726,24 @@ function openStudioModal() {
         closeStudioModal();
         showToast(t(state.lang, "studioPreviewApplied"));
       },
+      onLivePreviewTopic: (topicObj) => {
+        state.baseDataset.title = topicObj.title.en;
+        state.baseDataset.subtitle = topicObj.subtitle.en;
+        state.baseDataset.disclaimer = topicObj.disclaimer.en;
+        if (state.i18nBundles.id?.[state.baseDataset.id]) {
+          state.i18nBundles.id[state.baseDataset.id].title = topicObj.title.id;
+          state.i18nBundles.id[state.baseDataset.id].subtitle = topicObj.subtitle.id;
+          state.i18nBundles.id[state.baseDataset.id].disclaimer = topicObj.disclaimer.id;
+        }
+        activateDataset(state.baseDataset, { resetFiltersState: false });
+        closeStudioModal();
+        showToast(t(state.lang, "studioPreviewApplied"));
+      },
       onToast: showToast
     });
   }
-  studioCtrl.render();
+  if (target) studioCtrl.openTarget(target);
+  else studioCtrl.render();
   els["studio-modal"].classList.remove("hidden");
   els["close-studio-btn"].focus();
 }
@@ -1672,7 +1761,12 @@ function bindEvents() {
     els[`tab-${tab}`].addEventListener("click", () => showView(tab, { pushHash: true }));
   });
 
-  els["studio-btn"].addEventListener("click", openStudioModal);
+  els["studio-btn"].addEventListener("click", () => openStudioModal());
+  els["edit-topic-btn"].addEventListener("click", () => openStudioModal({ type: "topic" }));
+  els["edit-active-place-btn"].addEventListener("click", () => {
+    const ev = state.dataset?.eventById.get(state.selectedId);
+    openStudioModal({ type: "place", id: ev?.placeId || null });
+  });
   els["close-studio-btn"].addEventListener("click", closeStudioModal);
   els["studio-modal"].addEventListener("click", (e) => {
     if (e.target === els["studio-modal"]) closeStudioModal();

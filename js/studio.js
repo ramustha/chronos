@@ -1,6 +1,7 @@
 import { t } from "./i18n.js";
 
 const GITHUB_REPO = "ramustha/chronos";
+const GITHUB_BRANCH = "main";
 
 function slugify(str) {
   return String(str || "")
@@ -22,31 +23,40 @@ function downloadText(filename, text, mime = "application/json") {
   URL.revokeObjectURL(url);
 }
 
-function buildGithubNewFileUrl(repoPath, content) {
-  const params = new URLSearchParams({
-    filename: repoPath,
-    value: content
-  });
-  return `https://github.com/${GITHUB_REPO}/new/main?${params.toString()}`;
+function buildGithubUrl(repoPath, content, isExisting = false) {
+  if (isExisting) {
+    return `https://github.com/${GITHUB_REPO}/edit/${GITHUB_BRANCH}/${repoPath}`;
+  }
+  const params = new URLSearchParams({ filename: repoPath, value: content });
+  return `https://github.com/${GITHUB_REPO}/new/${GITHUB_BRANCH}?${params.toString()}`;
 }
 
 export class StudioController {
-  constructor(rootEl, { getContext, onLivePreviewEvent, onLivePreviewPerson, onToast }) {
+  constructor(
+    rootEl,
+    { getContext, onLivePreviewEvent, onLivePreviewPerson, onLivePreviewTopic, onToast }
+  ) {
     this.root = rootEl;
     this.getContext = getContext;
     this.onLivePreviewEvent = onLivePreviewEvent;
     this.onLivePreviewPerson = onLivePreviewPerson;
+    this.onLivePreviewTopic = onLivePreviewTopic;
     this.onToast = onToast;
-    this.entityType = "event"; // "event" | "person" | "place" | "source"
-    this.generatedFiles = [];
+    this.entityType = "event"; // "event" | "person" | "place" | "source" | "link" | "topic"
+    this.targetId = null;
+  }
+
+  openTarget({ type = "event", id = null } = {}) {
+    this.entityType = type;
+    this.targetId = id;
+    this.render();
   }
 
   render() {
-    const { lang, dataset, registry } = this.getContext();
-    if (!dataset) return;
+    const { lang, baseDataset, dataset, idBundle, registry } = this.getContext();
+    if (!dataset || !baseDataset) return;
 
     this.root.innerHTML = "";
-    this.generatedFiles = [];
 
     const tabs = document.createElement("div");
     tabs.className = "studio-tabs";
@@ -54,7 +64,9 @@ export class StudioController {
       ["event", t(lang, "studioTabEvent")],
       ["person", t(lang, "studioTabPerson")],
       ["place", t(lang, "studioTabPlace")],
-      ["source", t(lang, "studioTabSource")]
+      ["source", t(lang, "studioTabSource")],
+      ["link", t(lang, "studioTabLink")],
+      ["topic", t(lang, "studioTabTopic")]
     ];
     for (const [id, label] of defs) {
       const btn = document.createElement("button");
@@ -63,6 +75,7 @@ export class StudioController {
       btn.textContent = label;
       btn.addEventListener("click", () => {
         this.entityType = id;
+        this.targetId = null;
         this.render();
       });
       tabs.appendChild(btn);
@@ -79,15 +92,14 @@ export class StudioController {
     const outputCol = document.createElement("div");
     outputCol.className = "studio-output";
 
-    if (this.entityType === "event") {
-      this.renderEventForm(formCol, outputCol, lang, dataset, registry);
-    } else if (this.entityType === "person") {
-      this.renderPersonForm(formCol, outputCol, lang, dataset, registry);
-    } else if (this.entityType === "place") {
-      this.renderPlaceForm(formCol, outputCol, lang);
-    } else {
-      this.renderSourceForm(formCol, outputCol, lang);
-    }
+    const ctx = { lang, baseDataset, dataset, idTopic: idBundle?.[baseDataset.id] || {}, registry };
+
+    if (this.entityType === "event") this.renderEventForm(formCol, outputCol, ctx);
+    else if (this.entityType === "person") this.renderPersonForm(formCol, outputCol, ctx);
+    else if (this.entityType === "place") this.renderPlaceForm(formCol, outputCol, ctx);
+    else if (this.entityType === "source") this.renderSourceForm(formCol, outputCol, ctx);
+    else if (this.entityType === "link") this.renderLinkForm(formCol, outputCol, ctx);
+    else this.renderTopicForm(formCol, outputCol, ctx);
 
     grid.append(formCol, outputCol);
     this.root.appendChild(grid);
@@ -162,10 +174,13 @@ export class StudioController {
       const ghLink = document.createElement("a");
       ghLink.className = "tl-mini-btn tl-mini-btn-accent";
       ghLink.style.textDecoration = "none";
-      ghLink.href = buildGithubNewFileUrl(file.repoPath, file.content);
+      ghLink.href = buildGithubUrl(file.repoPath, file.content, Boolean(file.isExisting));
       ghLink.target = "_blank";
       ghLink.rel = "noopener noreferrer";
-      ghLink.textContent = t(lang, "studioGithubPrBtn");
+      ghLink.textContent = t(
+        lang,
+        file.isExisting ? "studioGithubEditBtn" : "studioGithubPrBtn"
+      );
 
       actions.append(copyBtn, dlBtn, ghLink);
       bar.append(pathCode, actions);
@@ -179,12 +194,11 @@ export class StudioController {
     }
   }
 
-  renderEventForm(formCol, outputCol, lang, dataset, registry) {
+  renderEventForm(formCol, outputCol, { lang, baseDataset, dataset, idTopic, registry }) {
     const places = registry?.places || [];
     const sources = registry?.sources || [];
     const people = registry?.people || [];
 
-    // Existing event loader
     const existingSel = document.createElement("select");
     existingSel.className = "studio-input";
     existingSel.innerHTML = `<option value="">${t(lang, "studioNewEventOpt")}</option>`;
@@ -241,30 +255,24 @@ export class StudioController {
     const sumIdIn = document.createElement("textarea");
     sumIdIn.className = "studio-textarea";
     sumIdIn.rows = 2;
-    sumIdIn.placeholder = "Ringkasan 1-2 kalimat untuk linimasa...";
 
     const sumEnIn = document.createElement("textarea");
     sumEnIn.className = "studio-textarea";
     sumEnIn.rows = 2;
-    sumEnIn.placeholder = "Short 1-2 sentence summary for timeline...";
 
     const longIdIn = document.createElement("textarea");
     longIdIn.className = "studio-textarea";
     longIdIn.rows = 4;
-    longIdIn.placeholder = "Kisah panjang multi-paragraf (pisahkan paragraf dengan baris kosong)...";
 
     const longEnIn = document.createElement("textarea");
     longEnIn.className = "studio-textarea";
     longEnIn.rows = 4;
-    longEnIn.placeholder = "Long multi-paragraph narrative (separate paragraphs with blank lines)...";
 
     const disputedIdIn = document.createElement("input");
     disputedIdIn.className = "studio-input";
-    disputedIdIn.placeholder = "Alasan diperdebatkan (wajib jika level 2)";
 
     const disputedEnIn = document.createElement("input");
     disputedEnIn.className = "studio-input";
-    disputedEnIn.placeholder = "Disputed reason (required if confidence = 2)";
 
     const peopleSel = document.createElement("select");
     peopleSel.className = "studio-input";
@@ -288,7 +296,6 @@ export class StudioController {
 
     const srcSecIn = document.createElement("input");
     srcSecIn.className = "studio-input";
-    srcSecIn.placeholder = "Book / section reference (verify)";
 
     const srcUrlIn = document.createElement("input");
     srcUrlIn.className = "studio-input";
@@ -296,10 +303,13 @@ export class StudioController {
 
     const syncOutput = () => {
       const evId = slugify(idIn.value || titleEnIn.value || titleIdIn.value) || "new-event";
-      const selectedPeopleIds = [...peopleSel.selectedOptions].map((o) => o.value);
-      const numPrefix = String(dataset.events.length + 1).padStart(2, "0");
-      const baseName = `${numPrefix}-${evId}`;
+      const existingBase = baseDataset.eventById.get(existingSel.value);
+      const isExisting = Boolean(existingBase && existingBase.id === evId);
+      const baseName = isExisting && existingBase.sourceFile
+        ? existingBase.sourceFile.replace(/\.json$/, "")
+        : `${String(dataset.events.length + 1).padStart(2, "0")}-${evId}`;
 
+      const selectedPeopleIds = [...peopleSel.selectedOptions].map((o) => o.value);
       const evObj = {
         id: evId,
         year: Number(yearIn.value || 0),
@@ -312,14 +322,14 @@ export class StudioController {
             title: titleEnIn.value.trim() || titleIdIn.value.trim() || "Untitled Event",
             summary: sumEnIn.value.trim() || sumIdIn.value.trim() || "Summary pending.",
             disputed: disputedEnIn.value.trim() || null,
-            historiographyNote: null
+            historiographyNote: existingBase?.historiographyNote || null
           },
           id: {
             displayDate: dateIdIn.value.trim() || `sek. ${yearIn.value} M`,
             title: titleIdIn.value.trim() || titleEnIn.value.trim() || "Peristiwa Baru",
             summary: sumIdIn.value.trim() || sumEnIn.value.trim() || "Ringkasan.",
             disputed: disputedIdIn.value.trim() || null,
-            historiographyNote: null
+            historiographyNote: idTopic.events?.[evId]?.historiographyNote || null
           }
         },
         sources: [
@@ -342,18 +352,21 @@ export class StudioController {
 
       files.push({
         repoPath: `content/topics/${dataset.id}/events/${baseName}.json`,
-        content: JSON.stringify(evObj, null, 2) + "\n"
+        content: JSON.stringify(evObj, null, 2) + "\n",
+        isExisting
       });
       if (enMd) {
         files.push({
           repoPath: `content/topics/${dataset.id}/events/${baseName}.en.md`,
-          content: enMd + "\n"
+          content: enMd + "\n",
+          isExisting: Boolean(isExisting && existingBase.longStory?.length)
         });
       }
       if (idMd) {
         files.push({
           repoPath: `content/topics/${dataset.id}/events/${baseName}.id.md`,
-          content: idMd + "\n"
+          content: idMd + "\n",
+          isExisting: Boolean(isExisting && idTopic.events?.[evId]?.longStory?.length)
         });
       }
 
@@ -374,35 +387,41 @@ export class StudioController {
       });
     };
 
-    existingSel.addEventListener("change", () => {
-      const ev = dataset.eventById.get(existingSel.value);
-      if (!ev) return;
-      idIn.value = ev.id;
-      yearIn.value = String(ev.year);
-      confSel.value = String(ev.confidence);
-      if (ev.placeId) placeSel.value = ev.placeId;
-      titleIdIn.value = lang === "id" ? ev.title : "";
-      titleEnIn.value = lang === "en" ? ev.title : ev.title;
-      dateIdIn.value = ev.displayDate;
-      dateEnIn.value = ev.displayDate;
-      sumIdIn.value = ev.summary;
-      sumEnIn.value = ev.summary;
-      longIdIn.value = (ev.longStory || []).join("\n\n");
-      longEnIn.value = (ev.longStory || []).join("\n\n");
-      disputedIdIn.value = ev.disputed || "";
-      disputedEnIn.value = ev.disputed || "";
-      const pids = new Set(ev.peopleIds || []);
+    const loadEventIntoForm = (evId) => {
+      const enEv = baseDataset.eventById.get(evId);
+      if (!enEv) return;
+      const idEv = idTopic.events?.[evId] || {};
+      existingSel.value = evId;
+      idIn.value = enEv.id;
+      yearIn.value = String(enEv.year);
+      confSel.value = String(enEv.confidence);
+      if (enEv.placeId) placeSel.value = enEv.placeId;
+      titleEnIn.value = enEv.title || "";
+      titleIdIn.value = idEv.title || enEv.title || "";
+      dateEnIn.value = enEv.displayDate || "";
+      dateIdIn.value = idEv.displayDate || enEv.displayDate || "";
+      sumEnIn.value = enEv.summary || "";
+      sumIdIn.value = idEv.summary || enEv.summary || "";
+      longEnIn.value = (enEv.longStory || []).join("\n\n");
+      longIdIn.value = (idEv.longStory || []).join("\n\n");
+      disputedEnIn.value = enEv.disputed || "";
+      disputedIdIn.value = idEv.disputed || "";
+      const pids = new Set(enEv.peopleIds || []);
       for (const opt of peopleSel.options) opt.selected = pids.has(opt.value);
-      if (ev.sources[0]?.sourceId) srcSel.value = ev.sources[0].sourceId;
-      srcSecIn.value = ev.sources[0]?.name || "";
-      srcUrlIn.value = ev.sources[0]?.url || "";
+      if (enEv.sources[0]?.sourceId) srcSel.value = enEv.sources[0].sourceId;
+      srcSecIn.value = enEv.sources[0]?.name || "";
+      srcUrlIn.value = enEv.sources[0]?.url || "";
       syncOutput();
+    };
+
+    existingSel.addEventListener("change", () => {
+      if (existingSel.value) loadEventIntoForm(existingSel.value);
+      else syncOutput();
     });
 
     const row2 = document.createElement("div");
     row2.className = "studio-row-2";
     row2.append(this.makeField("Event ID (slug)", idIn), this.makeField("Year", yearIn));
-
     const row3 = document.createElement("div");
     row3.className = "studio-row-2";
     row3.append(this.makeField("Place", placeSel), this.makeField("Confidence", confSel));
@@ -419,8 +438,8 @@ export class StudioController {
       this.makeField("Short summary (EN)", sumEnIn),
       this.makeField("Kisah lengkap Markdown (ID)", longIdIn),
       this.makeField("Long story Markdown (EN)", longEnIn),
-      this.makeField("Alasan diperdebatkan (ID, opsional)", disputedIdIn),
-      this.makeField("Disputed note (EN, optional)", disputedEnIn),
+      this.makeField("Alasan diperdebatkan (ID)", disputedIdIn),
+      this.makeField("Disputed reason (EN)", disputedEnIn),
       this.makeField("People involved (Cmd/Ctrl+Click)", peopleSel),
       this.makeField("Source / Book", srcSel),
       this.makeField("Section / Chapter reference", srcSecIn),
@@ -429,10 +448,15 @@ export class StudioController {
 
     formCol.addEventListener("input", syncOutput);
     formCol.addEventListener("change", syncOutput);
-    syncOutput();
+
+    if (this.targetId && baseDataset.eventById.has(this.targetId)) {
+      loadEventIntoForm(this.targetId);
+    } else {
+      syncOutput();
+    }
   }
 
-  renderPersonForm(formCol, outputCol, lang, dataset, registry) {
+  renderPersonForm(formCol, outputCol, { lang, baseDataset, dataset, idTopic, registry }) {
     const people = registry?.people || [];
     const sources = registry?.sources || [];
 
@@ -448,33 +472,22 @@ export class StudioController {
 
     const nameIn = document.createElement("input");
     nameIn.className = "studio-input";
-    nameIn.placeholder = "Abu Ubaydah ibn al-Jarrah";
-
     const idIn = document.createElement("input");
     idIn.className = "studio-input";
-    idIn.placeholder = "abu-ubaydah-ibn-al-jarrah";
-
     const roleIdIn = document.createElement("input");
     roleIdIn.className = "studio-input";
-    roleIdIn.placeholder = "Sahabat Utama & Panglima";
-
     const roleEnIn = document.createElement("input");
     roleEnIn.className = "studio-input";
-    roleEnIn.placeholder = "Senior Companion & Commander";
-
-    const lifeIn = document.createElement("input");
-    lifeIn.className = "studio-input";
-    lifeIn.placeholder = "c. 583–639 CE";
-
+    const lifeIdIn = document.createElement("input");
+    lifeIdIn.className = "studio-input";
+    const lifeEnIn = document.createElement("input");
+    lifeEnIn.className = "studio-input";
     const bioIdIn = document.createElement("textarea");
     bioIdIn.className = "studio-textarea";
     bioIdIn.rows = 3;
-    bioIdIn.placeholder = "Biografi singkat (Bahasa Indonesia)...";
-
     const bioEnIn = document.createElement("textarea");
     bioEnIn.className = "studio-textarea";
     bioEnIn.rows = 3;
-    bioEnIn.placeholder = "Dedicated biography (English)...";
 
     const relPersonSel = document.createElement("select");
     relPersonSel.className = "studio-input";
@@ -485,14 +498,10 @@ export class StudioController {
       opt.textContent = p.name;
       relPersonSel.appendChild(opt);
     }
-
     const relLabelId = document.createElement("input");
     relLabelId.className = "studio-input";
-    relLabelId.placeholder = "Sahabat dekat";
-
     const relLabelEn = document.createElement("input");
     relLabelEn.className = "studio-input";
-    relLabelEn.placeholder = "Close companion";
 
     const srcSel = document.createElement("select");
     srcSel.className = "studio-input";
@@ -502,19 +511,18 @@ export class StudioController {
       opt.textContent = `${s.kind} — ${s.title}`;
       srcSel.appendChild(opt);
     }
-
     const srcSecIn = document.createElement("input");
     srcSecIn.className = "studio-input";
-    srcSecIn.placeholder = "Biographical section (verify)";
 
     const syncOutput = () => {
       const pid = slugify(idIn.value || nameIn.value) || "new-person";
+      const isExisting = people.some((p) => p.id === pid);
       const obj = {
         id: pid,
         name: nameIn.value.trim() || "New Historical Figure",
         lifespan: {
-          en: lifeIn.value.trim(),
-          id: lifeIn.value.trim()
+          en: lifeEnIn.value.trim(),
+          id: lifeIdIn.value.trim() || lifeEnIn.value.trim()
         },
         role: {
           en: roleEnIn.value.trim() || roleIdIn.value.trim() || "Historical Figure",
@@ -540,30 +548,43 @@ export class StudioController {
           : []
       };
 
-      const files = [
-        {
-          repoPath: `content/people/${pid}.json`,
-          content: JSON.stringify(obj, null, 2) + "\n"
-        }
-      ];
+      this.renderOutputPanel(
+        outputCol,
+        [{ repoPath: `content/people/${pid}.json`, content: JSON.stringify(obj, null, 2) + "\n", isExisting }],
+        lang,
+        () => this.onLivePreviewPerson(obj)
+      );
+    };
 
-      this.renderOutputPanel(outputCol, files, lang, () => {
-        this.onLivePreviewPerson(obj);
-      });
+    const loadPersonIntoForm = (pName) => {
+      const enProf = baseDataset.peopleProfiles?.[pName];
+      const idProf = idTopic.people?.[pName] || {};
+      if (!enProf) return;
+      existingSel.value = pName;
+      nameIn.value = pName;
+      idIn.value = enProf.id || slugify(pName);
+      roleEnIn.value = enProf.role || "";
+      roleIdIn.value = idProf.role || enProf.role || "";
+      lifeEnIn.value = enProf.lifespan || "";
+      lifeIdIn.value = idProf.lifespan || enProf.lifespan || "";
+      bioEnIn.value = enProf.bio || "";
+      bioIdIn.value = idProf.bio || enProf.bio || "";
+      const firstRel = enProf.relations?.[0];
+      if (firstRel) {
+        const foundRel = people.find((p) => p.name === firstRel.name);
+        if (foundRel) relPersonSel.value = foundRel.id;
+        relLabelEn.value = firstRel.relation || "";
+        relLabelId.value = idProf.relations?.[0]?.relation || firstRel.relation || "";
+      }
+      const firstRef = enProf.references?.[0];
+      if (firstRef?.sourceId) srcSel.value = firstRef.sourceId;
+      srcSecIn.value = firstRef?.name || "";
+      syncOutput();
     };
 
     existingSel.addEventListener("change", () => {
-      const pName = existingSel.value;
-      const prof = dataset.peopleProfiles?.[pName];
-      if (!pName || !prof) return;
-      nameIn.value = pName;
-      idIn.value = prof.id || slugify(pName);
-      roleIdIn.value = prof.role || "";
-      roleEnIn.value = prof.role || "";
-      lifeIn.value = prof.lifespan || "";
-      bioIdIn.value = prof.bio || "";
-      bioEnIn.value = prof.bio || "";
-      syncOutput();
+      if (existingSel.value) loadPersonIntoForm(existingSel.value);
+      else syncOutput();
     });
 
     formCol.append(
@@ -572,7 +593,8 @@ export class StudioController {
       this.makeField("Person ID (slug)", idIn),
       this.makeField("Peran (ID)", roleIdIn),
       this.makeField("Role (EN)", roleEnIn),
-      this.makeField("Lifespan / Era", lifeIn),
+      this.makeField("Masa hidup (ID)", lifeIdIn),
+      this.makeField("Lifespan (EN)", lifeEnIn),
       this.makeField("Biografi (ID)", bioIdIn),
       this.makeField("Biography (EN)", bioEnIn),
       this.makeField("Connected Person (optional)", relPersonSel),
@@ -584,36 +606,47 @@ export class StudioController {
 
     formCol.addEventListener("input", syncOutput);
     formCol.addEventListener("change", syncOutput);
-    syncOutput();
+
+    if (this.targetId && baseDataset.peopleProfiles?.[this.targetId]) {
+      loadPersonIntoForm(this.targetId);
+    } else {
+      syncOutput();
+    }
   }
 
-  renderPlaceForm(formCol, outputCol, lang) {
+  renderPlaceForm(formCol, outputCol, { lang, registry }) {
+    const places = registry?.places || [];
+
+    const existingSel = document.createElement("select");
+    existingSel.className = "studio-input";
+    existingSel.innerHTML = `<option value="">${t(lang, "studioNewPlaceOpt")}</option>`;
+    for (const pl of places) {
+      const opt = document.createElement("option");
+      opt.value = pl.id;
+      opt.textContent = `${pl.names?.[lang] || pl.names?.en} (${pl.id})`;
+      existingSel.appendChild(opt);
+    }
+
     const idIn = document.createElement("input");
     idIn.className = "studio-input";
-    idIn.placeholder = "khaybar";
-
     const latIn = document.createElement("input");
     latIn.type = "number";
     latIn.step = "0.001";
     latIn.className = "studio-input";
-    latIn.value = "25.699";
-
+    latIn.value = "21.42";
     const lngIn = document.createElement("input");
     lngIn.type = "number";
     lngIn.step = "0.001";
     lngIn.className = "studio-input";
-    lngIn.value = "39.293";
-
+    lngIn.value = "39.83";
     const nameIdIn = document.createElement("input");
     nameIdIn.className = "studio-input";
-    nameIdIn.placeholder = "Khaibar";
-
     const nameEnIn = document.createElement("input");
     nameEnIn.className = "studio-input";
-    nameEnIn.placeholder = "Khaybar";
 
     const syncOutput = () => {
       const pid = slugify(idIn.value || nameEnIn.value || nameIdIn.value) || "new-place";
+      const isExisting = places.some((p) => p.id === pid);
       const obj = {
         id: pid,
         lat: Number(latIn.value || 0),
@@ -625,12 +658,30 @@ export class StudioController {
       };
       this.renderOutputPanel(
         outputCol,
-        [{ repoPath: `content/places/${pid}.json`, content: JSON.stringify(obj, null, 2) + "\n" }],
+        [{ repoPath: `content/places/${pid}.json`, content: JSON.stringify(obj, null, 2) + "\n", isExisting }],
         lang
       );
     };
 
+    const loadPlace = (pid) => {
+      const pl = places.find((p) => p.id === pid);
+      if (!pl) return;
+      existingSel.value = pid;
+      idIn.value = pl.id;
+      latIn.value = String(pl.lat);
+      lngIn.value = String(pl.lng);
+      nameEnIn.value = pl.names?.en || "";
+      nameIdIn.value = pl.names?.id || "";
+      syncOutput();
+    };
+
+    existingSel.addEventListener("change", () => {
+      if (existingSel.value) loadPlace(existingSel.value);
+      else syncOutput();
+    });
+
     formCol.append(
+      this.makeField(t(lang, "studioLoadExisting"), existingSel),
       this.makeField("Place ID (slug)", idIn),
       this.makeField("Latitude", latIn),
       this.makeField("Longitude", lngIn),
@@ -638,36 +689,44 @@ export class StudioController {
       this.makeField("Place name (EN)", nameEnIn)
     );
     formCol.addEventListener("input", syncOutput);
-    syncOutput();
+
+    if (this.targetId && places.some((p) => p.id === this.targetId)) {
+      loadPlace(this.targetId);
+    } else {
+      syncOutput();
+    }
   }
 
-  renderSourceForm(formCol, outputCol, lang) {
+  renderSourceForm(formCol, outputCol, { lang, registry }) {
+    const sources = registry?.sources || [];
+
+    const existingSel = document.createElement("select");
+    existingSel.className = "studio-input";
+    existingSel.innerHTML = `<option value="">${t(lang, "studioNewSourceOpt")}</option>`;
+    for (const s of sources) {
+      const opt = document.createElement("option");
+      opt.value = s.id;
+      opt.textContent = `${s.kind} — ${s.title} (${s.id})`;
+      existingSel.appendChild(opt);
+    }
+
     const idIn = document.createElement("input");
     idIn.className = "studio-input";
-    idIn.placeholder = "al-waqidi-maghazi";
-
     const kindIn = document.createElement("input");
     kindIn.className = "studio-input";
     kindIn.value = "Early biography";
-
     const titleIn = document.createElement("input");
     titleIn.className = "studio-input";
-    titleIn.placeholder = "al-Waqidi, Kitab al-Maghazi";
-
     const pubIn = document.createElement("input");
     pubIn.className = "studio-input";
-    pubIn.placeholder = "Publisher / edition";
-
     const cenIn = document.createElement("input");
     cenIn.className = "studio-input";
-    cenIn.placeholder = "8th–9th c. CE";
-
     const urlIn = document.createElement("input");
     urlIn.className = "studio-input";
-    urlIn.placeholder = "https://... (optional)";
 
     const syncOutput = () => {
       const sid = slugify(idIn.value || titleIn.value) || "new-source";
+      const isExisting = sources.some((s) => s.id === sid);
       const obj = {
         id: sid,
         kind: kindIn.value.trim() || "Book",
@@ -678,18 +737,224 @@ export class StudioController {
       };
       this.renderOutputPanel(
         outputCol,
-        [{ repoPath: `content/sources/${sid}.json`, content: JSON.stringify(obj, null, 2) + "\n" }],
+        [{ repoPath: `content/sources/${sid}.json`, content: JSON.stringify(obj, null, 2) + "\n", isExisting }],
         lang
       );
     };
 
+    const loadSource = (sid) => {
+      const s = sources.find((x) => x.id === sid);
+      if (!s) return;
+      existingSel.value = sid;
+      idIn.value = s.id;
+      kindIn.value = s.kind || "";
+      titleIn.value = s.title || "";
+      pubIn.value = s.publisher || "";
+      cenIn.value = s.century || "";
+      urlIn.value = s.url || "";
+      syncOutput();
+    };
+
+    existingSel.addEventListener("change", () => {
+      if (existingSel.value) loadSource(existingSel.value);
+      else syncOutput();
+    });
+
     formCol.append(
+      this.makeField(t(lang, "studioLoadExisting"), existingSel),
       this.makeField("Source ID (slug)", idIn),
-      this.makeField("Kind (Qur'an, Hadith, Early biography, Academic, Archive...)", kindIn),
+      this.makeField("Kind", kindIn),
       this.makeField("Work / Book Title", titleIn),
       this.makeField("Publisher / Edition", pubIn),
       this.makeField("Century / Era", cenIn),
       this.makeField("Reference URL (optional)", urlIn)
+    );
+    formCol.addEventListener("input", syncOutput);
+
+    if (this.targetId && sources.some((s) => s.id === this.targetId)) {
+      loadSource(this.targetId);
+    } else {
+      syncOutput();
+    }
+  }
+
+  renderLinkForm(formCol, outputCol, { lang, baseDataset, dataset, idTopic, registry }) {
+    const sources = registry?.sources || [];
+
+    const existingSel = document.createElement("select");
+    existingSel.className = "studio-input";
+    existingSel.innerHTML = `<option value="">${t(lang, "studioNewLinkOpt")}</option>`;
+    for (const l of dataset.explicitLinks) {
+      const key = `${l.from}->${l.to}`;
+      const opt = document.createElement("option");
+      opt.value = key;
+      opt.textContent = `${l.from} → ${l.to} (${l.label})`;
+      existingSel.appendChild(opt);
+    }
+
+    const fromSel = document.createElement("select");
+    fromSel.className = "studio-input";
+    const toSel = document.createElement("select");
+    toSel.className = "studio-input";
+    for (const ev of dataset.events) {
+      const txt = `${ev.year} — ${ev.title} (${ev.id})`;
+      fromSel.append(Object.assign(document.createElement("option"), { value: ev.id, textContent: txt }));
+      toSel.append(Object.assign(document.createElement("option"), { value: ev.id, textContent: txt }));
+    }
+
+    const labelIdIn = document.createElement("input");
+    labelIdIn.className = "studio-input";
+    const labelEnIn = document.createElement("input");
+    labelEnIn.className = "studio-input";
+    const noteIdIn = document.createElement("textarea");
+    noteIdIn.className = "studio-textarea";
+    noteIdIn.rows = 2;
+    const noteEnIn = document.createElement("textarea");
+    noteEnIn.className = "studio-textarea";
+    noteEnIn.rows = 2;
+
+    const srcSel = document.createElement("select");
+    srcSel.className = "studio-input";
+    for (const s of sources) {
+      srcSel.append(Object.assign(document.createElement("option"), { value: s.id, textContent: `${s.kind} — ${s.title}` }));
+    }
+    const srcSecIn = document.createElement("input");
+    srcSecIn.className = "studio-input";
+
+    const syncOutput = () => {
+      const updatedLink = {
+        from: fromSel.value,
+        to: toSel.value,
+        type: "cause",
+        label: {
+          en: labelEnIn.value.trim() || labelIdIn.value.trim() || "led to",
+          id: labelIdIn.value.trim() || labelEnIn.value.trim() || "memicu"
+        },
+        note: {
+          en: noteEnIn.value.trim() || noteIdIn.value.trim() || "",
+          id: noteIdIn.value.trim() || noteEnIn.value.trim() || ""
+        },
+        sources: srcSecIn.value.trim()
+          ? [{ sourceId: srcSel.value, section: srcSecIn.value.trim() }]
+          : []
+      };
+
+      // Build full links.json array with the edited/added entry merged cleanly
+      const all = baseDataset.explicitLinks
+        .filter((l) => `${l.from}->${l.to}` !== `${updatedLink.from}->${updatedLink.to}`)
+        .map((l) => {
+          const k = `${l.from}->${l.to}`;
+          const idL = idTopic.links?.[k];
+          return {
+            from: l.from,
+            to: l.to,
+            type: l.type,
+            label: { en: l.label, id: (typeof idL === "object" ? idL?.label : idL) || l.label },
+            note: l.note ? { en: l.note, id: (typeof idL === "object" ? idL?.note : null) || l.note } : null,
+            sources: (l.sources || []).map((s) => ({ sourceId: s.sourceId || "quran", section: s.name }))
+          };
+        });
+      all.push(updatedLink);
+
+      this.renderOutputPanel(
+        outputCol,
+        [{ repoPath: `content/topics/${dataset.id}/links.json`, content: JSON.stringify(all, null, 2) + "\n", isExisting: true }],
+        lang
+      );
+    };
+
+    const loadLink = (key) => {
+      const enL = baseDataset.explicitLinks.find((l) => `${l.from}->${l.to}` === key);
+      if (!enL) return;
+      const idL = idTopic.links?.[key];
+      existingSel.value = key;
+      fromSel.value = enL.from;
+      toSel.value = enL.to;
+      labelEnIn.value = enL.label || "";
+      labelIdIn.value = (typeof idL === "object" ? idL?.label : idL) || enL.label || "";
+      noteEnIn.value = enL.note || "";
+      noteIdIn.value = (typeof idL === "object" ? idL?.note : null) || enL.note || "";
+      if (enL.sources?.[0]?.sourceId) srcSel.value = enL.sources[0].sourceId;
+      srcSecIn.value = enL.sources?.[0]?.name || "";
+      syncOutput();
+    };
+
+    existingSel.addEventListener("change", () => {
+      if (existingSel.value) loadLink(existingSel.value);
+      else syncOutput();
+    });
+
+    formCol.append(
+      this.makeField(t(lang, "studioLoadExisting"), existingSel),
+      this.makeField("From Event", fromSel),
+      this.makeField("To Event", toSel),
+      this.makeField("Label sebab (ID)", labelIdIn),
+      this.makeField("Cause label (EN)", labelEnIn),
+      this.makeField("Penjelasan (ID)", noteIdIn),
+      this.makeField("Explanation (EN)", noteEnIn),
+      this.makeField("Source / Book", srcSel),
+      this.makeField("Section reference", srcSecIn)
+    );
+    formCol.addEventListener("input", syncOutput);
+    formCol.addEventListener("change", syncOutput);
+
+    if (this.targetId) loadLink(this.targetId);
+    else syncOutput();
+  }
+
+  renderTopicForm(formCol, outputCol, { lang, baseDataset, idTopic }) {
+    const titleIdIn = document.createElement("input");
+    titleIdIn.className = "studio-input";
+    titleIdIn.value = idTopic.title || baseDataset.title;
+
+    const titleEnIn = document.createElement("input");
+    titleEnIn.className = "studio-input";
+    titleEnIn.value = baseDataset.title;
+
+    const subIdIn = document.createElement("input");
+    subIdIn.className = "studio-input";
+    subIdIn.value = idTopic.subtitle || baseDataset.subtitle;
+
+    const subEnIn = document.createElement("input");
+    subEnIn.className = "studio-input";
+    subEnIn.value = baseDataset.subtitle;
+
+    const discIdIn = document.createElement("textarea");
+    discIdIn.className = "studio-textarea";
+    discIdIn.rows = 3;
+    discIdIn.value = idTopic.disclaimer || baseDataset.disclaimer;
+
+    const discEnIn = document.createElement("textarea");
+    discEnIn.className = "studio-textarea";
+    discEnIn.rows = 3;
+    discEnIn.value = baseDataset.disclaimer;
+
+    const syncOutput = () => {
+      const obj = {
+        id: baseDataset.id,
+        title: { en: titleEnIn.value.trim(), id: titleIdIn.value.trim() },
+        subtitle: { en: subEnIn.value.trim(), id: subIdIn.value.trim() },
+        category: { en: baseDataset.category, id: idTopic.category || baseDataset.category },
+        eraLabel: { en: baseDataset.eraLabel, id: idTopic.eraLabel || baseDataset.eraLabel },
+        dateNote: { en: baseDataset.dateNote, id: idTopic.dateNote || baseDataset.dateNote },
+        disclaimer: { en: discEnIn.value.trim(), id: discIdIn.value.trim() },
+        defaultView: baseDataset.defaultView
+      };
+      this.renderOutputPanel(
+        outputCol,
+        [{ repoPath: `content/topics/${baseDataset.id}/topic.json`, content: JSON.stringify(obj, null, 2) + "\n", isExisting: true }],
+        lang,
+        () => this.onLivePreviewTopic(obj)
+      );
+    };
+
+    formCol.append(
+      this.makeField("Judul Topik (ID)", titleIdIn),
+      this.makeField("Topic Title (EN)", titleEnIn),
+      this.makeField("Subjudul (ID)", subIdIn),
+      this.makeField("Subtitle (EN)", subEnIn),
+      this.makeField("Disclaimer Editorial (ID)", discIdIn),
+      this.makeField("Editorial Disclaimer (EN)", discEnIn)
     );
     formCol.addEventListener("input", syncOutput);
     syncOutput();

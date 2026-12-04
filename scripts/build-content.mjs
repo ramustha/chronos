@@ -89,6 +89,7 @@ for (const { id: topicId, dir: tDir, meta } of topicRecords) {
 
     const enEv = {
       id: rawEv.id,
+      sourceFile: f,
       year: rawEv.year,
       placeId: rawEv.placeId,
       peopleIds: rawEv.peopleIds || [],

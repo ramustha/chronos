@@ -48,6 +48,7 @@
   "events": [
     {
       "id": "spu",
+      "sourceFile": "01-spu.json",
       "year": 1957,
       "placeId": "baikonur-cosmodrome",
       "peopleIds": [
@@ -85,6 +86,7 @@
     },
     {
       "id": "vos",
+      "sourceFile": "02-vos.json",
       "year": 1961,
       "placeId": "baikonur-cosmodrome",
       "peopleIds": [
@@ -120,6 +122,7 @@
     },
     {
       "id": "a11",
+      "sourceFile": "03-a11.json",
       "year": 1969,
       "placeId": "kennedy-space-center",
       "peopleIds": [
@@ -161,6 +164,7 @@
     },
     {
       "id": "iss",
+      "sourceFile": "04-iss.json",
       "year": 1998,
       "placeId": "baikonur-cosmodrome",
       "peopleIds": [
@@ -200,6 +204,7 @@
     },
     {
       "id": "jwt",
+      "sourceFile": "05-jwt.json",
       "year": 2021,
       "placeId": "guiana-space-centre",
       "peopleIds": [
@@ -235,6 +240,7 @@
     },
     {
       "id": "ch3",
+      "sourceFile": "06-ch3.json",
       "year": 2023,
       "placeId": "satish-dhawan-space-centre",
       "peopleIds": [

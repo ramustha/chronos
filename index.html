@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ChronoStory — Interactive History Study &amp; Map</title>
+  <title>Chronos — Interactive History Study &amp; Map</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.min.css" />
   <link rel="stylesheet" href="css/styles.css" />
   <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.min.js" defer></script>
@@ -16,6 +16,7 @@
     <header class="top-bar">
       <div class="top-bar-left">
         <span class="brand-mark" aria-hidden="true">◎</span>
+        <span class="brand-name">Chronos</span>
         <label class="sr-only" for="topic-select">Topic</label>
         <select id="topic-select" class="topic-select" title="Choose a historical topic"></select>
       </div>
@@ -76,6 +77,7 @@
             <div class="hero-meta-row">
               <span id="topic-category" class="category-tag"></span>
               <span id="era-badge" class="era-tag"></span>
+              <button id="edit-topic-btn" class="edit-icon-btn" type="button" title="Edit topic info" aria-label="Edit topic info"></button>
             </div>
             <h1 id="topic-title" class="hero-title"></h1>
             <p id="topic-subtitle" class="hero-subtitle"></p>
@@ -135,7 +137,10 @@
 
         <!-- Calm Bottom Map Caption & Key -->
         <div class="map-caption-bar">
-          <div id="map-active-place" class="map-active-place"></div>
+          <div class="map-place-wrap">
+            <div id="map-active-place" class="map-active-place"></div>
+            <button id="edit-active-place-btn" class="edit-icon-btn" type="button" title="Edit this place" aria-label="Edit this place"></button>
+          </div>
           <div class="map-line-key">
             <span class="key-item"><i class="key-swatch key-active"></i><span data-i18n="lineTimeline">Current path</span></span>
             <span class="key-item"><i class="key-swatch key-cause"></i><span data-i18n="lineCause">Cause link</span></span>
@@ -196,7 +201,7 @@
       <div class="modal-card">
         <div class="modal-header">
           <div>
-            <h2 id="guide-modal-title" class="modal-title" data-i18n="guideTitle">How to Study with ChronoStory</h2>
+            <h2 id="guide-modal-title" class="modal-title" data-i18n="guideTitle">How to Study with Chronos</h2>
             <p class="modal-subtitle" data-i18n="guideSubtitle"></p>
           </div>
           <button id="close-guide-btn" class="bar-btn" type="button" data-i18n="btnClose">Close</button>

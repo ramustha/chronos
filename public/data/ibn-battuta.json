@@ -55,6 +55,7 @@
   "events": [
     {
       "id": "tan",
+      "sourceFile": "01-tan.json",
       "year": 1325,
       "placeId": "tangier",
       "peopleIds": [
@@ -90,6 +91,7 @@
     },
     {
       "id": "cai",
+      "sourceFile": "02-cai.json",
       "year": 1326,
       "placeId": "cairo",
       "peopleIds": [
@@ -123,6 +125,7 @@
     },
     {
       "id": "mkk",
+      "sourceFile": "03-mkk.json",
       "year": 1326,
       "placeId": "mecca",
       "peopleIds": [
@@ -154,6 +157,7 @@
     },
     {
       "id": "del",
+      "sourceFile": "04-del.json",
       "year": 1334,
       "placeId": "delhi",
       "peopleIds": [
@@ -200,6 +204,7 @@
     },
     {
       "id": "mld",
+      "sourceFile": "05-mld.json",
       "year": 1343,
       "placeId": "male",
       "peopleIds": [
@@ -233,6 +238,7 @@
     },
     {
       "id": "qzh",
+      "sourceFile": "06-qzh.json",
       "year": 1346,
       "placeId": "quanzhou",
       "peopleIds": [
@@ -277,6 +283,7 @@
     },
     {
       "id": "grn",
+      "sourceFile": "07-grn.json",
       "year": 1350,
       "placeId": "granada",
       "peopleIds": [
@@ -310,6 +317,7 @@
     },
     {
       "id": "tmb",
+      "sourceFile": "08-tmb.json",
       "year": 1353,
       "placeId": "timbuktu",
       "peopleIds": [

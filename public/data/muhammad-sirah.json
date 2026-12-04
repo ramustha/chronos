@@ -62,6 +62,7 @@
   "events": [
     {
       "id": "bir",
+      "sourceFile": "01-bir.json",
       "year": 570,
       "placeId": "mecca",
       "peopleIds": [
@@ -110,6 +111,7 @@
     },
     {
       "id": "inf",
+      "sourceFile": "02-inf.json",
       "year": 571,
       "placeId": "territory-of-banu-sa-d",
       "peopleIds": [
@@ -154,6 +156,7 @@
     },
     {
       "id": "abw",
+      "sourceFile": "03-abw.json",
       "year": 576,
       "placeId": "al-abwa",
       "peopleIds": [
@@ -198,6 +201,7 @@
     },
     {
       "id": "abd",
+      "sourceFile": "04-abd.json",
       "year": 578,
       "placeId": "mecca",
       "peopleIds": [
@@ -242,6 +246,7 @@
     },
     {
       "id": "bah",
+      "sourceFile": "05-bah.json",
       "year": 582,
       "placeId": "busra",
       "peopleIds": [
@@ -295,6 +300,7 @@
     },
     {
       "id": "kha",
+      "sourceFile": "06-kha.json",
       "year": 595,
       "placeId": "mecca",
       "peopleIds": [
@@ -337,6 +343,7 @@
     },
     {
       "id": "bla",
+      "sourceFile": "07-bla.json",
       "year": 605,
       "placeId": "mecca",
       "peopleIds": [
@@ -379,6 +386,7 @@
     },
     {
       "id": "hir",
+      "sourceFile": "08-hir.json",
       "year": 610,
       "placeId": "jabal-al-nur",
       "peopleIds": [
@@ -436,6 +444,7 @@
     },
     {
       "id": "pre",
+      "sourceFile": "09-pre.json",
       "year": 613,
       "placeId": "mecca",
       "peopleIds": [
@@ -497,6 +506,7 @@
     },
     {
       "id": "aby",
+      "sourceFile": "10-aby.json",
       "year": 615,
       "placeId": "aksum",
       "peopleIds": [
@@ -547,6 +557,7 @@
     },
     {
       "id": "boy",
+      "sourceFile": "11-boy.json",
       "year": 616,
       "placeId": "mecca",
       "peopleIds": [
@@ -595,6 +606,7 @@
     },
     {
       "id": "sor",
+      "sourceFile": "12-sor.json",
       "year": 619,
       "placeId": "ta-if",
       "peopleIds": [
@@ -645,6 +657,7 @@
     },
     {
       "id": "isr",
+      "sourceFile": "13-isr.json",
       "year": 621,
       "placeId": "jerusalem",
       "peopleIds": [
@@ -696,6 +709,7 @@
     },
     {
       "id": "hij",
+      "sourceFile": "14-hij.json",
       "year": 622,
       "placeId": "medina",
       "peopleIds": [
@@ -755,6 +769,7 @@
     },
     {
       "id": "con",
+      "sourceFile": "15-con.json",
       "year": 623,
       "placeId": "medina",
       "peopleIds": [
@@ -805,6 +820,7 @@
     },
     {
       "id": "bad",
+      "sourceFile": "16-bad.json",
       "year": 624,
       "placeId": "badr",
       "peopleIds": [
@@ -868,6 +884,7 @@
     },
     {
       "id": "uhu",
+      "sourceFile": "17-uhu.json",
       "year": 625,
       "placeId": "mount-uhud",
       "peopleIds": [
@@ -927,6 +944,7 @@
     },
     {
       "id": "tre",
+      "sourceFile": "18-tre.json",
       "year": 627,
       "placeId": "medina",
       "peopleIds": [
@@ -977,6 +995,7 @@
     },
     {
       "id": "hud",
+      "sourceFile": "19-hud.json",
       "year": 628,
       "placeId": "al-hudaybiyyah",
       "peopleIds": [
@@ -1027,6 +1046,7 @@
     },
     {
       "id": "mec",
+      "sourceFile": "20-mec.json",
       "year": 630,
       "placeId": "mecca",
       "peopleIds": [
@@ -1086,6 +1106,7 @@
     },
     {
       "id": "tab",
+      "sourceFile": "21-tab.json",
       "year": 630,
       "placeId": "tabuk",
       "peopleIds": [
@@ -1132,6 +1153,7 @@
     },
     {
       "id": "far",
+      "sourceFile": "22-far.json",
       "year": 632,
       "placeId": "plain-of-arafat",
       "peopleIds": [
@@ -1193,6 +1215,7 @@
     },
     {
       "id": "dea",
+      "sourceFile": "23-dea.json",
       "year": 632,
       "placeId": "medina",
       "peopleIds": [
