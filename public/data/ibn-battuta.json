@@ -5,6 +5,10 @@
   "title": "Travels of Ibn Battuta",
   "subtitle": "29-year Afro-Eurasian journey documented in the Rihla",
   "category": "Historical Travelogue",
+  "region": "Afro-Eurasia",
+  "trackColor": "#14b8a6",
+  "startYear": 1325,
+  "endYear": 1353,
   "eraLabel": "c. 1325–1354 CE",
   "dateNote": "Dates are approximate reconstructions based on the Rihla dictated to Ibn Juzayy in 1355 CE.",
   "verificationMode": "classical-historical",
@@ -65,6 +69,7 @@
         "id": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/events/01-tan.id.md"
       },
       "year": 1325,
+      "endYear": null,
       "placeId": "tangier",
       "peopleIds": [
         "ibn-battuta"
@@ -111,6 +116,7 @@
         "id": null
       },
       "year": 1326,
+      "endYear": null,
       "placeId": "cairo",
       "peopleIds": [
         "ibn-battuta",
@@ -155,6 +161,7 @@
         "id": null
       },
       "year": 1326,
+      "endYear": null,
       "placeId": "mecca",
       "peopleIds": [
         "ibn-battuta"
@@ -197,6 +204,7 @@
         "id": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/events/04-del.id.md"
       },
       "year": 1334,
+      "endYear": null,
       "placeId": "delhi",
       "peopleIds": [
         "ibn-battuta",
@@ -258,6 +266,7 @@
         "id": null
       },
       "year": 1343,
+      "endYear": null,
       "placeId": "male",
       "peopleIds": [
         "ibn-battuta",
@@ -302,6 +311,7 @@
         "id": "https://github.com/ramustha/chronos/edit/main/content/topics/ibn-battuta/events/06-qzh.id.md"
       },
       "year": 1346,
+      "endYear": null,
       "placeId": "quanzhou",
       "peopleIds": [
         "ibn-battuta"
@@ -361,6 +371,7 @@
         "id": null
       },
       "year": 1350,
+      "endYear": null,
       "placeId": "granada",
       "peopleIds": [
         "ibn-battuta",
@@ -405,6 +416,7 @@
         "id": null
       },
       "year": 1353,
+      "endYear": null,
       "placeId": "timbuktu",
       "peopleIds": [
         "ibn-battuta",

@@ -1,0 +1,43 @@
+{
+  "id": "bp-nineveh-627",
+  "year": 627,
+  "endYear": 628,
+  "placeId": "nineveh",
+  "peopleIds": [
+    "emperor-heraclius",
+    "khosrow-ii"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "December 627 – 628 CE",
+      "title": "Battle of Nineveh & Byzantine Victory",
+      "summary": "Heraclius decisively defeated the Sasanian army near Nineveh in December 627 CE; Khosrow II was overthrown in 628 CE and Persia sued for peace, restoring the pre-war frontier.",
+      "disputed": null,
+      "historiographyNote": null
+    },
+    "id": {
+      "displayDate": "Desember 627 – 628 M",
+      "title": "Pertempuran Niniwe & Kemenangan Bizantium",
+      "summary": "Heraklius mengalahkan pasukan Sasaniyah secara telak di dekat Niniwe pada Desember 627 M; Khosrow II digulingkan pada 628 M dan Persia berdamai mengembalikan perbatasan pra-perang.",
+      "disputed": null,
+      "historiographyNote": null
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "theophanes-chronicle",
+      "section": "Battle of Nineveh & Peace of 628 CE",
+      "locator": "AM 6118–6119 (627–628 CE)",
+      "edition": "Mango & Scott trans. (1997)",
+      "verified": false
+    },
+    {
+      "sourceId": "al-tabari-tarikh",
+      "section": "Defeat & Overthrow of Khosrow II",
+      "locator": "Tarikh al-Tabari, Vol. V (628 CE)",
+      "edition": "SUNY Press trans. C. E. Bosworth",
+      "verified": false
+    }
+  ]
+}

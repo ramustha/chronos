@@ -1,0 +1,26 @@
+{
+  "id": "chlothar-ii",
+  "name": "Chlothar II of Francia",
+  "lifespan": {
+    "en": "584–629 CE",
+    "id": "584–629 M"
+  },
+  "role": {
+    "en": "Merovingian King of the Franks",
+    "id": "Raja Merovingian Bangsa Franka"
+  },
+  "bio": {
+    "en": "Merovingian monarch who ended decades of Frankish civil war in 613 CE, reunited Francia, and issued the Edict of Paris (614 CE) balancing royal and aristocratic authority.",
+    "id": "Raja Merovingian yang mengakhiri perang saudara Franka pada 613 M, menyatukan kembali Francia, dan menerbitkan Dekrit Paris (614 M) untuk menata kekuasaan kerajaan dan bangsawan."
+  },
+  "relations": [],
+  "references": [
+    {
+      "sourceId": "fredegar-chronicle",
+      "section": "Book IV: Reunification of Francia & Edict of Paris",
+      "locator": "Chronicle of Fredegar, IV.40–44",
+      "edition": "J. M. Wallace-Hadrill trans.",
+      "verified": false
+    }
+  ]
+}

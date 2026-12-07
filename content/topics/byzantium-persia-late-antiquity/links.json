@@ -1,0 +1,46 @@
+[
+  {
+    "from": "bp-jerusalem-614",
+    "to": "bp-heraclius-622",
+    "type": "cause",
+    "label": {
+      "en": "forced counter-offensive",
+      "id": "memicu serangan balik"
+    },
+    "note": {
+      "en": "The loss of Jerusalem and Egypt pushed Byzantium to mobilize church treasures and launch Heraclius's 622 CE campaign.",
+      "id": "Jatuhnya Yerusalem dan Mesir mendorong Bizantium memobilisasi sumber daya penuh untuk kampanye Heraklius 622 M."
+    },
+    "sources": [
+      {
+        "sourceId": "theophanes-chronicle",
+        "section": "Mobilization of 622 CE",
+        "locator": "AM 6113",
+        "edition": "Mango & Scott trans. (1997)",
+        "verified": false
+      }
+    ]
+  },
+  {
+    "from": "bp-heraclius-622",
+    "to": "bp-nineveh-627",
+    "type": "cause",
+    "label": {
+      "en": "culminated in victory",
+      "id": "berujung kemenangan"
+    },
+    "note": {
+      "en": "Heraclius's multi-year campaign penetrated Mesopotamia and broke Sasanian resistance at Nineveh.",
+      "id": "Kampanye multi-tahun Heraklius menembus Mesopotamia dan mematahkan perlawanan Sasaniyah di Niniwe."
+    },
+    "sources": [
+      {
+        "sourceId": "theophanes-chronicle",
+        "section": "Nineveh Campaign (627 CE)",
+        "locator": "AM 6118",
+        "edition": "Mango & Scott trans. (1997)",
+        "verified": false
+      }
+    ]
+  }
+]

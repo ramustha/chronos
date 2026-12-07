@@ -1,0 +1,85 @@
+{
+  "id": "byzantium-persia-late-antiquity",
+  "order": 5,
+  "verificationMode": "classical-historical",
+  "defaultView": {
+    "lat": 36.5,
+    "lng": 38,
+    "altitude": 1.6
+  },
+  "title": {
+    "en": "Middle East: Byzantium & Sasanian Persia",
+    "id": "Timur Tengah: Bizantium & Persia Sasaniyah"
+  },
+  "subtitle": {
+    "en": "The great Byzantine–Sasanian War (602–628 CE) unfolding directly north of Arabia during the Sirah",
+    "id": "Perang besar Bizantium–Sasaniyah (602–628 M) yang berlangsung di utara Jazirah Arab sezaman dengan Sirah"
+  },
+  "category": {
+    "en": "Regional History",
+    "id": "Sejarah Regional"
+  },
+  "region": {
+    "en": "Middle East (Byzantium & Persia)",
+    "id": "Timur Tengah (Bizantium & Persia)"
+  },
+  "trackColor": "#f59e0b",
+  "eraLabel": {
+    "en": "602–628 CE",
+    "id": "602–628 M"
+  },
+  "dateNote": {
+    "en": "Dated using Byzantine imperial indictions, Syriac chronicles, and contemporary Roman/Persian records.",
+    "id": "Ditanggalkan berdasarkan kronik kekaisaran Bizantium, kronik Suryani, dan catatan Romawi/Persia sezaman."
+  },
+  "disclaimer": {
+    "en": "Summarizes major geopolitical milestones of the Byzantine–Sasanian conflict for historical context alongside Arabian history.",
+    "id": "Merangkum tonggak geopolitik utama konflik Bizantium–Sasaniyah sebagai konteks sejarah sezaman di utara Jazirah Arab."
+  },
+  "chapters": [
+    {
+      "id": "ch-byz-persia-war",
+      "title": {
+        "en": "The Final Byzantine–Sasanian War (602–628 CE)",
+        "id": "Perang Terakhir Bizantium–Sasaniyah (602–628 M)"
+      },
+      "startYear": 600,
+      "endYear": 632
+    }
+  ],
+  "confidenceLevels": [
+    {
+      "level": 0,
+      "label": {
+        "en": "Well-attested",
+        "id": "Terkonfirmasi kuat"
+      },
+      "description": {
+        "en": "Corroborated by contemporary inscriptions, charters, or multiple independent chronicles.",
+        "id": "Didukung prasasti sezaman, piagam, atau beberapa kronik independen."
+      }
+    },
+    {
+      "level": 1,
+      "label": {
+        "en": "Traditional / Reconstructed",
+        "id": "Riwayat / Rekonstruksi"
+      },
+      "description": {
+        "en": "Reconstructed from later chronicles, foreign annals, or regional historical traditions with approximate dating.",
+        "id": "Direkonstruksi dari kronik kemudian, catatan asing, atau tradisi sejarah lokal dengan perkiraan tahun."
+      }
+    },
+    {
+      "level": 2,
+      "label": {
+        "en": "Contested",
+        "id": "Diperdebatkan"
+      },
+      "description": {
+        "en": "Exact dates, locations, or political details are debated among historians.",
+        "id": "Tanggal pasti, lokasi, atau rincian politiknya masih diperdebatkan para sejarawan."
+      }
+    }
+  ]
+}

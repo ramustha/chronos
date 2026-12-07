@@ -1,0 +1,42 @@
+{
+  "id": "nus-tarumanagara",
+  "year": 570,
+  "endYear": 620,
+  "placeId": "tarumanagara-west-java",
+  "peopleIds": [
+    "tarumanagara-court"
+  ],
+  "confidence": 1,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 570–620 CE (late Tarumanagara era)",
+      "title": "Tarumanagara Maritime Trade in West Java",
+      "summary": "In western Java, the Hindu-Buddhist kingdom of Tarumanagara maintained port networks across the Sunda Strait, sending diplomatic envoys recorded in Chinese chronicles as Tolomo.",
+      "disputed": null,
+      "historiographyNote": "Chinese annals record embassies from Tolomo in the 6th–7th centuries, generally linked by historians to Tarumanagara."
+    },
+    "id": {
+      "displayDate": "sek. 570–620 M (akhir era Tarumanagara)",
+      "title": "Perdagangan Maritim Tarumanagara di Jawa Barat",
+      "summary": "Di Jawa Barat, kerajaan Tarumanagara menjaga jaringan pelabuhan Selat Sunda serta mengirim utusan diplomatik yang dicatat kronik Tiongkok sebagai Tolomo.",
+      "disputed": null,
+      "historiographyNote": "Kronik Tiongkok mencatat utusan dari Tolomo pada abad ke-6–7 M yang umumnya diidentifikasi sejarawan sebagai Tarumanagara."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "coedes-indianized-states",
+      "section": "Early Java — Tarumanagara & Tolomo",
+      "locator": "Ch. IV–V (Tarumanagara)",
+      "edition": "Univ. of Hawaii Press (1968)",
+      "verified": false
+    },
+    {
+      "sourceId": "book-of-sui-tang",
+      "section": "Sui Shu — Embassies from Tolomo",
+      "locator": "Sui Shu, Southern Seas notices",
+      "edition": "Classical Chinese Annals",
+      "verified": false
+    }
+  ]
+}

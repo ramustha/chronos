@@ -1,0 +1,401 @@
+{
+  "id": "byzantium-persia-late-antiquity",
+  "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/byzantium-persia-late-antiquity/topic.json",
+  "contributeUrl": "https://github.com/ramustha/chronos/tree/main/content/topics/byzantium-persia-late-antiquity",
+  "title": "Middle East: Byzantium & Sasanian Persia",
+  "subtitle": "The great Byzantine–Sasanian War (602–628 CE) unfolding directly north of Arabia during the Sirah",
+  "category": "Regional History",
+  "region": "Middle East (Byzantium & Persia)",
+  "trackColor": "#f59e0b",
+  "startYear": 602,
+  "endYear": 628,
+  "eraLabel": "602–628 CE",
+  "dateNote": "Dated using Byzantine imperial indictions, Syriac chronicles, and contemporary Roman/Persian records.",
+  "verificationMode": "classical-historical",
+  "disclaimer": "Summarizes major geopolitical milestones of the Byzantine–Sasanian conflict for historical context alongside Arabian history.",
+  "defaultView": {
+    "lat": 36.5,
+    "lng": 38,
+    "altitude": 1.6
+  },
+  "chapters": [
+    {
+      "id": "ch-byz-persia-war",
+      "title": "The Final Byzantine–Sasanian War (602–628 CE)",
+      "subtitle": "",
+      "startYear": 600,
+      "endYear": 632
+    }
+  ],
+  "confidenceLevels": [
+    {
+      "level": 0,
+      "label": "Well-attested",
+      "description": "Corroborated by contemporary inscriptions, charters, or multiple independent chronicles."
+    },
+    {
+      "level": 1,
+      "label": "Traditional / Reconstructed",
+      "description": "Reconstructed from later chronicles, foreign annals, or regional historical traditions with approximate dating."
+    },
+    {
+      "level": 2,
+      "label": "Contested",
+      "description": "Exact dates, locations, or political details are debated among historians."
+    }
+  ],
+  "events": [
+    {
+      "id": "bp-war-outbreak",
+      "sourceFile": "01-war-outbreak.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/byzantium-persia-late-antiquity/events/01-war-outbreak.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/ctesiphon.json",
+      "storyEditUrls": {
+        "en": null,
+        "id": null
+      },
+      "year": 602,
+      "endYear": 628,
+      "placeId": "ctesiphon",
+      "peopleIds": [
+        "khosrow-ii"
+      ],
+      "displayDate": "602–628 CE",
+      "title": "Outbreak of the Final Byzantine–Sasanian War",
+      "place": "Ctesiphon (Mesopotamia)",
+      "lat": 33.093,
+      "lng": 44.581,
+      "who": [
+        "Khosrow II (Parviz)"
+      ],
+      "summary": "Following the overthrow of Byzantine Emperor Maurice, Sasanian King Khosrow II launched a 26-year war that exhausted both great empires of the Near East.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": null,
+      "sources": [
+        {
+          "sourceId": "theophanes-chronicle",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/theophanes-chronicle.json",
+          "kind": "Chronicle",
+          "name": "Outbreak of Persian War (602 CE)",
+          "locator": "AM 6095 (602–603 CE)",
+          "edition": "Mango & Scott trans. (1997)",
+          "verified": false,
+          "url": null,
+          "publisher": "Byzantine Chronicle Tradition",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "bp-heraclius-accession",
+      "sourceFile": "02-heraclius-accession.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/byzantium-persia-late-antiquity/events/02-heraclius-accession.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/constantinople.json",
+      "storyEditUrls": {
+        "en": null,
+        "id": null
+      },
+      "year": 610,
+      "endYear": null,
+      "placeId": "constantinople",
+      "peopleIds": [
+        "emperor-heraclius"
+      ],
+      "displayDate": "October 610 CE",
+      "title": "Accession of Byzantine Emperor Heraclius",
+      "place": "Constantinople (Istanbul)",
+      "lat": 41.008,
+      "lng": 28.978,
+      "who": [
+        "Emperor Heraclius"
+      ],
+      "summary": "In the same year as the First Revelation in Mecca, Heraclius sailed from Carthage to Constantinople, deposed Phocas, and was crowned Eastern Roman Emperor.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": null,
+      "sources": [
+        {
+          "sourceId": "theophanes-chronicle",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/theophanes-chronicle.json",
+          "kind": "Chronicle",
+          "name": "Accession of Heraclius (610 CE)",
+          "locator": "AM 6102 (Oct 610 CE)",
+          "edition": "Mango & Scott trans. (1997)",
+          "verified": false,
+          "url": null,
+          "publisher": "Byzantine Chronicle Tradition",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "bp-jerusalem-614",
+      "sourceFile": "03-sasanian-jerusalem.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/byzantium-persia-late-antiquity/events/03-sasanian-jerusalem.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/jerusalem.json",
+      "storyEditUrls": {
+        "en": null,
+        "id": null
+      },
+      "year": 614,
+      "endYear": null,
+      "placeId": "jerusalem",
+      "peopleIds": [
+        "khosrow-ii",
+        "emperor-heraclius"
+      ],
+      "displayDate": "May 614 CE",
+      "title": "Sasanian Capture of Jerusalem (Context of QS al-Rum)",
+      "place": "Jerusalem",
+      "lat": 31.78,
+      "lng": 35.23,
+      "who": [
+        "Khosrow II (Parviz)",
+        "Emperor Heraclius"
+      ],
+      "summary": "Sasanian armies under Shahrbaraz captured Jerusalem from Byzantium—a shock across the Near East explicitly referenced in the opening verses of Surah al-Rum (QS 30:2–4).",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": null,
+      "sources": [
+        {
+          "sourceId": "quran",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/quran.json",
+          "kind": "Qur'an",
+          "name": "Surah al-Rum — Byzantine Defeat & Future Victory",
+          "locator": "QS 30:2–4",
+          "edition": "Quran.com",
+          "verified": true,
+          "url": "https://quran.com/30/2-4",
+          "publisher": "Primary scriptural text (Quran.com)",
+          "century": "7th c. CE",
+          "reliabilityNote": null
+        },
+        {
+          "sourceId": "theophanes-chronicle",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/theophanes-chronicle.json",
+          "kind": "Chronicle",
+          "name": "Fall of Jerusalem (614 CE)",
+          "locator": "AM 6106 (614 CE)",
+          "edition": "Mango & Scott trans. (1997)",
+          "verified": false,
+          "url": null,
+          "publisher": "Byzantine Chronicle Tradition",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "bp-heraclius-622",
+      "sourceFile": "04-heraclius-counteroffensive.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/byzantium-persia-late-antiquity/events/04-heraclius-counteroffensive.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/constantinople.json",
+      "storyEditUrls": {
+        "en": null,
+        "id": null
+      },
+      "year": 622,
+      "endYear": null,
+      "placeId": "constantinople",
+      "peopleIds": [
+        "emperor-heraclius"
+      ],
+      "displayDate": "April 622 CE",
+      "title": "Heraclius Launches Counter-Offensive Against Persia",
+      "place": "Constantinople (Istanbul)",
+      "lat": 41.008,
+      "lng": 28.978,
+      "who": [
+        "Emperor Heraclius"
+      ],
+      "summary": "In the exact year of the Hijrah from Mecca to Medina, Emperor Heraclius left Constantinople in person to train a new field army and strike back into Anatolia and Persian territory.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": null,
+      "sources": [
+        {
+          "sourceId": "theophanes-chronicle",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/theophanes-chronicle.json",
+          "kind": "Chronicle",
+          "name": "Heraclius's First Persian Campaign (622 CE)",
+          "locator": "AM 6113 (622 CE)",
+          "edition": "Mango & Scott trans. (1997)",
+          "verified": false,
+          "url": null,
+          "publisher": "Byzantine Chronicle Tradition",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "bp-nineveh-627",
+      "sourceFile": "05-battle-of-nineveh.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/byzantium-persia-late-antiquity/events/05-battle-of-nineveh.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/nineveh.json",
+      "storyEditUrls": {
+        "en": null,
+        "id": null
+      },
+      "year": 627,
+      "endYear": 628,
+      "placeId": "nineveh",
+      "peopleIds": [
+        "emperor-heraclius",
+        "khosrow-ii"
+      ],
+      "displayDate": "December 627 – 628 CE",
+      "title": "Battle of Nineveh & Byzantine Victory",
+      "place": "Nineveh (near Mosul)",
+      "lat": 36.359,
+      "lng": 43.153,
+      "who": [
+        "Emperor Heraclius",
+        "Khosrow II (Parviz)"
+      ],
+      "summary": "Heraclius decisively defeated the Sasanian army near Nineveh in December 627 CE; Khosrow II was overthrown in 628 CE and Persia sued for peace, restoring the pre-war frontier.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": null,
+      "sources": [
+        {
+          "sourceId": "theophanes-chronicle",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/theophanes-chronicle.json",
+          "kind": "Chronicle",
+          "name": "Battle of Nineveh & Peace of 628 CE",
+          "locator": "AM 6118–6119 (627–628 CE)",
+          "edition": "Mango & Scott trans. (1997)",
+          "verified": false,
+          "url": null,
+          "publisher": "Byzantine Chronicle Tradition",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        },
+        {
+          "sourceId": "al-tabari-tarikh",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/al-tabari-tarikh.json",
+          "kind": "Chronicle",
+          "name": "Defeat & Overthrow of Khosrow II",
+          "locator": "Tarikh al-Tabari, Vol. V (628 CE)",
+          "edition": "SUNY Press trans. C. E. Bosworth",
+          "verified": false,
+          "url": null,
+          "publisher": "The History of al-Tabari, SUNY Press (Book)",
+          "century": "9th–10th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "bp-jerusalem-614",
+      "to": "bp-heraclius-622",
+      "type": "cause",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/byzantium-persia-late-antiquity/links.json",
+      "label": "forced counter-offensive",
+      "note": "The loss of Jerusalem and Egypt pushed Byzantium to mobilize church treasures and launch Heraclius's 622 CE campaign.",
+      "sources": [
+        {
+          "sourceId": "theophanes-chronicle",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/theophanes-chronicle.json",
+          "kind": "Chronicle",
+          "name": "Mobilization of 622 CE",
+          "locator": "AM 6113",
+          "edition": "Mango & Scott trans. (1997)",
+          "verified": false,
+          "url": null,
+          "publisher": "Byzantine Chronicle Tradition",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    {
+      "from": "bp-heraclius-622",
+      "to": "bp-nineveh-627",
+      "type": "cause",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/byzantium-persia-late-antiquity/links.json",
+      "label": "culminated in victory",
+      "note": "Heraclius's multi-year campaign penetrated Mesopotamia and broke Sasanian resistance at Nineveh.",
+      "sources": [
+        {
+          "sourceId": "theophanes-chronicle",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/theophanes-chronicle.json",
+          "kind": "Chronicle",
+          "name": "Nineveh Campaign (627 CE)",
+          "locator": "AM 6118",
+          "edition": "Mango & Scott trans. (1997)",
+          "verified": false,
+          "url": null,
+          "publisher": "Byzantine Chronicle Tradition",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    }
+  ],
+  "people": {
+    "Khosrow II (Parviz)": {
+      "id": "khosrow-ii",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/khosrow-ii.json",
+      "role": "Sasanian King of Kings (r. 590–628 CE)",
+      "lifespan": "c. 570–628 CE",
+      "bio": "Last great Sasanian ruler of Persia whose armies conquered Syria, Jerusalem (614 CE), and Egypt before collapsing after Heraclius's counter-offensive and the Battle of Nineveh (627 CE).",
+      "relations": [
+        {
+          "name": "Emperor Heraclius",
+          "relation": "Imperial Rival"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "al-tabari-tarikh",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/al-tabari-tarikh.json",
+          "kind": "Chronicle",
+          "name": "History of the Sasanian Kings — Khosrow Parviz",
+          "locator": "Tarikh al-Tabari, Vol. V (Sasanids)",
+          "edition": "SUNY Press trans. C. E. Bosworth",
+          "verified": false,
+          "url": null,
+          "publisher": "The History of al-Tabari, SUNY Press (Book)",
+          "century": "9th–10th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Emperor Heraclius": {
+      "id": "emperor-heraclius",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/emperor-heraclius.json",
+      "role": "Byzantine Emperor (r. 610–641 CE)",
+      "lifespan": "c. 575–641 CE",
+      "bio": "Eastern Roman emperor who took the throne in 610 CE, led the dramatic counter-offensive against Sasanian Persia in 622–628 CE, and later received diplomatic letters from Prophet Muhammad ﷺ according to early Islamic chronicles.",
+      "relations": [
+        {
+          "name": "Khosrow II (Parviz)",
+          "relation": "Imperial Rival"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "theophanes-chronicle",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/theophanes-chronicle.json",
+          "kind": "Chronicle",
+          "name": "Reign of Heraclius (AM 6102–6120)",
+          "locator": "AM 6102–6119 (610–628 CE)",
+          "edition": "Mango & Scott trans. (1997)",
+          "verified": false,
+          "url": null,
+          "publisher": "Byzantine Chronicle Tradition",
+          "century": "9th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    }
+  },
+  "familyTree": null
+}

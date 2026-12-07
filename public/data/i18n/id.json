@@ -3,6 +3,7 @@
     "title": "Kehidupan Nabi Muhammad ﷺ",
     "subtitle": "Linimasa geografis interaktif Sirah — Makkah, Madinah & Jazirah Arab",
     "category": "Biografi Klasik",
+    "region": "Jazirah Arab (Hijaz)",
     "eraLabel": "sek. 570–632 M",
     "dateNote": "Tanggal merupakan perkiraan konversi antara kalender Hijriah dan Masehi.",
     "disclaimer": "Tingkat keyakinan ini bersifat editorial untuk eksplorasi purwarupa, bukan putusan ilmiah atau keagamaan. Rujukan sumber hanya mencantumkan karya dan bagian umumnya serta perlu ditinjau oleh ahli yang berkompeten sebelum dirilis ke publik.",
@@ -1451,6 +1452,7 @@
     "title": "Perjalanan Ibnu Batutah",
     "subtitle": "Pengembaraan Afro-Eurasia 29 tahun yang tercatat dalam Rihlah",
     "category": "Catatan Perjalanan Sejarah",
+    "region": "Afro-Eurasia",
     "eraLabel": "sek. 1325–1354 M",
     "dateNote": "Tanggal merupakan rekonstruksi perkiraan berdasarkan kitab Rihlah yang didiktekan kepada Ibn Juzayy pada 1355 M.",
     "disclaimer": "Tingkat keyakinan ini bersifat editorial untuk eksplorasi purwarupa, mencerminkan konsensus dan perdebatan akademis atas bagian tertentu dari Rihlah.",
@@ -1668,6 +1670,7 @@
     "title": "Tonggak Eksplorasi Antariksa",
     "subtitle": "Dari satelit buatan pertama hingga pendaratan kutub selatan Bulan",
     "category": "Sains & Sejarah Modern",
+    "region": "Global & Antariksa",
     "eraLabel": "1957–2023 M",
     "dateNote": "Tanggal dicatat menurut Waktu Universal Terkoordinasi (UTC) / kalender Gregorian.",
     "disclaimer": "Tingkat keyakinan ini merupakan indikator editorial verifikasi dokumenter multi-sumber. Integrasi API pemeriksa fakta berita modern akan ditambahkan pada Fase 2.",
@@ -1943,6 +1946,314 @@
             "relation": "Chairman"
           }
         ]
+      }
+    },
+    "familyTree": null
+  },
+  "nusantara-classical": {
+    "title": "Sejarah Nusantara & Indonesia Awal (Abad 6–7)",
+    "subtitle": "Tarumanagara, Kalingga, dan kerajaan maritim Melayu awal pada akhir abad ke-6 & awal abad ke-7 M",
+    "category": "Sejarah Regional",
+    "region": "Indonesia (Nusantara)",
+    "eraLabel": "sek. 570–632 M",
+    "dateNote": "Penanggalan Nusantara awal bersandar pada paleografi dan kronik Dinasti Sui/Tang sehingga bersifat perkiraan.",
+    "disclaimer": "Sejarah Nusantara abad ke-6–7 M direkonstruksi dari prasasti terbatas dan kronik Tiongkok; tahun mencerminkan rentang sejarah perkiraan.",
+    "chapters": [
+      {
+        "id": "ch-java-sumatra",
+        "title": "Kerajaan Maritim Jawa & Sumatra",
+        "subtitle": "",
+        "startYear": 560,
+        "endYear": 640
+      }
+    ],
+    "confidenceLevels": [
+      {
+        "level": 0,
+        "label": "Terkonfirmasi kuat",
+        "description": "Didukung prasasti sezaman, piagam, atau beberapa kronik independen."
+      },
+      {
+        "level": 1,
+        "label": "Riwayat / Rekonstruksi",
+        "description": "Direkonstruksi dari kronik kemudian, catatan asing, atau tradisi sejarah lokal dengan perkiraan tahun."
+      },
+      {
+        "level": 2,
+        "label": "Diperdebatkan",
+        "description": "Tanggal pasti, lokasi, atau rincian politiknya masih diperdebatkan para sejarawan."
+      }
+    ],
+    "links": {
+      "nus-tarumanagara->nus-sumatra-ports": {
+        "label": "pergeseran maritim",
+        "note": "Pengaruh perdagangan maritim berangsur meluas dari Selat Sunda di Jawa Barat menuju koridor Selat Malaka di Sumatra."
+      }
+    },
+    "events": {
+      "nus-tarumanagara": {
+        "displayDate": "sek. 570–620 M (akhir era Tarumanagara)",
+        "title": "Perdagangan Maritim Tarumanagara di Jawa Barat",
+        "place": "Tarumanagara (Jawa Barat)",
+        "summary": "Di Jawa Barat, kerajaan Tarumanagara menjaga jaringan pelabuhan Selat Sunda serta mengirim utusan diplomatik yang dicatat kronik Tiongkok sebagai Tolomo.",
+        "disputed": null,
+        "historiographyNote": "Kronik Tiongkok mencatat utusan dari Tolomo pada abad ke-6–7 M yang umumnya diidentifikasi sejarawan sebagai Tarumanagara."
+      },
+      "nus-kalingga-rise": {
+        "displayDate": "sek. 610–632 M (awal abad ke-7 M)",
+        "title": "Kemunculan Kerajaan Kalingga (Heling) di Jawa Tengah",
+        "place": "Kalingga (Pantai Utara Jawa Tengah)",
+        "summary": "Di pesisir utara Jawa Tengah, Kalingga (dicatat sebagai Heling dalam sumber Tiongkok) berkembang sebagai kerajaan dagang Hindu-Buddha sekaligus pusat kajian ajaran Buddha.",
+        "disputed": null,
+        "historiographyNote": "Kalingga terutama dikenal melalui kronik Dinasti Tang (Jiu Tangshu) serta tradisi sejarah Jawa kemudian."
+      },
+      "nus-sumatra-ports": {
+        "displayDate": "sek. 622 M (awal abad ke-7 M)",
+        "title": "Pelabuhan Melayu Awal di Lembah Musi, Sumatra",
+        "place": "Lembah Musi, Sumatra (Palembang)",
+        "summary": "Sezaman dengan peristiwa Hijrah, bandar-bandar Melayu awal di Sungai Musi dan Selat Malaka mengonsolidasikan perdagangan maritim dengan India dan Tiongkok Tang—menjadi cikal bakal Sriwijaya.",
+        "disputed": null,
+        "historiographyNote": "Prasasti bertarikh tertua Sriwijaya (Kedukan Bukit) bertahun 682 M; awal abad ke-7 M direkonstruksi dari arkeologi dan catatan pelayaran Tiongkok."
+      },
+      "nus-tang-sea-lane": {
+        "displayDate": "sek. 630 M (awal era Dinasti Tang)",
+        "title": "Jalur Maritim Nusantara dan Awal Dinasti Tang",
+        "place": "Kalingga (Pantai Utara Jawa Tengah)",
+        "summary": "Setelah Dinasti Tang menstabilkan Tiongkok (618 M), utusan dagang dan peziarah Buddha semakin ramai melayari pelabuhan Jawa dan Sumatra yang menghubungkan Samudra Hindia dan Laut Tiongkok Selatan.",
+        "disputed": null,
+        "historiographyNote": null
+      }
+    },
+    "people": {
+      "Tarumanagara Court": {
+        "role": "Kerajaan Maritim Jawa Barat",
+        "lifespan": "sek. abad ke-4–7 M",
+        "bio": "Dinasti penguasa Tarumanagara di Jawa Barat, dikenal dari prasasti berbahasa Sanskerta beraksara Pallawa dan catatan diplomatik Tiongkok (Tolomo) sebelum bangkitnya Sunda dan Sriwijaya.",
+        "relations": []
+      },
+      "Kalingga Kingdom (Heling)": {
+        "role": "Kerajaan Awal Jawa Tengah",
+        "lifespan": "sek. abad ke-6–7 M",
+        "bio": "Kerajaan Hindu-Buddha awal di pesisir utara Jawa Tengah yang dicatat sebagai Heling dalam kronik Dinasti Sui dan Tang, serta dikenal dalam tradisi Jawa atas keadilan Ratu Shima.",
+        "relations": []
+      }
+    },
+    "familyTree": null
+  },
+  "byzantium-persia-late-antiquity": {
+    "title": "Timur Tengah: Bizantium & Persia Sasaniyah",
+    "subtitle": "Perang besar Bizantium–Sasaniyah (602–628 M) yang berlangsung di utara Jazirah Arab sezaman dengan Sirah",
+    "category": "Sejarah Regional",
+    "region": "Timur Tengah (Bizantium & Persia)",
+    "eraLabel": "602–628 M",
+    "dateNote": "Ditanggalkan berdasarkan kronik kekaisaran Bizantium, kronik Suryani, dan catatan Romawi/Persia sezaman.",
+    "disclaimer": "Merangkum tonggak geopolitik utama konflik Bizantium–Sasaniyah sebagai konteks sejarah sezaman di utara Jazirah Arab.",
+    "chapters": [
+      {
+        "id": "ch-byz-persia-war",
+        "title": "Perang Terakhir Bizantium–Sasaniyah (602–628 M)",
+        "subtitle": "",
+        "startYear": 600,
+        "endYear": 632
+      }
+    ],
+    "confidenceLevels": [
+      {
+        "level": 0,
+        "label": "Terkonfirmasi kuat",
+        "description": "Didukung prasasti sezaman, piagam, atau beberapa kronik independen."
+      },
+      {
+        "level": 1,
+        "label": "Riwayat / Rekonstruksi",
+        "description": "Direkonstruksi dari kronik kemudian, catatan asing, atau tradisi sejarah lokal dengan perkiraan tahun."
+      },
+      {
+        "level": 2,
+        "label": "Diperdebatkan",
+        "description": "Tanggal pasti, lokasi, atau rincian politiknya masih diperdebatkan para sejarawan."
+      }
+    ],
+    "links": {
+      "bp-jerusalem-614->bp-heraclius-622": {
+        "label": "memicu serangan balik",
+        "note": "Jatuhnya Yerusalem dan Mesir mendorong Bizantium memobilisasi sumber daya penuh untuk kampanye Heraklius 622 M."
+      },
+      "bp-heraclius-622->bp-nineveh-627": {
+        "label": "berujung kemenangan",
+        "note": "Kampanye multi-tahun Heraklius menembus Mesopotamia dan mematahkan perlawanan Sasaniyah di Niniwe."
+      }
+    },
+    "events": {
+      "bp-war-outbreak": {
+        "displayDate": "602–628 M",
+        "title": "Pecahnya Perang Terakhir Bizantium–Sasaniyah",
+        "place": "Ktesifon (Mesopotamia)",
+        "summary": "Usai penggulingan Kaisar Maurice dari Bizantium, Raja Persia Khosrow II melancarkan perang 26 tahun yang menguras kekuatan kedua imperium besar Timur Dekat.",
+        "disputed": null,
+        "historiographyNote": null
+      },
+      "bp-heraclius-accession": {
+        "displayDate": "Oktober 610 M",
+        "title": "Penobatan Kaisar Bizantium Heraklius",
+        "place": "Konstantinopel (Istanbul)",
+        "summary": "Pada tahun yang sama dengan Wahyu Pertama di Makkah, Heraklius berlayar dari Kartago ke Konstantinopel, menggulingkan Phocas, dan dinobatkan sebagai Kaisar Romawi Timur.",
+        "disputed": null,
+        "historiographyNote": null
+      },
+      "bp-jerusalem-614": {
+        "displayDate": "Mei 614 M",
+        "title": "Penaklukan Yerusalem oleh Persia (Konteks QS al-Rum)",
+        "place": "Yerusalem",
+        "summary": "Pasukan Sasaniyah pimpinan Shahrbaraz merebut Yerusalem dari Bizantium—kejutan geopolitik Timur Tengah yang disinggung dalam ayat pembuka Surah al-Rum (QS 30:2–4).",
+        "disputed": null,
+        "historiographyNote": null
+      },
+      "bp-heraclius-622": {
+        "displayDate": "April 622 M",
+        "title": "Heraklius Memulai Serangan Balik terhadap Persia",
+        "place": "Konstantinopel (Istanbul)",
+        "summary": "Pada tahun yang tepat bersamaan dengan Hijrah dari Makkah ke Madinah, Kaisar Heraklius memimpin langsung pasukan lapangan dari Konstantinopel untuk memukul balik Persia.",
+        "disputed": null,
+        "historiographyNote": null
+      },
+      "bp-nineveh-627": {
+        "displayDate": "Desember 627 – 628 M",
+        "title": "Pertempuran Niniwe & Kemenangan Bizantium",
+        "place": "Niniwe (dekat Mosul)",
+        "summary": "Heraklius mengalahkan pasukan Sasaniyah secara telak di dekat Niniwe pada Desember 627 M; Khosrow II digulingkan pada 628 M dan Persia berdamai mengembalikan perbatasan pra-perang.",
+        "disputed": null,
+        "historiographyNote": null
+      }
+    },
+    "people": {
+      "Khosrow II (Parviz)": {
+        "role": "Raja Diraja Persia Sasaniyah (590–628 M)",
+        "lifespan": "sek. 570–628 M",
+        "bio": "Penguasa besar terakhir Persia Sasaniyah yang pasukannya menaklukkan Suriah, Yerusalem (614 M), dan Mesir sebelum runtuh akibat serangan balik Heraklius dan Pertempuran Niniwe (627 M).",
+        "relations": [
+          {
+            "name": "Emperor Heraclius",
+            "relation": "Rival Kekaisaran"
+          }
+        ]
+      },
+      "Emperor Heraclius": {
+        "role": "Kaisar Bizantium (memerintah 610–641 M)",
+        "lifespan": "sek. 575–641 M",
+        "bio": "Kaisar Romawi Timur yang naik takhta pada 610 M, memimpin serangan balik besar terhadap Persia Sasaniyah pada 622–628 M, dan menurut kronik Islam awal menerima surat diplomatik dari Nabi Muhammad ﷺ.",
+        "relations": [
+          {
+            "name": "Khosrow II (Parviz)",
+            "relation": "Rival Kekaisaran"
+          }
+        ]
+      }
+    },
+    "familyTree": null
+  },
+  "early-medieval-europe": {
+    "title": "Eropa Awal Abad Pertengahan (Abad 6–7)",
+    "subtitle": "Iberia Visigoth, Paus Gregorius I di Roma, Canterbury di Inggris, dan Francia Merovingian",
+    "category": "Sejarah Regional",
+    "region": "Eropa",
+    "eraLabel": "589–629 M",
+    "dateNote": "Penanggalan mengikuti risalah konsili Latin, arsip kepausan, dan kronik Bede.",
+    "disclaimer": "Menyorot titik balik politik dan keagamaan utama Eropa Barat yang sezaman dengan Jazirah Arab akhir abad ke-6 dan awal abad ke-7 M.",
+    "chapters": [
+      {
+        "id": "ch-early-europe",
+        "title": "Kerajaan Pasca-Romawi di Eropa Barat",
+        "subtitle": "",
+        "startYear": 570,
+        "endYear": 635
+      }
+    ],
+    "confidenceLevels": [
+      {
+        "level": 0,
+        "label": "Terkonfirmasi kuat",
+        "description": "Didukung prasasti sezaman, piagam, atau beberapa kronik independen."
+      },
+      {
+        "level": 1,
+        "label": "Riwayat / Rekonstruksi",
+        "description": "Direkonstruksi dari kronik kemudian, catatan asing, atau tradisi sejarah lokal dengan perkiraan tahun."
+      },
+      {
+        "level": 2,
+        "label": "Diperdebatkan",
+        "description": "Tanggal pasti, lokasi, atau rincian politiknya masih diperdebatkan para sejarawan."
+      }
+    ],
+    "links": {
+      "eu-gregory-rome->eu-canterbury-597": {
+        "label": "mengutus misi",
+        "note": "Paus Gregorius I merancang dan mengutus rombongan misi Agustinus dari Roma menuju Kent pada 596–597 M."
+      }
+    },
+    "events": {
+      "eu-toledo-589": {
+        "displayDate": "Mei 589 M",
+        "title": "Konsili Toledo Ketiga di Iberia Visigoth",
+        "place": "Toledo (Iberia Visigoth)",
+        "summary": "Raja Reccared I secara resmi meninggalkan Arianisme dan menyatukan Kerajaan Visigoth di Spanyol di bawah Kekristenan Nicea, membentuk tatanan hukum Iberia selama seabad berikutnya.",
+        "disputed": null,
+        "historiographyNote": null
+      },
+      "eu-gregory-rome": {
+        "displayDate": "590–604 M",
+        "title": "Masa Kepausan Gregorius Agung di Roma",
+        "place": "Roma",
+        "summary": "Saat Roma dilanda wabah dan serangan Lombard, Paus Gregorius I menata logistik pangan kota, perjanjian damai, serta perluasan misi keagamaan di Eropa Barat.",
+        "disputed": null,
+        "historiographyNote": null
+      },
+      "eu-canterbury-597": {
+        "displayDate": "597 M",
+        "title": "Misi Agustinus Mendarat di Kent (Canterbury)",
+        "place": "Canterbury (Kent, Inggris)",
+        "summary": "Diutus oleh Paus Gregorius I, Agustinus tiba di Kent (Inggris Anglo-Saxon), disambut Raja Æthelberht, dan mendirikan Keuskupan Agung Canterbury.",
+        "disputed": null,
+        "historiographyNote": null
+      },
+      "eu-francia-613": {
+        "displayDate": "613–629 M (Dekrit Paris 614 M)",
+        "title": "Chlothar II Menyatukan Francia & Dekrit Paris",
+        "place": "Paris (Francia Merovingian)",
+        "summary": "Sezaman dengan periode Makkah dan Madinah, Raja Merovingian Chlothar II menyatukan kembali kerajaan bangsa Franka dan menerbitkan Dekrit Paris (614 M) yang memperkuat peran bangsawan daerah.",
+        "disputed": null,
+        "historiographyNote": null
+      }
+    },
+    "people": {
+      "Pope Gregory I (the Great)": {
+        "role": "Uskup Roma (memerintah 590–604 M)",
+        "lifespan": "sek. 540–604 M",
+        "bio": "Paus awal Abad Pertengahan yang menata administrasi sipil Roma, bernegosiasi dengan bangsa Lombard, dan mengutus misi Agustinus ke Inggris Anglo-Saxon pada 597 M.",
+        "relations": [
+          {
+            "name": "Augustine of Canterbury",
+            "relation": "Pengutus Misi"
+          }
+        ]
+      },
+      "Augustine of Canterbury": {
+        "role": "Uskup Agung Pertama Canterbury",
+        "lifespan": "w. sek. 604 M",
+        "bio": "Misionaris Benediktin utusan Paus Gregorius I dari Roma yang mendarat di Kent pada 597 M, membaptis Raja Æthelberht, dan mendirikan keuskupan Canterbury.",
+        "relations": [
+          {
+            "name": "Pope Gregory I (the Great)",
+            "relation": "Utusan dari"
+          }
+        ]
+      },
+      "Chlothar II of Francia": {
+        "role": "Raja Merovingian Bangsa Franka",
+        "lifespan": "584–629 M",
+        "bio": "Raja Merovingian yang mengakhiri perang saudara Franka pada 613 M, menyatukan kembali Francia, dan menerbitkan Dekrit Paris (614 M) untuk menata kekuasaan kerajaan dan bangsawan.",
+        "relations": []
       }
     },
     "familyTree": null

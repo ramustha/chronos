@@ -1,0 +1,35 @@
+{
+  "id": "bp-war-outbreak",
+  "year": 602,
+  "endYear": 628,
+  "placeId": "ctesiphon",
+  "peopleIds": [
+    "khosrow-ii"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "602–628 CE",
+      "title": "Outbreak of the Final Byzantine–Sasanian War",
+      "summary": "Following the overthrow of Byzantine Emperor Maurice, Sasanian King Khosrow II launched a 26-year war that exhausted both great empires of the Near East.",
+      "disputed": null,
+      "historiographyNote": null
+    },
+    "id": {
+      "displayDate": "602–628 M",
+      "title": "Pecahnya Perang Terakhir Bizantium–Sasaniyah",
+      "summary": "Usai penggulingan Kaisar Maurice dari Bizantium, Raja Persia Khosrow II melancarkan perang 26 tahun yang menguras kekuatan kedua imperium besar Timur Dekat.",
+      "disputed": null,
+      "historiographyNote": null
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "theophanes-chronicle",
+      "section": "Outbreak of Persian War (602 CE)",
+      "locator": "AM 6095 (602–603 CE)",
+      "edition": "Mango & Scott trans. (1997)",
+      "verified": false
+    }
+  ]
+}

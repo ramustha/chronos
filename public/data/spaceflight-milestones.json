@@ -5,6 +5,10 @@
   "title": "Milestones of Space Exploration",
   "subtitle": "From the first artificial satellite to lunar south-pole landings",
   "category": "Modern Science & History",
+  "region": "Global & Space",
+  "trackColor": "#818cf8",
+  "startYear": 1957,
+  "endYear": 2023,
   "eraLabel": "1957–2023 CE",
   "dateNote": "Dates are recorded in Coordinated Universal Time (UTC) / Gregorian calendar.",
   "verificationMode": "modern-news",
@@ -58,6 +62,7 @@
         "id": "https://github.com/ramustha/chronos/edit/main/content/topics/spaceflight-milestones/events/01-spu.id.md"
       },
       "year": 1957,
+      "endYear": null,
       "placeId": "baikonur-cosmodrome",
       "peopleIds": [
         "sergei-korolev",
@@ -106,6 +111,7 @@
         "id": null
       },
       "year": 1961,
+      "endYear": null,
       "placeId": "baikonur-cosmodrome",
       "peopleIds": [
         "yuri-gagarin",
@@ -152,6 +158,7 @@
         "id": "https://github.com/ramustha/chronos/edit/main/content/topics/spaceflight-milestones/events/03-a11.id.md"
       },
       "year": 1969,
+      "endYear": null,
       "placeId": "kennedy-space-center",
       "peopleIds": [
         "neil-armstrong",
@@ -204,6 +211,7 @@
         "id": null
       },
       "year": 1998,
+      "endYear": null,
       "placeId": "baikonur-cosmodrome",
       "peopleIds": [
         "nasa",
@@ -254,6 +262,7 @@
         "id": null
       },
       "year": 2021,
+      "endYear": null,
       "placeId": "guiana-space-centre",
       "peopleIds": [
         "nasa",
@@ -300,6 +309,7 @@
         "id": "https://github.com/ramustha/chronos/edit/main/content/topics/spaceflight-milestones/events/06-ch3.id.md"
       },
       "year": 2023,
+      "endYear": null,
       "placeId": "satish-dhawan-space-centre",
       "peopleIds": [
         "isro",

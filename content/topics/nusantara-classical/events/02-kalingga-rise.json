@@ -1,0 +1,42 @@
+{
+  "id": "nus-kalingga-rise",
+  "year": 610,
+  "endYear": 632,
+  "placeId": "kalingga-central-java",
+  "peopleIds": [
+    "kalingga-court"
+  ],
+  "confidence": 1,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 610–632 CE (early 7th century)",
+      "title": "Emergence of Kalingga (Heling) in Central Java",
+      "summary": "Along the northern coast of Central Java, Kalingga (recorded as Heling in Chinese sources) emerged as an important Hindu-Buddhist trading kingdom and center of Buddhist translation.",
+      "disputed": null,
+      "historiographyNote": "Kalingga is known primarily from Tang Chinese chronicles (Jiu Tangshu) and later Javanese tradition."
+    },
+    "id": {
+      "displayDate": "sek. 610–632 M (awal abad ke-7 M)",
+      "title": "Kemunculan Kerajaan Kalingga (Heling) di Jawa Tengah",
+      "summary": "Di pesisir utara Jawa Tengah, Kalingga (dicatat sebagai Heling dalam sumber Tiongkok) berkembang sebagai kerajaan dagang Hindu-Buddha sekaligus pusat kajian ajaran Buddha.",
+      "disputed": null,
+      "historiographyNote": "Kalingga terutama dikenal melalui kronik Dinasti Tang (Jiu Tangshu) serta tradisi sejarah Jawa kemudian."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "book-of-sui-tang",
+      "section": "Jiu Tangshu — Account of Heling",
+      "locator": "Jiu Tangshu, juan 197 (Heling)",
+      "edition": "Classical Chinese Annals",
+      "verified": false
+    },
+    {
+      "sourceId": "coedes-indianized-states",
+      "section": "Java in the 7th Century — Ho-ling / Kalingga",
+      "locator": "Ch. VI (Ho-ling / Kalingga)",
+      "edition": "Univ. of Hawaii Press (1968)",
+      "verified": false
+    }
+  ]
+}

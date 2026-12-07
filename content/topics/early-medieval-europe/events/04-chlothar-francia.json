@@ -1,0 +1,35 @@
+{
+  "id": "eu-francia-613",
+  "year": 613,
+  "endYear": 629,
+  "placeId": "paris",
+  "peopleIds": [
+    "chlothar-ii"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "613–629 CE (Edict of Paris 614 CE)",
+      "title": "Chlothar II Reunites Francia & Issues Edict of Paris",
+      "summary": "During the Meccan and Medinan years, Merovingian King Chlothar II reunited the Frankish kingdoms and issued the Edict of Paris (614 CE), strengthening regional nobility.",
+      "disputed": null,
+      "historiographyNote": null
+    },
+    "id": {
+      "displayDate": "613–629 M (Dekrit Paris 614 M)",
+      "title": "Chlothar II Menyatukan Francia & Dekrit Paris",
+      "summary": "Sezaman dengan periode Makkah dan Madinah, Raja Merovingian Chlothar II menyatukan kembali kerajaan bangsa Franka dan menerbitkan Dekrit Paris (614 M) yang memperkuat peran bangsawan daerah.",
+      "disputed": null,
+      "historiographyNote": null
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "fredegar-chronicle",
+      "section": "Book IV: Reunification under Chlothar II",
+      "locator": "Chronicle of Fredegar, IV.40–44",
+      "edition": "J. M. Wallace-Hadrill trans.",
+      "verified": false
+    }
+  ]
+}

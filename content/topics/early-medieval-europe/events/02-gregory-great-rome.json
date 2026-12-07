@@ -1,0 +1,35 @@
+{
+  "id": "eu-gregory-rome",
+  "year": 590,
+  "endYear": 604,
+  "placeId": "rome",
+  "peopleIds": [
+    "pope-gregory-i"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "590–604 CE",
+      "title": "Papacy of Gregory the Great in Rome",
+      "summary": "While Rome faced plague and Lombard raids, Pope Gregory I reorganized civic grain supplies, diplomatic truces, and missionary outreach across Western Europe.",
+      "disputed": null,
+      "historiographyNote": null
+    },
+    "id": {
+      "displayDate": "590–604 M",
+      "title": "Masa Kepausan Gregorius Agung di Roma",
+      "summary": "Saat Roma dilanda wabah dan serangan Lombard, Paus Gregorius I menata logistik pangan kota, perjanjian damai, serta perluasan misi keagamaan di Eropa Barat.",
+      "disputed": null,
+      "historiographyNote": null
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "bede-ecclesiastical-history",
+      "section": "Book II: Life & Works of Pope Gregory I",
+      "locator": "Historia Ecclesiastica, II.1",
+      "edition": "Colgrave & Mynors (1969)",
+      "verified": true
+    }
+  ]
+}

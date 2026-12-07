@@ -1,0 +1,24 @@
+[
+  {
+    "from": "nus-tarumanagara",
+    "to": "nus-sumatra-ports",
+    "type": "related",
+    "label": {
+      "en": "maritime shift",
+      "id": "pergeseran maritim"
+    },
+    "note": {
+      "en": "Trade influence gradually expanded from West Java's Sunda Strait toward Sumatra's Malacca Strait corridor.",
+      "id": "Pengaruh perdagangan maritim berangsur meluas dari Selat Sunda di Jawa Barat menuju koridor Selat Malaka di Sumatra."
+    },
+    "sources": [
+      {
+        "sourceId": "coedes-indianized-states",
+        "section": "Shift from West Java to Sumatra",
+        "locator": "Ch. VI",
+        "edition": "Univ. of Hawaii Press (1968)",
+        "verified": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "id": "bp-heraclius-accession",
+  "year": 610,
+  "placeId": "constantinople",
+  "peopleIds": [
+    "emperor-heraclius"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "October 610 CE",
+      "title": "Accession of Byzantine Emperor Heraclius",
+      "summary": "In the same year as the First Revelation in Mecca, Heraclius sailed from Carthage to Constantinople, deposed Phocas, and was crowned Eastern Roman Emperor.",
+      "disputed": null,
+      "historiographyNote": null
+    },
+    "id": {
+      "displayDate": "Oktober 610 M",
+      "title": "Penobatan Kaisar Bizantium Heraklius",
+      "summary": "Pada tahun yang sama dengan Wahyu Pertama di Makkah, Heraklius berlayar dari Kartago ke Konstantinopel, menggulingkan Phocas, dan dinobatkan sebagai Kaisar Romawi Timur.",
+      "disputed": null,
+      "historiographyNote": null
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "theophanes-chronicle",
+      "section": "Accession of Heraclius (610 CE)",
+      "locator": "AM 6102 (Oct 610 CE)",
+      "edition": "Mango & Scott trans. (1997)",
+      "verified": false
+    }
+  ]
+}

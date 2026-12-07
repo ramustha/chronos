@@ -1,0 +1,34 @@
+{
+  "id": "bp-heraclius-622",
+  "year": 622,
+  "placeId": "constantinople",
+  "peopleIds": [
+    "emperor-heraclius"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "April 622 CE",
+      "title": "Heraclius Launches Counter-Offensive Against Persia",
+      "summary": "In the exact year of the Hijrah from Mecca to Medina, Emperor Heraclius left Constantinople in person to train a new field army and strike back into Anatolia and Persian territory.",
+      "disputed": null,
+      "historiographyNote": null
+    },
+    "id": {
+      "displayDate": "April 622 M",
+      "title": "Heraklius Memulai Serangan Balik terhadap Persia",
+      "summary": "Pada tahun yang tepat bersamaan dengan Hijrah dari Makkah ke Madinah, Kaisar Heraklius memimpin langsung pasukan lapangan dari Konstantinopel untuk memukul balik Persia.",
+      "disputed": null,
+      "historiographyNote": null
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "theophanes-chronicle",
+      "section": "Heraclius's First Persian Campaign (622 CE)",
+      "locator": "AM 6113 (622 CE)",
+      "edition": "Mango & Scott trans. (1997)",
+      "verified": false
+    }
+  ]
+}

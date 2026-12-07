@@ -19,6 +19,11 @@
     "en": "Historical Travelogue",
     "id": "Catatan Perjalanan Sejarah"
   },
+  "region": {
+    "en": "Afro-Eurasia",
+    "id": "Afro-Eurasia"
+  },
+  "trackColor": "#14b8a6",
   "eraLabel": {
     "en": "c. 1325–1354 CE",
     "id": "sek. 1325–1354 M"

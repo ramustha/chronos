@@ -1,0 +1,321 @@
+{
+  "id": "nusantara-classical",
+  "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/nusantara-classical/topic.json",
+  "contributeUrl": "https://github.com/ramustha/chronos/tree/main/content/topics/nusantara-classical",
+  "title": "Nusantara & Early Indonesia (6th–7th c.)",
+  "subtitle": "Tarumanagara, Kalingga, and early Malay maritime polities during the late 6th & early 7th centuries",
+  "category": "Regional History",
+  "region": "Indonesia (Nusantara)",
+  "trackColor": "#34d399",
+  "startYear": 570,
+  "endYear": 632,
+  "eraLabel": "c. 570–632 CE",
+  "dateNote": "Early Nusantara dates rely on paleography and Chinese Sui/Tang dynastic records and are approximate.",
+  "verificationMode": "classical-historical",
+  "disclaimer": "Early Nusantara history (6th–7th c. CE) is reconstructed from sparse inscriptions and Chinese chronicles; dates indicate broader historical windows.",
+  "defaultView": {
+    "lat": -4.5,
+    "lng": 108.5,
+    "altitude": 1.8
+  },
+  "chapters": [
+    {
+      "id": "ch-java-sumatra",
+      "title": "Java & Sumatra Maritime Kingdoms",
+      "subtitle": "",
+      "startYear": 560,
+      "endYear": 640
+    }
+  ],
+  "confidenceLevels": [
+    {
+      "level": 0,
+      "label": "Well-attested",
+      "description": "Corroborated by contemporary inscriptions, charters, or multiple independent chronicles."
+    },
+    {
+      "level": 1,
+      "label": "Traditional / Reconstructed",
+      "description": "Reconstructed from later chronicles, foreign annals, or regional historical traditions with approximate dating."
+    },
+    {
+      "level": 2,
+      "label": "Contested",
+      "description": "Exact dates, locations, or political details are debated among historians."
+    }
+  ],
+  "events": [
+    {
+      "id": "nus-tarumanagara",
+      "sourceFile": "01-tarumanagara-maritime.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/nusantara-classical/events/01-tarumanagara-maritime.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/tarumanagara-west-java.json",
+      "storyEditUrls": {
+        "en": null,
+        "id": null
+      },
+      "year": 570,
+      "endYear": 620,
+      "placeId": "tarumanagara-west-java",
+      "peopleIds": [
+        "tarumanagara-court"
+      ],
+      "displayDate": "c. 570–620 CE (late Tarumanagara era)",
+      "title": "Tarumanagara Maritime Trade in West Java",
+      "place": "Tarumanagara (West Java)",
+      "lat": -6.18,
+      "lng": 106.83,
+      "who": [
+        "Tarumanagara Court"
+      ],
+      "summary": "In western Java, the Hindu-Buddhist kingdom of Tarumanagara maintained port networks across the Sunda Strait, sending diplomatic envoys recorded in Chinese chronicles as Tolomo.",
+      "confidence": 1,
+      "disputed": null,
+      "historiographyNote": "Chinese annals record embassies from Tolomo in the 6th–7th centuries, generally linked by historians to Tarumanagara.",
+      "sources": [
+        {
+          "sourceId": "coedes-indianized-states",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/coedes-indianized-states.json",
+          "kind": "Academic",
+          "name": "Early Java — Tarumanagara & Tolomo",
+          "locator": "Ch. IV–V (Tarumanagara)",
+          "edition": "Univ. of Hawaii Press (1968)",
+          "verified": false,
+          "url": null,
+          "publisher": "University of Hawaii Press",
+          "century": "20th c. CE",
+          "reliabilityNote": null
+        },
+        {
+          "sourceId": "book-of-sui-tang",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/book-of-sui-tang.json",
+          "kind": "Chronicle",
+          "name": "Sui Shu — Embassies from Tolomo",
+          "locator": "Sui Shu, Southern Seas notices",
+          "edition": "Classical Chinese Annals",
+          "verified": false,
+          "url": null,
+          "publisher": "Tang Dynasty Imperial Historiography Bureau",
+          "century": "7th–10th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "nus-kalingga-rise",
+      "sourceFile": "02-kalingga-rise.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/nusantara-classical/events/02-kalingga-rise.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/kalingga-central-java.json",
+      "storyEditUrls": {
+        "en": null,
+        "id": null
+      },
+      "year": 610,
+      "endYear": 632,
+      "placeId": "kalingga-central-java",
+      "peopleIds": [
+        "kalingga-court"
+      ],
+      "displayDate": "c. 610–632 CE (early 7th century)",
+      "title": "Emergence of Kalingga (Heling) in Central Java",
+      "place": "Kalingga (Northern Central Java)",
+      "lat": -6.59,
+      "lng": 110.67,
+      "who": [
+        "Kalingga Kingdom (Heling)"
+      ],
+      "summary": "Along the northern coast of Central Java, Kalingga (recorded as Heling in Chinese sources) emerged as an important Hindu-Buddhist trading kingdom and center of Buddhist translation.",
+      "confidence": 1,
+      "disputed": null,
+      "historiographyNote": "Kalingga is known primarily from Tang Chinese chronicles (Jiu Tangshu) and later Javanese tradition.",
+      "sources": [
+        {
+          "sourceId": "book-of-sui-tang",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/book-of-sui-tang.json",
+          "kind": "Chronicle",
+          "name": "Jiu Tangshu — Account of Heling",
+          "locator": "Jiu Tangshu, juan 197 (Heling)",
+          "edition": "Classical Chinese Annals",
+          "verified": false,
+          "url": null,
+          "publisher": "Tang Dynasty Imperial Historiography Bureau",
+          "century": "7th–10th c. CE",
+          "reliabilityNote": null
+        },
+        {
+          "sourceId": "coedes-indianized-states",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/coedes-indianized-states.json",
+          "kind": "Academic",
+          "name": "Java in the 7th Century — Ho-ling / Kalingga",
+          "locator": "Ch. VI (Ho-ling / Kalingga)",
+          "edition": "Univ. of Hawaii Press (1968)",
+          "verified": false,
+          "url": null,
+          "publisher": "University of Hawaii Press",
+          "century": "20th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "nus-sumatra-ports",
+      "sourceFile": "03-sumatra-pre-srivijaya.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/nusantara-classical/events/03-sumatra-pre-srivijaya.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/palembang-musi.json",
+      "storyEditUrls": {
+        "en": null,
+        "id": null
+      },
+      "year": 622,
+      "endYear": 632,
+      "placeId": "palembang-musi",
+      "peopleIds": [
+        "tarumanagara-court"
+      ],
+      "displayDate": "c. 622 CE (early 7th century)",
+      "title": "Early Malay-Sumatra Riverine Ports Along the Musi",
+      "place": "Musi Basin, Sumatra (Palembang)",
+      "lat": -2.99,
+      "lng": 104.76,
+      "who": [
+        "Tarumanagara Court"
+      ],
+      "summary": "During the era of the Hijrah, coastal Malay chiefdoms along Sumatra's Musi River and the Strait of Malacca were consolidating maritime trade with India and Tang China—laying the foundations for Srivijaya.",
+      "confidence": 1,
+      "disputed": null,
+      "historiographyNote": "Srivijaya's earliest dated stone inscription (Kedukan Bukit) appears in 682 CE; early 7th-century Sumatra is reconstructed from archaeology and Chinese travel accounts.",
+      "sources": [
+        {
+          "sourceId": "coedes-indianized-states",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/coedes-indianized-states.json",
+          "kind": "Academic",
+          "name": "Origins of Srivijaya & Malayu",
+          "locator": "Ch. VI (Sumatra before 682 CE)",
+          "edition": "Univ. of Hawaii Press (1968)",
+          "verified": false,
+          "url": null,
+          "publisher": "University of Hawaii Press",
+          "century": "20th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "nus-tang-sea-lane",
+      "sourceFile": "04-kalingga-tang-trade.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/nusantara-classical/events/04-kalingga-tang-trade.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/kalingga-central-java.json",
+      "storyEditUrls": {
+        "en": null,
+        "id": null
+      },
+      "year": 630,
+      "endYear": null,
+      "placeId": "kalingga-central-java",
+      "peopleIds": [
+        "kalingga-court"
+      ],
+      "displayDate": "c. 630 CE (early Tang Dynasty era)",
+      "title": "Nusantara Maritime Links with Early Tang China",
+      "place": "Kalingga (Northern Central Java)",
+      "lat": -6.59,
+      "lng": 110.67,
+      "who": [
+        "Kalingga Kingdom (Heling)"
+      ],
+      "summary": "Following the Tang Dynasty's stabilization of China (618 CE), maritime envoys and Buddhist pilgrims increasingly sailed through Javanese and Sumatran ports connecting the Indian Ocean and South China Sea.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": null,
+      "sources": [
+        {
+          "sourceId": "book-of-sui-tang",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/book-of-sui-tang.json",
+          "kind": "Chronicle",
+          "name": "Jiu Tangshu — Southern Seas Tribute & Trade",
+          "locator": "Jiu Tangshu, juan 197",
+          "edition": "Classical Chinese Annals",
+          "verified": false,
+          "url": null,
+          "publisher": "Tang Dynasty Imperial Historiography Bureau",
+          "century": "7th–10th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "nus-tarumanagara",
+      "to": "nus-sumatra-ports",
+      "type": "related",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/nusantara-classical/links.json",
+      "label": "maritime shift",
+      "note": "Trade influence gradually expanded from West Java's Sunda Strait toward Sumatra's Malacca Strait corridor.",
+      "sources": [
+        {
+          "sourceId": "coedes-indianized-states",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/coedes-indianized-states.json",
+          "kind": "Academic",
+          "name": "Shift from West Java to Sumatra",
+          "locator": "Ch. VI",
+          "edition": "Univ. of Hawaii Press (1968)",
+          "verified": false,
+          "url": null,
+          "publisher": "University of Hawaii Press",
+          "century": "20th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    }
+  ],
+  "people": {
+    "Tarumanagara Court": {
+      "id": "tarumanagara-court",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/tarumanagara-court.json",
+      "role": "West Javanese Maritime Kingdom",
+      "lifespan": "c. 4th–7th c. CE",
+      "bio": "Ruling dynasty of Tarumanagara in western Java, known from Pallava-script Sanskrit inscriptions and Chinese diplomatic notices of Tolomo before the rise of Sunda and Srivijaya.",
+      "relations": [],
+      "references": [
+        {
+          "sourceId": "coedes-indianized-states",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/coedes-indianized-states.json",
+          "kind": "Academic",
+          "name": "Early Kingdoms of Java — Tarumanagara",
+          "locator": "Ch. IV–V (Tarumanagara)",
+          "edition": "Univ. of Hawaii Press (1968)",
+          "verified": false,
+          "url": null,
+          "publisher": "University of Hawaii Press",
+          "century": "20th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Kalingga Kingdom (Heling)": {
+      "id": "kalingga-court",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/kalingga-court.json",
+      "role": "Early Central Javanese Polity",
+      "lifespan": "c. 6th–7th c. CE",
+      "bio": "Early Hindu-Buddhist kingdom on the northern coast of Central Java, recorded as Heling in Sui and Tang Chinese annals and remembered in Javanese tradition for strict justice under Queen Shima.",
+      "relations": [],
+      "references": [
+        {
+          "sourceId": "book-of-sui-tang",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/book-of-sui-tang.json",
+          "kind": "Chronicle",
+          "name": "Jiu Tangshu — Account of Heling (Java)",
+          "locator": "Jiu Tangshu, juan 197 (Heling)",
+          "edition": "Classical Chinese Annals",
+          "verified": false,
+          "url": null,
+          "publisher": "Tang Dynasty Imperial Historiography Bureau",
+          "century": "7th–10th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    }
+  },
+  "familyTree": null
+}

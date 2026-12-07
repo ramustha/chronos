@@ -7,6 +7,7 @@
   "properties": {
     "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
     "year": { "type": "number" },
+    "endYear": { "type": ["number", "null"] },
     "placeId": { "type": "string", "pattern": "^[a-z0-9-]+$" },
     "peopleIds": {
       "type": "array",

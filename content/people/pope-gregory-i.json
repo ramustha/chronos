@@ -1,0 +1,34 @@
+{
+  "id": "pope-gregory-i",
+  "name": "Pope Gregory I (the Great)",
+  "lifespan": {
+    "en": "c. 540–604 CE",
+    "id": "sek. 540–604 M"
+  },
+  "role": {
+    "en": "Bishop of Rome (r. 590–604 CE)",
+    "id": "Uskup Roma (memerintah 590–604 M)"
+  },
+  "bio": {
+    "en": "Influential early medieval pope who organized civic relief in Rome, negotiated with the Lombards, and dispatched Augustine's mission to Anglo-Saxon England in 597 CE.",
+    "id": "Paus awal Abad Pertengahan yang menata administrasi sipil Roma, bernegosiasi dengan bangsa Lombard, dan mengutus misi Agustinus ke Inggris Anglo-Saxon pada 597 M."
+  },
+  "relations": [
+    {
+      "personId": "augustine-of-canterbury",
+      "relation": {
+        "en": "Commissioned Mission",
+        "id": "Pengutus Misi"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "bede-ecclesiastical-history",
+      "section": "Book I–II: Gregory I & Mission to Britain",
+      "locator": "Historia Ecclesiastica, I.23–II.1",
+      "edition": "Colgrave & Mynors (1969)",
+      "verified": true
+    }
+  ]
+}

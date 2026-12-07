@@ -1,0 +1,43 @@
+{
+  "id": "bp-jerusalem-614",
+  "year": 614,
+  "placeId": "jerusalem",
+  "peopleIds": [
+    "khosrow-ii",
+    "emperor-heraclius"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "May 614 CE",
+      "title": "Sasanian Capture of Jerusalem (Context of QS al-Rum)",
+      "summary": "Sasanian armies under Shahrbaraz captured Jerusalem from Byzantium—a shock across the Near East explicitly referenced in the opening verses of Surah al-Rum (QS 30:2–4).",
+      "disputed": null,
+      "historiographyNote": null
+    },
+    "id": {
+      "displayDate": "Mei 614 M",
+      "title": "Penaklukan Yerusalem oleh Persia (Konteks QS al-Rum)",
+      "summary": "Pasukan Sasaniyah pimpinan Shahrbaraz merebut Yerusalem dari Bizantium—kejutan geopolitik Timur Tengah yang disinggung dalam ayat pembuka Surah al-Rum (QS 30:2–4).",
+      "disputed": null,
+      "historiographyNote": null
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "quran",
+      "section": "Surah al-Rum — Byzantine Defeat & Future Victory",
+      "locator": "QS 30:2–4",
+      "edition": "Quran.com",
+      "verified": true,
+      "url": "https://quran.com/30/2-4"
+    },
+    {
+      "sourceId": "theophanes-chronicle",
+      "section": "Fall of Jerusalem (614 CE)",
+      "locator": "AM 6106 (614 CE)",
+      "edition": "Mango & Scott trans. (1997)",
+      "verified": false
+    }
+  ]
+}
