@@ -1,0 +1,35 @@
+{
+  "id": "nus-sumatra-ports",
+  "year": 622,
+  "endYear": 632,
+  "placeId": "palembang-musi",
+  "peopleIds": [
+    "tarumanagara-court"
+  ],
+  "confidence": 1,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 622 CE (early 7th century)",
+      "title": "Early Malay-Sumatra Riverine Ports Along the Musi",
+      "summary": "During the era of the Hijrah, coastal Malay chiefdoms along Sumatra's Musi River and the Strait of Malacca were consolidating maritime trade with India and Tang China—laying the foundations for Srivijaya.",
+      "disputed": null,
+      "historiographyNote": "Srivijaya's earliest dated stone inscription (Kedukan Bukit) appears in 682 CE; early 7th-century Sumatra is reconstructed from archaeology and Chinese travel accounts."
+    },
+    "id": {
+      "displayDate": "sek. 622 M (awal abad ke-7 M)",
+      "title": "Pelabuhan Melayu Awal di Lembah Musi, Sumatra",
+      "summary": "Sezaman dengan peristiwa Hijrah, bandar-bandar Melayu awal di Sungai Musi dan Selat Malaka mengonsolidasikan perdagangan maritim dengan India dan Tiongkok Tang—menjadi cikal bakal Sriwijaya.",
+      "disputed": null,
+      "historiographyNote": "Prasasti bertarikh tertua Sriwijaya (Kedukan Bukit) bertahun 682 M; awal abad ke-7 M direkonstruksi dari arkeologi dan catatan pelayaran Tiongkok."
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "coedes-indianized-states",
+      "section": "Origins of Srivijaya & Malayu",
+      "locator": "Ch. VI (Sumatra before 682 CE)",
+      "edition": "Univ. of Hawaii Press (1968)",
+      "verified": false
+    }
+  ]
+}

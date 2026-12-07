@@ -19,6 +19,11 @@
     "en": "Modern Science & History",
     "id": "Sains & Sejarah Modern"
   },
+  "region": {
+    "en": "Global & Space",
+    "id": "Global & Antariksa"
+  },
+  "trackColor": "#818cf8",
   "eraLabel": {
     "en": "1957–2023 CE",
     "id": "1957–2023 M"

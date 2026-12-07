@@ -1,0 +1,34 @@
+{
+  "id": "nus-tang-sea-lane",
+  "year": 630,
+  "placeId": "kalingga-central-java",
+  "peopleIds": [
+    "kalingga-court"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "c. 630 CE (early Tang Dynasty era)",
+      "title": "Nusantara Maritime Links with Early Tang China",
+      "summary": "Following the Tang Dynasty's stabilization of China (618 CE), maritime envoys and Buddhist pilgrims increasingly sailed through Javanese and Sumatran ports connecting the Indian Ocean and South China Sea.",
+      "disputed": null,
+      "historiographyNote": null
+    },
+    "id": {
+      "displayDate": "sek. 630 M (awal era Dinasti Tang)",
+      "title": "Jalur Maritim Nusantara dan Awal Dinasti Tang",
+      "summary": "Setelah Dinasti Tang menstabilkan Tiongkok (618 M), utusan dagang dan peziarah Buddha semakin ramai melayari pelabuhan Jawa dan Sumatra yang menghubungkan Samudra Hindia dan Laut Tiongkok Selatan.",
+      "disputed": null,
+      "historiographyNote": null
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "book-of-sui-tang",
+      "section": "Jiu Tangshu — Southern Seas Tribute & Trade",
+      "locator": "Jiu Tangshu, juan 197",
+      "edition": "Classical Chinese Annals",
+      "verified": false
+    }
+  ]
+}

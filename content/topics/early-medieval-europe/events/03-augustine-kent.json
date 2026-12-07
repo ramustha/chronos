@@ -1,0 +1,35 @@
+{
+  "id": "eu-canterbury-597",
+  "year": 597,
+  "placeId": "canterbury",
+  "peopleIds": [
+    "augustine-of-canterbury",
+    "pope-gregory-i"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "597 CE",
+      "title": "Augustine's Mission Lands in Kent (Canterbury)",
+      "summary": "Sent by Pope Gregory I, Augustine arrived in Anglo-Saxon Kent, was received by King Æthelberht, and founded the Archbishopric of Canterbury.",
+      "disputed": null,
+      "historiographyNote": null
+    },
+    "id": {
+      "displayDate": "597 M",
+      "title": "Misi Agustinus Mendarat di Kent (Canterbury)",
+      "summary": "Diutus oleh Paus Gregorius I, Agustinus tiba di Kent (Inggris Anglo-Saxon), disambut Raja Æthelberht, dan mendirikan Keuskupan Agung Canterbury.",
+      "disputed": null,
+      "historiographyNote": null
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "bede-ecclesiastical-history",
+      "section": "Book I: Arrival of Augustine in Kent (597 CE)",
+      "locator": "Historia Ecclesiastica, I.25–26",
+      "edition": "Colgrave & Mynors (1969)",
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "augustine-of-canterbury",
+  "name": "Augustine of Canterbury",
+  "lifespan": {
+    "en": "d. c. 604 CE",
+    "id": "w. sek. 604 M"
+  },
+  "role": {
+    "en": "First Archbishop of Canterbury",
+    "id": "Uskup Agung Pertama Canterbury"
+  },
+  "bio": {
+    "en": "Benedictine missionary sent from Rome by Pope Gregory I who landed in Kent in 597 CE, baptized King Æthelberht, and founded the ecclesiastical see of Canterbury.",
+    "id": "Misionaris Benediktin utusan Paus Gregorius I dari Roma yang mendarat di Kent pada 597 M, membaptis Raja Æthelberht, dan mendirikan keuskupan Canterbury."
+  },
+  "relations": [
+    {
+      "personId": "pope-gregory-i",
+      "relation": {
+        "en": "Envoy of",
+        "id": "Utusan dari"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "bede-ecclesiastical-history",
+      "section": "Book I: Arrival in Kent (597 CE)",
+      "locator": "Historia Ecclesiastica, I.25–26",
+      "edition": "Colgrave & Mynors (1969)",
+      "verified": true
+    }
+  ]
+}

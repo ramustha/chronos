@@ -75,15 +75,18 @@ function computeCurvedPath(a, b, curvature = 0.2, segments = 28) {
 }
 
 export class Map2DView {
-  constructor(container, { onSelectEvent }) {
+  constructor(container, { onSelectEvent, onSelectOverlayEvent = null }) {
     this.container = container;
     this.onSelectEvent = onSelectEvent;
+    this.onSelectOverlayEvent = onSelectOverlayEvent;
     this.map = null;
     this.tileLayer = null;
     this.atlasLayer = null;
     this.linesGroup = null;
     this.markersGroup = null;
     this.badgesGroup = null;
+    this.overlayLinesGroup = null;
+    this.overlayMarkersGroup = null;
     this.countriesGeoJson = null;
     this.theme = "dark";
     this.mapStyle = "satellite";
@@ -96,7 +99,11 @@ export class Map2DView {
       visibleEvents: [],
       selectedId: null,
       activeOrder: 0,
-      whoPerson: null
+      whoPerson: null,
+      overlayTracks: [],
+      activeYear: null,
+      yearWindow: 5,
+      focusedOverlay: null
     };
   }
 
@@ -118,7 +125,9 @@ export class Map2DView {
 
     window.L.control.zoom({ position: "topright" }).addTo(this.map);
 
+    this.overlayLinesGroup = window.L.layerGroup().addTo(this.map);
     this.linesGroup = window.L.layerGroup().addTo(this.map);
+    this.overlayMarkersGroup = window.L.layerGroup().addTo(this.map);
     this.markersGroup = window.L.layerGroup().addTo(this.map);
     this.badgesGroup = window.L.layerGroup().addTo(this.map);
 
@@ -213,19 +222,148 @@ export class Map2DView {
     }
   }
 
-  update({ dataset, visibleEvents, selectedId, activeOrder, whoPerson }) {
-    this.state = { dataset, visibleEvents, selectedId, activeOrder, whoPerson };
+  update({
+    dataset,
+    visibleEvents,
+    selectedId,
+    activeOrder,
+    whoPerson,
+    overlayTracks = [],
+    activeYear = null,
+    yearWindow = 5,
+    focusedOverlay = null,
+    activeTransition = null
+  }) {
+    this.state = {
+      dataset,
+      visibleEvents,
+      selectedId,
+      activeOrder,
+      whoPerson,
+      overlayTracks,
+      activeYear,
+      yearWindow,
+      focusedOverlay,
+      activeTransition
+    };
     this.refreshLayers();
   }
 
   refreshLayers() {
     if (!this.map || !this.state.dataset) return;
-    const { dataset, visibleEvents, selectedId, activeOrder, whoPerson } = this.state;
+    const {
+      dataset,
+      visibleEvents,
+      selectedId,
+      activeOrder,
+      whoPerson,
+      overlayTracks = [],
+      activeYear = null,
+      yearWindow = 5,
+      focusedOverlay = null,
+      activeTransition = null
+    } = this.state;
     const visibleIds = new Set(visibleEvents.map((e) => e.id));
 
+    this.overlayLinesGroup.clearLayers();
+    this.overlayMarkersGroup.clearLayers();
     this.linesGroup.clearLayers();
     this.markersGroup.clearLayers();
     this.badgesGroup.clearLayers();
+
+    // 0. Parallel overlay region tracks (color-coded routes & contemporaneous markers)
+    for (const track of overlayTracks) {
+      const color = track.color || "#34d399";
+      const evs = track.events || [];
+      for (let i = 0; i < evs.length - 1; i++) {
+        const a = evs[i];
+        const b = evs[i + 1];
+        if (a.placeKey === b.placeKey) continue;
+        const curve = computeCurvedPath(a, b, i % 2 === 0 ? 0.14 : -0.14);
+        if (!curve) continue;
+        window.L.polyline(curve.points, {
+          color,
+          weight: 2,
+          opacity: 0.42,
+          dashArray: "5 6",
+          interactive: false
+        }).addTo(this.overlayLinesGroup);
+      }
+
+      for (const ev of evs) {
+        const isContemp =
+          activeYear === null ||
+          yearWindow === null ||
+          ((ev.endYear ?? ev.year) >= activeYear - yearWindow && ev.year <= activeYear + yearWindow);
+        const isFocused =
+          focusedOverlay &&
+          focusedOverlay.topicId === track.topicId &&
+          focusedOverlay.eventId === ev.id;
+        const yearText = formatYearLocalized(ev.year, this.lang);
+        const regionText = track.region || track.title;
+
+        const iconHtml = `
+          <div class="city-node city-node-overlay ${isContemp ? "is-contemp" : ""} ${isFocused ? "is-focused" : ""}" style="--track-color:${color}">
+            ${
+              isContemp || isFocused
+                ? `<div class="city-overlay-label"><span class="city-overlay-dot"></span><span>${escapeHtml(yearText)} · ${escapeHtml(ev.place)}</span></div>`
+                : ""
+            }
+            <div class="city-overlay-pin"></div>
+          </div>
+        `;
+
+        const marker = window.L.marker([ev.lat, ev.lng], {
+          icon: window.L.divIcon({
+            className: "map2d-div-icon",
+            html: iconHtml,
+            iconSize: [0, 0],
+            iconAnchor: [0, 0]
+          }),
+          zIndexOffset: isFocused ? 950 : isContemp ? 650 : 250
+        }).addTo(this.overlayMarkersGroup);
+
+        marker.bindTooltip(
+          `<div class="globe-tooltip"><div class="globe-tooltip-title">${escapeHtml(
+            regionText
+          )} · ${escapeHtml(ev.displayDate)}</div><div class="globe-tooltip-meta">${escapeHtml(
+            ev.title
+          )} — ${escapeHtml(ev.place)}</div></div>`,
+          { direction: "top", offset: [0, -14], className: "map2d-tooltip-reset" }
+        );
+
+        marker.on("click", () => {
+          if (this.onSelectOverlayEvent) {
+            this.onSelectOverlayEvent(track.topicId, ev.id);
+          }
+        });
+      }
+    }
+
+    // 0b. Active cross-region chronological jump arc in Merged playback mode
+    if (activeTransition?.from && activeTransition?.to) {
+      const curve = computeCurvedPath(activeTransition.from, activeTransition.to, 0.18);
+      if (curve) {
+        const jumpColor = activeTransition.color || this.palette.arcActive;
+        const jumpHalo =
+          this.theme === "light" ? "rgba(255,255,255,0.82)" : "rgba(7,12,24,0.85)";
+        window.L.polyline(curve.points, {
+          color: jumpHalo,
+          weight: 7,
+          opacity: 0.9,
+          interactive: false
+        }).addTo(this.overlayLinesGroup);
+        window.L.polyline(curve.points, {
+          color: jumpColor,
+          weight: 3.5,
+          opacity: 1,
+          dashArray: "10 6",
+          className: "map2d-line-flow-fast",
+          interactive: false
+        }).addTo(this.overlayLinesGroup);
+        this.addDirectionArrow(curve.arrowPoint, curve.angleDeg, jumpColor, 1.15);
+      }
+    }
 
     const haloColor =
       this.theme === "light" ? "rgba(255,255,255,0.8)" : "rgba(7,12,24,0.85)";
@@ -548,6 +686,39 @@ export class Map2DView {
     }
     const bounds = window.L.latLngBounds(events.map((e) => [e.origLat, e.origLng]));
     this.map.fitBounds(bounds.pad(0.25), { maxZoom: 7, duration: 0.75 });
+  }
+
+  zoomToEvent(ev, zoom = 10) {
+    if (!this.map || !ev) return;
+    this.map.flyTo([ev.origLat, ev.origLng], zoom, { duration: 0.8 });
+  }
+
+  flyToEventsPair(evA, evB) {
+    if (!this.map || !evA || !evB) return;
+    const bounds = window.L.latLngBounds([
+      [evA.origLat, evA.origLng],
+      [evB.origLat, evB.origLng]
+    ]);
+    this.map.flyToBounds(bounds.pad(0.28), {
+      maxZoom: 7,
+      duration: 0.9
+    });
+  }
+
+  flyToAllTracks(primaryEvents, overlayTracks = []) {
+    if (!this.map) return;
+    const coords = [];
+    for (const e of primaryEvents || []) coords.push([e.origLat, e.origLng]);
+    for (const tr of overlayTracks || []) {
+      for (const e of tr.events || []) coords.push([e.origLat, e.origLng]);
+    }
+    if (coords.length === 0) return;
+    if (coords.length === 1) {
+      this.map.flyTo(coords[0], 5, { duration: 0.75 });
+      return;
+    }
+    const bounds = window.L.latLngBounds(coords);
+    this.map.fitBounds(bounds.pad(0.18), { maxZoom: 6, duration: 0.85 });
   }
 
   flyToView(view, events = null) {

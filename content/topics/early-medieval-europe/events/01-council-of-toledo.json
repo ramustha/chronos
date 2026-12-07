@@ -1,0 +1,34 @@
+{
+  "id": "eu-toledo-589",
+  "year": 589,
+  "placeId": "toledo",
+  "peopleIds": [
+    "pope-gregory-i"
+  ],
+  "confidence": 0,
+  "i18n": {
+    "en": {
+      "displayDate": "May 589 CE",
+      "title": "Third Council of Toledo in Visigothic Iberia",
+      "summary": "King Reccared I formally renounced Arianism and united the Visigothic Kingdom of Spain under Nicene Christianity, shaping Iberian law and governance for the next century.",
+      "disputed": null,
+      "historiographyNote": null
+    },
+    "id": {
+      "displayDate": "Mei 589 M",
+      "title": "Konsili Toledo Ketiga di Iberia Visigoth",
+      "summary": "Raja Reccared I secara resmi meninggalkan Arianisme dan menyatukan Kerajaan Visigoth di Spanyol di bawah Kekristenan Nicea, membentuk tatanan hukum Iberia selama seabad berikutnya.",
+      "disputed": null,
+      "historiographyNote": null
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "fredegar-chronicle",
+      "section": "Acts of the Third Council of Toledo (589 CE)",
+      "locator": "Concilium Toletanum III (589 CE)",
+      "edition": "Latin Conciliar Acts",
+      "verified": false
+    }
+  ]
+}

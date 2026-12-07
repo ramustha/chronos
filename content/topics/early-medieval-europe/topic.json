@@ -1,0 +1,85 @@
+{
+  "id": "early-medieval-europe",
+  "order": 6,
+  "verificationMode": "classical-historical",
+  "defaultView": {
+    "lat": 46.5,
+    "lng": 4.5,
+    "altitude": 1.6
+  },
+  "title": {
+    "en": "Early Medieval Europe (6th–7th c.)",
+    "id": "Eropa Awal Abad Pertengahan (Abad 6–7)"
+  },
+  "subtitle": {
+    "en": "Visigothic Iberia, Gregory the Great in Rome, Canterbury in Britain, and Merovingian Francia",
+    "id": "Iberia Visigoth, Paus Gregorius I di Roma, Canterbury di Inggris, dan Francia Merovingian"
+  },
+  "category": {
+    "en": "Regional History",
+    "id": "Sejarah Regional"
+  },
+  "region": {
+    "en": "Europe",
+    "id": "Eropa"
+  },
+  "trackColor": "#a78bfa",
+  "eraLabel": {
+    "en": "589–629 CE",
+    "id": "589–629 M"
+  },
+  "dateNote": {
+    "en": "Dates follow contemporary Latin council acts, papal registers, and Bede's Ecclesiastical History.",
+    "id": "Penanggalan mengikuti risalah konsili Latin, arsip kepausan, dan kronik Bede."
+  },
+  "disclaimer": {
+    "en": "Highlights major Western European political and religious turning points contemporary with late 6th and early 7th century Arabia.",
+    "id": "Menyorot titik balik politik dan keagamaan utama Eropa Barat yang sezaman dengan Jazirah Arab akhir abad ke-6 dan awal abad ke-7 M."
+  },
+  "chapters": [
+    {
+      "id": "ch-early-europe",
+      "title": {
+        "en": "Post-Roman Kingdoms of Western Europe",
+        "id": "Kerajaan Pasca-Romawi di Eropa Barat"
+      },
+      "startYear": 570,
+      "endYear": 635
+    }
+  ],
+  "confidenceLevels": [
+    {
+      "level": 0,
+      "label": {
+        "en": "Well-attested",
+        "id": "Terkonfirmasi kuat"
+      },
+      "description": {
+        "en": "Corroborated by contemporary inscriptions, charters, or multiple independent chronicles.",
+        "id": "Didukung prasasti sezaman, piagam, atau beberapa kronik independen."
+      }
+    },
+    {
+      "level": 1,
+      "label": {
+        "en": "Traditional / Reconstructed",
+        "id": "Riwayat / Rekonstruksi"
+      },
+      "description": {
+        "en": "Reconstructed from later chronicles, foreign annals, or regional historical traditions with approximate dating.",
+        "id": "Direkonstruksi dari kronik kemudian, catatan asing, atau tradisi sejarah lokal dengan perkiraan tahun."
+      }
+    },
+    {
+      "level": 2,
+      "label": {
+        "en": "Contested",
+        "id": "Diperdebatkan"
+      },
+      "description": {
+        "en": "Exact dates, locations, or political details are debated among historians.",
+        "id": "Tanggal pasti, lokasi, atau rincian politiknya masih diperdebatkan para sejarawan."
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "emperor-heraclius",
+  "name": "Emperor Heraclius",
+  "lifespan": {
+    "en": "c. 575–641 CE",
+    "id": "sek. 575–641 M"
+  },
+  "role": {
+    "en": "Byzantine Emperor (r. 610–641 CE)",
+    "id": "Kaisar Bizantium (memerintah 610–641 M)"
+  },
+  "bio": {
+    "en": "Eastern Roman emperor who took the throne in 610 CE, led the dramatic counter-offensive against Sasanian Persia in 622–628 CE, and later received diplomatic letters from Prophet Muhammad ﷺ according to early Islamic chronicles.",
+    "id": "Kaisar Romawi Timur yang naik takhta pada 610 M, memimpin serangan balik besar terhadap Persia Sasaniyah pada 622–628 M, dan menurut kronik Islam awal menerima surat diplomatik dari Nabi Muhammad ﷺ."
+  },
+  "relations": [
+    {
+      "personId": "khosrow-ii",
+      "relation": {
+        "en": "Imperial Rival",
+        "id": "Rival Kekaisaran"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "theophanes-chronicle",
+      "section": "Reign of Heraclius (AM 6102–6120)",
+      "locator": "AM 6102–6119 (610–628 CE)",
+      "edition": "Mango & Scott trans. (1997)",
+      "verified": false
+    }
+  ]
+}

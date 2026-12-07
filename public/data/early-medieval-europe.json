@@ -1,0 +1,330 @@
+{
+  "id": "early-medieval-europe",
+  "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/early-medieval-europe/topic.json",
+  "contributeUrl": "https://github.com/ramustha/chronos/tree/main/content/topics/early-medieval-europe",
+  "title": "Early Medieval Europe (6th–7th c.)",
+  "subtitle": "Visigothic Iberia, Gregory the Great in Rome, Canterbury in Britain, and Merovingian Francia",
+  "category": "Regional History",
+  "region": "Europe",
+  "trackColor": "#a78bfa",
+  "startYear": 589,
+  "endYear": 629,
+  "eraLabel": "589–629 CE",
+  "dateNote": "Dates follow contemporary Latin council acts, papal registers, and Bede's Ecclesiastical History.",
+  "verificationMode": "classical-historical",
+  "disclaimer": "Highlights major Western European political and religious turning points contemporary with late 6th and early 7th century Arabia.",
+  "defaultView": {
+    "lat": 46.5,
+    "lng": 4.5,
+    "altitude": 1.6
+  },
+  "chapters": [
+    {
+      "id": "ch-early-europe",
+      "title": "Post-Roman Kingdoms of Western Europe",
+      "subtitle": "",
+      "startYear": 570,
+      "endYear": 635
+    }
+  ],
+  "confidenceLevels": [
+    {
+      "level": 0,
+      "label": "Well-attested",
+      "description": "Corroborated by contemporary inscriptions, charters, or multiple independent chronicles."
+    },
+    {
+      "level": 1,
+      "label": "Traditional / Reconstructed",
+      "description": "Reconstructed from later chronicles, foreign annals, or regional historical traditions with approximate dating."
+    },
+    {
+      "level": 2,
+      "label": "Contested",
+      "description": "Exact dates, locations, or political details are debated among historians."
+    }
+  ],
+  "events": [
+    {
+      "id": "eu-toledo-589",
+      "sourceFile": "01-council-of-toledo.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/early-medieval-europe/events/01-council-of-toledo.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/toledo.json",
+      "storyEditUrls": {
+        "en": null,
+        "id": null
+      },
+      "year": 589,
+      "endYear": null,
+      "placeId": "toledo",
+      "peopleIds": [
+        "pope-gregory-i"
+      ],
+      "displayDate": "May 589 CE",
+      "title": "Third Council of Toledo in Visigothic Iberia",
+      "place": "Toledo (Visigothic Iberia)",
+      "lat": 39.862,
+      "lng": -4.027,
+      "who": [
+        "Pope Gregory I (the Great)"
+      ],
+      "summary": "King Reccared I formally renounced Arianism and united the Visigothic Kingdom of Spain under Nicene Christianity, shaping Iberian law and governance for the next century.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": null,
+      "sources": [
+        {
+          "sourceId": "fredegar-chronicle",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/fredegar-chronicle.json",
+          "kind": "Chronicle",
+          "name": "Acts of the Third Council of Toledo (589 CE)",
+          "locator": "Concilium Toletanum III (589 CE)",
+          "edition": "Latin Conciliar Acts",
+          "verified": false,
+          "url": null,
+          "publisher": "Early Medieval Frankish & Visigothic Annals",
+          "century": "7th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "eu-gregory-rome",
+      "sourceFile": "02-gregory-great-rome.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/early-medieval-europe/events/02-gregory-great-rome.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/rome.json",
+      "storyEditUrls": {
+        "en": null,
+        "id": null
+      },
+      "year": 590,
+      "endYear": 604,
+      "placeId": "rome",
+      "peopleIds": [
+        "pope-gregory-i"
+      ],
+      "displayDate": "590–604 CE",
+      "title": "Papacy of Gregory the Great in Rome",
+      "place": "Rome",
+      "lat": 41.902,
+      "lng": 12.496,
+      "who": [
+        "Pope Gregory I (the Great)"
+      ],
+      "summary": "While Rome faced plague and Lombard raids, Pope Gregory I reorganized civic grain supplies, diplomatic truces, and missionary outreach across Western Europe.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": null,
+      "sources": [
+        {
+          "sourceId": "bede-ecclesiastical-history",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/bede-ecclesiastical-history.json",
+          "kind": "Chronicle",
+          "name": "Book II: Life & Works of Pope Gregory I",
+          "locator": "Historia Ecclesiastica, II.1",
+          "edition": "Colgrave & Mynors (1969)",
+          "verified": true,
+          "url": null,
+          "publisher": "Early Medieval Monastic Chronicle",
+          "century": "8th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "eu-canterbury-597",
+      "sourceFile": "03-augustine-kent.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/early-medieval-europe/events/03-augustine-kent.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/canterbury.json",
+      "storyEditUrls": {
+        "en": null,
+        "id": null
+      },
+      "year": 597,
+      "endYear": null,
+      "placeId": "canterbury",
+      "peopleIds": [
+        "augustine-of-canterbury",
+        "pope-gregory-i"
+      ],
+      "displayDate": "597 CE",
+      "title": "Augustine's Mission Lands in Kent (Canterbury)",
+      "place": "Canterbury (Kent, England)",
+      "lat": 51.28,
+      "lng": 1.078,
+      "who": [
+        "Augustine of Canterbury",
+        "Pope Gregory I (the Great)"
+      ],
+      "summary": "Sent by Pope Gregory I, Augustine arrived in Anglo-Saxon Kent, was received by King Æthelberht, and founded the Archbishopric of Canterbury.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": null,
+      "sources": [
+        {
+          "sourceId": "bede-ecclesiastical-history",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/bede-ecclesiastical-history.json",
+          "kind": "Chronicle",
+          "name": "Book I: Arrival of Augustine in Kent (597 CE)",
+          "locator": "Historia Ecclesiastica, I.25–26",
+          "edition": "Colgrave & Mynors (1969)",
+          "verified": true,
+          "url": null,
+          "publisher": "Early Medieval Monastic Chronicle",
+          "century": "8th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "eu-francia-613",
+      "sourceFile": "04-chlothar-francia.json",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/early-medieval-europe/events/04-chlothar-francia.json",
+      "placeEditUrl": "https://github.com/ramustha/chronos/edit/main/content/places/paris.json",
+      "storyEditUrls": {
+        "en": null,
+        "id": null
+      },
+      "year": 613,
+      "endYear": 629,
+      "placeId": "paris",
+      "peopleIds": [
+        "chlothar-ii"
+      ],
+      "displayDate": "613–629 CE (Edict of Paris 614 CE)",
+      "title": "Chlothar II Reunites Francia & Issues Edict of Paris",
+      "place": "Paris (Merovingian Francia)",
+      "lat": 48.856,
+      "lng": 2.352,
+      "who": [
+        "Chlothar II of Francia"
+      ],
+      "summary": "During the Meccan and Medinan years, Merovingian King Chlothar II reunited the Frankish kingdoms and issued the Edict of Paris (614 CE), strengthening regional nobility.",
+      "confidence": 0,
+      "disputed": null,
+      "historiographyNote": null,
+      "sources": [
+        {
+          "sourceId": "fredegar-chronicle",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/fredegar-chronicle.json",
+          "kind": "Chronicle",
+          "name": "Book IV: Reunification under Chlothar II",
+          "locator": "Chronicle of Fredegar, IV.40–44",
+          "edition": "J. M. Wallace-Hadrill trans.",
+          "verified": false,
+          "url": null,
+          "publisher": "Early Medieval Frankish & Visigothic Annals",
+          "century": "7th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "eu-gregory-rome",
+      "to": "eu-canterbury-597",
+      "type": "cause",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/topics/early-medieval-europe/links.json",
+      "label": "dispatched mission",
+      "note": "Pope Gregory I organized and dispatched Augustine's missionary party from Rome to Kent in 596–597 CE.",
+      "sources": [
+        {
+          "sourceId": "bede-ecclesiastical-history",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/bede-ecclesiastical-history.json",
+          "kind": "Chronicle",
+          "name": "Book I: Dispatch of Augustine",
+          "locator": "Historia Ecclesiastica, I.23",
+          "edition": "Colgrave & Mynors (1969)",
+          "verified": true,
+          "url": null,
+          "publisher": "Early Medieval Monastic Chronicle",
+          "century": "8th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    }
+  ],
+  "people": {
+    "Pope Gregory I (the Great)": {
+      "id": "pope-gregory-i",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/pope-gregory-i.json",
+      "role": "Bishop of Rome (r. 590–604 CE)",
+      "lifespan": "c. 540–604 CE",
+      "bio": "Influential early medieval pope who organized civic relief in Rome, negotiated with the Lombards, and dispatched Augustine's mission to Anglo-Saxon England in 597 CE.",
+      "relations": [
+        {
+          "name": "Augustine of Canterbury",
+          "relation": "Commissioned Mission"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "bede-ecclesiastical-history",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/bede-ecclesiastical-history.json",
+          "kind": "Chronicle",
+          "name": "Book I–II: Gregory I & Mission to Britain",
+          "locator": "Historia Ecclesiastica, I.23–II.1",
+          "edition": "Colgrave & Mynors (1969)",
+          "verified": true,
+          "url": null,
+          "publisher": "Early Medieval Monastic Chronicle",
+          "century": "8th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Augustine of Canterbury": {
+      "id": "augustine-of-canterbury",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/augustine-of-canterbury.json",
+      "role": "First Archbishop of Canterbury",
+      "lifespan": "d. c. 604 CE",
+      "bio": "Benedictine missionary sent from Rome by Pope Gregory I who landed in Kent in 597 CE, baptized King Æthelberht, and founded the ecclesiastical see of Canterbury.",
+      "relations": [
+        {
+          "name": "Pope Gregory I (the Great)",
+          "relation": "Envoy of"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "bede-ecclesiastical-history",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/bede-ecclesiastical-history.json",
+          "kind": "Chronicle",
+          "name": "Book I: Arrival in Kent (597 CE)",
+          "locator": "Historia Ecclesiastica, I.25–26",
+          "edition": "Colgrave & Mynors (1969)",
+          "verified": true,
+          "url": null,
+          "publisher": "Early Medieval Monastic Chronicle",
+          "century": "8th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    },
+    "Chlothar II of Francia": {
+      "id": "chlothar-ii",
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/chlothar-ii.json",
+      "role": "Merovingian King of the Franks",
+      "lifespan": "584–629 CE",
+      "bio": "Merovingian monarch who ended decades of Frankish civil war in 613 CE, reunited Francia, and issued the Edict of Paris (614 CE) balancing royal and aristocratic authority.",
+      "relations": [],
+      "references": [
+        {
+          "sourceId": "fredegar-chronicle",
+          "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/fredegar-chronicle.json",
+          "kind": "Chronicle",
+          "name": "Book IV: Reunification of Francia & Edict of Paris",
+          "locator": "Chronicle of Fredegar, IV.40–44",
+          "edition": "J. M. Wallace-Hadrill trans.",
+          "verified": false,
+          "url": null,
+          "publisher": "Early Medieval Frankish & Visigothic Annals",
+          "century": "7th c. CE",
+          "reliabilityNote": null
+        }
+      ]
+    }
+  },
+  "familyTree": null
+}

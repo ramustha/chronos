@@ -1,0 +1,34 @@
+{
+  "id": "khosrow-ii",
+  "name": "Khosrow II (Parviz)",
+  "lifespan": {
+    "en": "c. 570–628 CE",
+    "id": "sek. 570–628 M"
+  },
+  "role": {
+    "en": "Sasanian King of Kings (r. 590–628 CE)",
+    "id": "Raja Diraja Persia Sasaniyah (590–628 M)"
+  },
+  "bio": {
+    "en": "Last great Sasanian ruler of Persia whose armies conquered Syria, Jerusalem (614 CE), and Egypt before collapsing after Heraclius's counter-offensive and the Battle of Nineveh (627 CE).",
+    "id": "Penguasa besar terakhir Persia Sasaniyah yang pasukannya menaklukkan Suriah, Yerusalem (614 M), dan Mesir sebelum runtuh akibat serangan balik Heraklius dan Pertempuran Niniwe (627 M)."
+  },
+  "relations": [
+    {
+      "personId": "emperor-heraclius",
+      "relation": {
+        "en": "Imperial Rival",
+        "id": "Rival Kekaisaran"
+      }
+    }
+  ],
+  "references": [
+    {
+      "sourceId": "al-tabari-tarikh",
+      "section": "History of the Sasanian Kings — Khosrow Parviz",
+      "locator": "Tarikh al-Tabari, Vol. V (Sasanids)",
+      "edition": "SUNY Press trans. C. E. Bosworth",
+      "verified": false
+    }
+  ]
+}

@@ -135,6 +135,10 @@ for (const topicId of topicIds) {
   assertLangObj(topicFile, topic.title, "title");
   assertLangObj(topicFile, topic.subtitle, "subtitle");
   assertLangObj(topicFile, topic.disclaimer, "disclaimer");
+  if (topic.region) assertLangObj(topicFile, topic.region, "region");
+  if (topic.trackColor !== undefined && !/^#[0-9a-fA-F]{6}$/.test(String(topic.trackColor))) {
+    fail(topicFile, `invalid trackColor "${topic.trackColor}" (expected #RRGGBB)`);
+  }
   if (!Array.isArray(topic.chapters) || topic.chapters.length === 0) {
     fail(topicFile, "chapters must be a non-empty array");
   }
@@ -154,6 +158,13 @@ for (const topicId of topicIds) {
     eventIds.add(ev.id);
 
     if (typeof ev.year !== "number" || Number.isNaN(ev.year)) fail(evFile, "year must be a number");
+    if (ev.endYear !== undefined && ev.endYear !== null) {
+      if (typeof ev.endYear !== "number" || Number.isNaN(ev.endYear)) {
+        fail(evFile, "endYear must be a number or null");
+      } else if (ev.endYear < ev.year) {
+        fail(evFile, `endYear (${ev.endYear}) cannot be earlier than year (${ev.year})`);
+      }
+    }
     if (!places.has(ev.placeId)) fail(evFile, `unknown placeId "${ev.placeId}"`);
     if (![0, 1, 2].includes(ev.confidence)) fail(evFile, `confidence must be 0, 1, or 2`);
 

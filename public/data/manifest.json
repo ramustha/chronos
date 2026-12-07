@@ -6,6 +6,13 @@
       "title": "Life of Prophet Muhammad ﷺ",
       "subtitle": "Interactive geographic timeline of the Sirah — Mecca, Medina & Arabia",
       "category": "Classical Biography",
+      "region": {
+        "en": "Arabia (Hijaz)",
+        "id": "Jazirah Arab (Hijaz)"
+      },
+      "trackColor": "#38bdf8",
+      "startYear": 570,
+      "endYear": 632,
       "eraLabel": "c. 570–632 CE",
       "file": "public/data/muhammad-sirah.json"
     },
@@ -14,6 +21,13 @@
       "title": "Travels of Ibn Battuta",
       "subtitle": "29-year Afro-Eurasian journey documented in the Rihla",
       "category": "Historical Travelogue",
+      "region": {
+        "en": "Afro-Eurasia",
+        "id": "Afro-Eurasia"
+      },
+      "trackColor": "#14b8a6",
+      "startYear": 1325,
+      "endYear": 1353,
       "eraLabel": "c. 1325–1354 CE",
       "file": "public/data/ibn-battuta.json"
     },
@@ -22,8 +36,60 @@
       "title": "Milestones of Space Exploration",
       "subtitle": "From the first artificial satellite to lunar south-pole landings",
       "category": "Modern Science & History",
+      "region": {
+        "en": "Global & Space",
+        "id": "Global & Antariksa"
+      },
+      "trackColor": "#818cf8",
+      "startYear": 1957,
+      "endYear": 2023,
       "eraLabel": "1957–2023 CE",
       "file": "public/data/spaceflight-milestones.json"
+    },
+    {
+      "id": "nusantara-classical",
+      "title": "Nusantara & Early Indonesia (6th–7th c.)",
+      "subtitle": "Tarumanagara, Kalingga, and early Malay maritime polities during the late 6th & early 7th centuries",
+      "category": "Regional History",
+      "region": {
+        "en": "Indonesia (Nusantara)",
+        "id": "Indonesia (Nusantara)"
+      },
+      "trackColor": "#34d399",
+      "startYear": 570,
+      "endYear": 632,
+      "eraLabel": "c. 570–632 CE",
+      "file": "public/data/nusantara-classical.json"
+    },
+    {
+      "id": "byzantium-persia-late-antiquity",
+      "title": "Middle East: Byzantium & Sasanian Persia",
+      "subtitle": "The great Byzantine–Sasanian War (602–628 CE) unfolding directly north of Arabia during the Sirah",
+      "category": "Regional History",
+      "region": {
+        "en": "Middle East (Byzantium & Persia)",
+        "id": "Timur Tengah (Bizantium & Persia)"
+      },
+      "trackColor": "#f59e0b",
+      "startYear": 602,
+      "endYear": 628,
+      "eraLabel": "602–628 CE",
+      "file": "public/data/byzantium-persia-late-antiquity.json"
+    },
+    {
+      "id": "early-medieval-europe",
+      "title": "Early Medieval Europe (6th–7th c.)",
+      "subtitle": "Visigothic Iberia, Gregory the Great in Rome, Canterbury in Britain, and Merovingian Francia",
+      "category": "Regional History",
+      "region": {
+        "en": "Europe",
+        "id": "Eropa"
+      },
+      "trackColor": "#a78bfa",
+      "startYear": 589,
+      "endYear": 629,
+      "eraLabel": "589–629 CE",
+      "file": "public/data/early-medieval-europe.json"
     }
   ]
 }

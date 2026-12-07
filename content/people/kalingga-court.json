@@ -1,0 +1,26 @@
+{
+  "id": "kalingga-court",
+  "name": "Kalingga Kingdom (Heling)",
+  "lifespan": {
+    "en": "c. 6th–7th c. CE",
+    "id": "sek. abad ke-6–7 M"
+  },
+  "role": {
+    "en": "Early Central Javanese Polity",
+    "id": "Kerajaan Awal Jawa Tengah"
+  },
+  "bio": {
+    "en": "Early Hindu-Buddhist kingdom on the northern coast of Central Java, recorded as Heling in Sui and Tang Chinese annals and remembered in Javanese tradition for strict justice under Queen Shima.",
+    "id": "Kerajaan Hindu-Buddha awal di pesisir utara Jawa Tengah yang dicatat sebagai Heling dalam kronik Dinasti Sui dan Tang, serta dikenal dalam tradisi Jawa atas keadilan Ratu Shima."
+  },
+  "relations": [],
+  "references": [
+    {
+      "sourceId": "book-of-sui-tang",
+      "section": "Jiu Tangshu — Account of Heling (Java)",
+      "locator": "Jiu Tangshu, juan 197 (Heling)",
+      "edition": "Classical Chinese Annals",
+      "verified": false
+    }
+  ]
+}

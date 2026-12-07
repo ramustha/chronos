@@ -1,0 +1,24 @@
+[
+  {
+    "from": "eu-gregory-rome",
+    "to": "eu-canterbury-597",
+    "type": "cause",
+    "label": {
+      "en": "dispatched mission",
+      "id": "mengutus misi"
+    },
+    "note": {
+      "en": "Pope Gregory I organized and dispatched Augustine's missionary party from Rome to Kent in 596–597 CE.",
+      "id": "Paus Gregorius I merancang dan mengutus rombongan misi Agustinus dari Roma menuju Kent pada 596–597 M."
+    },
+    "sources": [
+      {
+        "sourceId": "bede-ecclesiastical-history",
+        "section": "Book I: Dispatch of Augustine",
+        "locator": "Historia Ecclesiastica, I.23",
+        "edition": "Colgrave & Mynors (1969)",
+        "verified": true
+      }
+    ]
+  }
+]

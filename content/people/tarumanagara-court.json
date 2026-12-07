@@ -1,0 +1,26 @@
+{
+  "id": "tarumanagara-court",
+  "name": "Tarumanagara Court",
+  "lifespan": {
+    "en": "c. 4th–7th c. CE",
+    "id": "sek. abad ke-4–7 M"
+  },
+  "role": {
+    "en": "West Javanese Maritime Kingdom",
+    "id": "Kerajaan Maritim Jawa Barat"
+  },
+  "bio": {
+    "en": "Ruling dynasty of Tarumanagara in western Java, known from Pallava-script Sanskrit inscriptions and Chinese diplomatic notices of Tolomo before the rise of Sunda and Srivijaya.",
+    "id": "Dinasti penguasa Tarumanagara di Jawa Barat, dikenal dari prasasti berbahasa Sanskerta beraksara Pallawa dan catatan diplomatik Tiongkok (Tolomo) sebelum bangkitnya Sunda dan Sriwijaya."
+  },
+  "relations": [],
+  "references": [
+    {
+      "sourceId": "coedes-indianized-states",
+      "section": "Early Kingdoms of Java — Tarumanagara",
+      "locator": "Ch. IV–V (Tarumanagara)",
+      "edition": "Univ. of Hawaii Press (1968)",
+      "verified": false
+    }
+  ]
+}

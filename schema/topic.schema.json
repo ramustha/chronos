@@ -19,6 +19,8 @@
     "title": { "type": "object", "required": ["en", "id"] },
     "subtitle": { "type": "object", "required": ["en", "id"] },
     "category": { "type": "object", "required": ["en", "id"] },
+    "region": { "type": "object", "required": ["en", "id"] },
+    "trackColor": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
     "eraLabel": { "type": "object", "required": ["en", "id"] },
     "dateNote": { "type": "object", "required": ["en", "id"] },
     "disclaimer": { "type": "object", "required": ["en", "id"] },

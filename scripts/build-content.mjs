@@ -147,6 +147,7 @@ for (const { id: topicId, dir: tDir, meta } of topicRecords) {
           : null
       },
       year: rawEv.year,
+      endYear: rawEv.endYear ?? null,
       placeId: rawEv.placeId,
       peopleIds: rawEv.peopleIds || [],
       displayDate: rawEv.i18n.en.displayDate,
@@ -300,6 +301,11 @@ for (const { id: topicId, dir: tDir, meta } of topicRecords) {
     };
   }
 
+  const topicStartYear = enEvents.length ? Math.min(...enEvents.map((e) => e.year)) : null;
+  const topicEndYear = enEvents.length
+    ? Math.max(...enEvents.map((e) => (e.endYear != null ? e.endYear : e.year)))
+    : null;
+
   const compiledTopic = {
     id: meta.id,
     editUrl: githubEditUrl(`content/topics/${topicId}/topic.json`),
@@ -307,6 +313,10 @@ for (const { id: topicId, dir: tDir, meta } of topicRecords) {
     title: meta.title.en,
     subtitle: meta.subtitle.en,
     category: meta.category.en,
+    region: meta.region?.en || null,
+    trackColor: meta.trackColor || null,
+    startYear: topicStartYear,
+    endYear: topicEndYear,
     eraLabel: meta.eraLabel.en,
     dateNote: meta.dateNote.en,
     verificationMode: meta.verificationMode || "classical-historical",
@@ -336,6 +346,7 @@ for (const { id: topicId, dir: tDir, meta } of topicRecords) {
     title: meta.title.id,
     subtitle: meta.subtitle.id,
     category: meta.category.id,
+    region: meta.region?.id || null,
     eraLabel: meta.eraLabel.id,
     dateNote: meta.dateNote.id,
     disclaimer: meta.disclaimer.id,
@@ -362,6 +373,10 @@ for (const { id: topicId, dir: tDir, meta } of topicRecords) {
     title: meta.title.en,
     subtitle: meta.subtitle.en,
     category: meta.category.en,
+    region: meta.region || null,
+    trackColor: meta.trackColor || null,
+    startYear: topicStartYear,
+    endYear: topicEndYear,
     eraLabel: meta.eraLabel.en,
     file: `public/data/${topicId}.json`
   });

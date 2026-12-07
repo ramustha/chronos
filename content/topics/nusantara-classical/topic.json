@@ -1,0 +1,85 @@
+{
+  "id": "nusantara-classical",
+  "order": 4,
+  "verificationMode": "classical-historical",
+  "defaultView": {
+    "lat": -4.5,
+    "lng": 108.5,
+    "altitude": 1.8
+  },
+  "title": {
+    "en": "Nusantara & Early Indonesia (6th–7th c.)",
+    "id": "Sejarah Nusantara & Indonesia Awal (Abad 6–7)"
+  },
+  "subtitle": {
+    "en": "Tarumanagara, Kalingga, and early Malay maritime polities during the late 6th & early 7th centuries",
+    "id": "Tarumanagara, Kalingga, dan kerajaan maritim Melayu awal pada akhir abad ke-6 & awal abad ke-7 M"
+  },
+  "category": {
+    "en": "Regional History",
+    "id": "Sejarah Regional"
+  },
+  "region": {
+    "en": "Indonesia (Nusantara)",
+    "id": "Indonesia (Nusantara)"
+  },
+  "trackColor": "#34d399",
+  "eraLabel": {
+    "en": "c. 570–632 CE",
+    "id": "sek. 570–632 M"
+  },
+  "dateNote": {
+    "en": "Early Nusantara dates rely on paleography and Chinese Sui/Tang dynastic records and are approximate.",
+    "id": "Penanggalan Nusantara awal bersandar pada paleografi dan kronik Dinasti Sui/Tang sehingga bersifat perkiraan."
+  },
+  "disclaimer": {
+    "en": "Early Nusantara history (6th–7th c. CE) is reconstructed from sparse inscriptions and Chinese chronicles; dates indicate broader historical windows.",
+    "id": "Sejarah Nusantara abad ke-6–7 M direkonstruksi dari prasasti terbatas dan kronik Tiongkok; tahun mencerminkan rentang sejarah perkiraan."
+  },
+  "chapters": [
+    {
+      "id": "ch-java-sumatra",
+      "title": {
+        "en": "Java & Sumatra Maritime Kingdoms",
+        "id": "Kerajaan Maritim Jawa & Sumatra"
+      },
+      "startYear": 560,
+      "endYear": 640
+    }
+  ],
+  "confidenceLevels": [
+    {
+      "level": 0,
+      "label": {
+        "en": "Well-attested",
+        "id": "Terkonfirmasi kuat"
+      },
+      "description": {
+        "en": "Corroborated by contemporary inscriptions, charters, or multiple independent chronicles.",
+        "id": "Didukung prasasti sezaman, piagam, atau beberapa kronik independen."
+      }
+    },
+    {
+      "level": 1,
+      "label": {
+        "en": "Traditional / Reconstructed",
+        "id": "Riwayat / Rekonstruksi"
+      },
+      "description": {
+        "en": "Reconstructed from later chronicles, foreign annals, or regional historical traditions with approximate dating.",
+        "id": "Direkonstruksi dari kronik kemudian, catatan asing, atau tradisi sejarah lokal dengan perkiraan tahun."
+      }
+    },
+    {
+      "level": 2,
+      "label": {
+        "en": "Contested",
+        "id": "Diperdebatkan"
+      },
+      "description": {
+        "en": "Exact dates, locations, or political details are debated among historians.",
+        "id": "Tanggal pasti, lokasi, atau rincian politiknya masih diperdebatkan para sejarawan."
+      }
+    }
+  ]
+}

@@ -76,6 +76,36 @@
       "editUrl": "https://github.com/ramustha/chronos/edit/main/content/places/cairo.json"
     },
     {
+      "id": "canterbury",
+      "lat": 51.28,
+      "lng": 1.078,
+      "names": {
+        "en": "Canterbury (Kent, England)",
+        "id": "Canterbury (Kent, Inggris)"
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/places/canterbury.json"
+    },
+    {
+      "id": "constantinople",
+      "lat": 41.008,
+      "lng": 28.978,
+      "names": {
+        "en": "Constantinople (Istanbul)",
+        "id": "Konstantinopel (Istanbul)"
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/places/constantinople.json"
+    },
+    {
+      "id": "ctesiphon",
+      "lat": 33.093,
+      "lng": 44.581,
+      "names": {
+        "en": "Ctesiphon (Mesopotamia)",
+        "id": "Ktesifon (Mesopotamia)"
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/places/ctesiphon.json"
+    },
+    {
       "id": "delhi",
       "lat": 28.614,
       "lng": 77.209,
@@ -124,6 +154,16 @@
         "id": "Yerusalem"
       },
       "editUrl": "https://github.com/ramustha/chronos/edit/main/content/places/jerusalem.json"
+    },
+    {
+      "id": "kalingga-central-java",
+      "lat": -6.59,
+      "lng": 110.67,
+      "names": {
+        "en": "Kalingga (Northern Central Java)",
+        "id": "Kalingga (Pantai Utara Jawa Tengah)"
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/places/kalingga-central-java.json"
     },
     {
       "id": "kennedy-space-center",
@@ -176,6 +216,36 @@
       "editUrl": "https://github.com/ramustha/chronos/edit/main/content/places/mount-uhud.json"
     },
     {
+      "id": "nineveh",
+      "lat": 36.359,
+      "lng": 43.153,
+      "names": {
+        "en": "Nineveh (near Mosul)",
+        "id": "Niniwe (dekat Mosul)"
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/places/nineveh.json"
+    },
+    {
+      "id": "palembang-musi",
+      "lat": -2.99,
+      "lng": 104.76,
+      "names": {
+        "en": "Musi Basin, Sumatra (Palembang)",
+        "id": "Lembah Musi, Sumatra (Palembang)"
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/places/palembang-musi.json"
+    },
+    {
+      "id": "paris",
+      "lat": 48.856,
+      "lng": 2.352,
+      "names": {
+        "en": "Paris (Merovingian Francia)",
+        "id": "Paris (Francia Merovingian)"
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/places/paris.json"
+    },
+    {
       "id": "plain-of-arafat",
       "lat": 21.355,
       "lng": 39.984,
@@ -194,6 +264,16 @@
         "id": "Quanzhou, Tiongkok"
       },
       "editUrl": "https://github.com/ramustha/chronos/edit/main/content/places/quanzhou.json"
+    },
+    {
+      "id": "rome",
+      "lat": 41.902,
+      "lng": 12.496,
+      "names": {
+        "en": "Rome",
+        "id": "Roma"
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/places/rome.json"
     },
     {
       "id": "satish-dhawan-space-centre",
@@ -236,6 +316,16 @@
       "editUrl": "https://github.com/ramustha/chronos/edit/main/content/places/tangier.json"
     },
     {
+      "id": "tarumanagara-west-java",
+      "lat": -6.18,
+      "lng": 106.83,
+      "names": {
+        "en": "Tarumanagara (West Java)",
+        "id": "Tarumanagara (Jawa Barat)"
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/places/tarumanagara-west-java.json"
+    },
+    {
       "id": "territory-of-banu-sa-d",
       "lat": 21.2,
       "lng": 41,
@@ -254,6 +344,16 @@
         "id": "Timbuktu, Mali"
       },
       "editUrl": "https://github.com/ramustha/chronos/edit/main/content/places/timbuktu.json"
+    },
+    {
+      "id": "toledo",
+      "lat": 39.862,
+      "lng": -4.027,
+      "names": {
+        "en": "Toledo (Visigothic Iberia)",
+        "id": "Toledo (Iberia Visigoth)"
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/places/toledo.json"
     }
   ],
   "sources": [
@@ -274,6 +374,42 @@
       "century": "9th–10th c. CE",
       "url": null,
       "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/al-tabari-tarikh.json"
+    },
+    {
+      "id": "bede-ecclesiastical-history",
+      "kind": "Chronicle",
+      "title": "Bede, Historia Ecclesiastica Gentis Anglorum",
+      "publisher": "Early Medieval Monastic Chronicle",
+      "century": "8th c. CE",
+      "url": null,
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/bede-ecclesiastical-history.json"
+    },
+    {
+      "id": "book-of-sui-tang",
+      "kind": "Chronicle",
+      "title": "Sui Shu & Jiu Tangshu (Chinese Imperial Annals)",
+      "publisher": "Tang Dynasty Imperial Historiography Bureau",
+      "century": "7th–10th c. CE",
+      "url": null,
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/book-of-sui-tang.json"
+    },
+    {
+      "id": "coedes-indianized-states",
+      "kind": "Academic",
+      "title": "George Coedès, The Indianized States of Southeast Asia",
+      "publisher": "University of Hawaii Press",
+      "century": "20th c. CE",
+      "url": null,
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/coedes-indianized-states.json"
+    },
+    {
+      "id": "fredegar-chronicle",
+      "kind": "Chronicle",
+      "title": "Chronicle of Fredegar & Acts of the Councils of Toledo",
+      "publisher": "Early Medieval Frankish & Visigothic Annals",
+      "century": "7th c. CE",
+      "url": null,
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/fredegar-chronicle.json"
     },
     {
       "id": "ibn-battuta-rihla",
@@ -382,6 +518,15 @@
       "century": "9th c. CE",
       "url": "https://sunnah.com/bukhari",
       "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/sahih-bukhari.json"
+    },
+    {
+      "id": "theophanes-chronicle",
+      "kind": "Chronicle",
+      "title": "Theophanes the Confessor, Chronographia",
+      "publisher": "Byzantine Chronicle Tradition",
+      "century": "9th c. CE",
+      "url": null,
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/sources/theophanes-chronicle.json"
     }
   ],
   "people": [
@@ -542,6 +687,19 @@
       "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/ansar-of-yathrib.json"
     },
     {
+      "id": "augustine-of-canterbury",
+      "name": "Augustine of Canterbury",
+      "role": {
+        "en": "First Archbishop of Canterbury",
+        "id": "Uskup Agung Pertama Canterbury"
+      },
+      "lifespan": {
+        "en": "d. c. 604 CE",
+        "id": "w. sek. 604 M"
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/augustine-of-canterbury.json"
+    },
+    {
       "id": "bahira",
       "name": "Bahira",
       "role": {
@@ -594,6 +752,19 @@
       "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/buzz-aldrin.json"
     },
     {
+      "id": "chlothar-ii",
+      "name": "Chlothar II of Francia",
+      "role": {
+        "en": "Merovingian King of the Franks",
+        "id": "Raja Merovingian Bangsa Franka"
+      },
+      "lifespan": {
+        "en": "584–629 CE",
+        "id": "584–629 M"
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/chlothar-ii.json"
+    },
+    {
       "id": "confederate-tribes-al-ahzab",
       "name": "Confederate tribes (al-Ahzab)",
       "role": {
@@ -618,6 +789,19 @@
         "id": "Didirikan 1989"
       },
       "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/csa.json"
+    },
+    {
+      "id": "emperor-heraclius",
+      "name": "Emperor Heraclius",
+      "role": {
+        "en": "Byzantine Emperor (r. 610–641 CE)",
+        "id": "Kaisar Bizantium (memerintah 610–641 M)"
+      },
+      "lifespan": {
+        "en": "c. 575–641 CE",
+        "id": "sek. 575–641 M"
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/emperor-heraclius.json"
     },
     {
       "id": "esa",
@@ -737,6 +921,19 @@
       "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/jaxa.json"
     },
     {
+      "id": "kalingga-court",
+      "name": "Kalingga Kingdom (Heling)",
+      "role": {
+        "en": "Early Central Javanese Polity",
+        "id": "Kerajaan Awal Jawa Tengah"
+      },
+      "lifespan": {
+        "en": "c. 6th–7th c. CE",
+        "id": "sek. abad ke-6–7 M"
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/kalingga-court.json"
+    },
+    {
       "id": "khadijah-bint-khuwaylid",
       "name": "Khadijah bint Khuwaylid",
       "role": {
@@ -761,6 +958,19 @@
         "id": "sek. 585–642 M"
       },
       "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/khalid-ibn-al-walid.json"
+    },
+    {
+      "id": "khosrow-ii",
+      "name": "Khosrow II (Parviz)",
+      "role": {
+        "en": "Sasanian King of Kings (r. 590–628 CE)",
+        "id": "Raja Diraja Persia Sasaniyah (590–628 M)"
+      },
+      "lifespan": {
+        "en": "c. 570–628 CE",
+        "id": "sek. 570–628 M"
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/khosrow-ii.json"
     },
     {
       "id": "mansa-sulayman",
@@ -865,6 +1075,19 @@
         "id": "1930–2012"
       },
       "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/neil-armstrong.json"
+    },
+    {
+      "id": "pope-gregory-i",
+      "name": "Pope Gregory I (the Great)",
+      "role": {
+        "en": "Bishop of Rome (r. 590–604 CE)",
+        "id": "Uskup Roma (memerintah 590–604 M)"
+      },
+      "lifespan": {
+        "en": "c. 540–604 CE",
+        "id": "sek. 540–604 M"
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/pope-gregory-i.json"
     },
     {
       "id": "quraysh-clans",
@@ -982,6 +1205,19 @@
         "id": "memerintah abad ke-14 M"
       },
       "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/sultana-khadijah-of-maldives.json"
+    },
+    {
+      "id": "tarumanagara-court",
+      "name": "Tarumanagara Court",
+      "role": {
+        "en": "West Javanese Maritime Kingdom",
+        "id": "Kerajaan Maritim Jawa Barat"
+      },
+      "lifespan": {
+        "en": "c. 4th–7th c. CE",
+        "id": "sek. abad ke-4–7 M"
+      },
+      "editUrl": "https://github.com/ramustha/chronos/edit/main/content/people/tarumanagara-court.json"
     },
     {
       "id": "umar-ibn-al-khattab",

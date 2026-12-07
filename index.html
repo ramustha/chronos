@@ -19,6 +19,13 @@
         <span class="brand-name">Chronos</span>
         <label class="sr-only" for="topic-select">Topic</label>
         <select id="topic-select" class="topic-select" title="Choose a historical topic"></select>
+        <div class="compare-wrap">
+          <button id="compare-btn" class="bar-btn compare-btn" type="button" aria-expanded="false" aria-controls="compare-popover">
+            <span data-i18n="compareBtn">+ Compare Era</span>
+            <span id="compare-count" class="compare-count hidden"></span>
+          </button>
+          <div id="compare-popover" class="compare-popover hidden" role="dialog" aria-label="Compare parallel eras"></div>
+        </div>
       </div>
 
       <nav class="mode-tabs" role="tablist" aria-label="Study views">
@@ -64,6 +71,7 @@
             <span id="who-banner-text"></span>
             <button id="clear-who-btn" class="text-btn" type="button" data-i18n="clear">Clear</button>
           </div>
+          <div id="compare-bar" class="compare-bar hidden" role="region" aria-label="Parallel era overlays"></div>
         </div>
 
         <!-- Scrollable Chaptered Story Stream -->
@@ -144,6 +152,15 @@
               <circle cx="12" cy="12" r="2"></circle>
             </svg>
           </button>
+          <button id="fit-regions-btn" class="map-icon-btn hidden" type="button" title="Fit all compared regions" aria-label="Fit all compared regions">
+            <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M3.6 9h16.8"></path>
+              <path d="M3.6 15h16.8"></path>
+              <path d="M12 3a14 14 0 0 1 0 18"></path>
+              <path d="M12 3a14 14 0 0 0 0 18"></path>
+            </svg>
+          </button>
         </div>
 
         <!-- Calm Bottom Map Caption & Key -->
@@ -173,6 +190,7 @@
           <div id="causes-grid" class="causes-grid"></div>
         </section>
 
+        <section id="timeline-swimlanes" class="timeline-swimlanes hidden"></section>
         <section id="timeline-chapters" class="timeline-chapters"></section>
       </div>
     </main>
